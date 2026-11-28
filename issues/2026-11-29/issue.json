@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-29",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "swaflow-intermediate-states",
+      "title": "SwaFlow 把模型训练到一半的状态也公开了",
+      "category": "基础模型 / 非自回归语言建模",
+      "score": 9,
+      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-1B",
+      "related_urls": [
+        "https://huggingface.co/tokyotech-llm/SwaFlow-3B",
+        "https://huggingface.co/tokyotech-llm/SwaFlow-AR-1B",
+        "https://github.com/swallow-llm/swaflow-suite",
+        "https://huggingface.co/tokyotech-llm/SwaFlow-1B/raw/main/states.csv"
+      ],
+      "event_time": "2026-11-28T00:33:07Z",
+      "published_at": "2026-11-28T00:33:07Z",
+      "window_status": "within_window",
+      "reason": "可在看过近似等量词元的阶段比较两条路线，再从同一中间状态试验不同后续训练。官方目录列出分片，实查 1B step-171648 确有 256 个分片及元数据。",
+      "key_claims": [
+        "东京科学大学与 AIST 合作公开 SwaFlow 1.59B、3B 档及同数据顺序训练的自回归 1B 对照的训练状态。此前 3B 最终权重和指令权重已可见。",
+        "流模型从球面噪声出发，经多次更新得到一段文本的表示再转回词元。同配方保存权重、AdamW 状态、学习率、数据读取位置和步数，供从中间步骤恢复。",
+        "可在看过近似等量词元的阶段比较两条路线，再从同一中间状态试验不同后续训练。官方目录列出分片，实查 1B step-171648 确有 256 个分片及元数据。",
+        "发布方报告所有自回归对照在其多项选择题平均分均高于 3B 最终流模型。模型卡未提供逐题分数，随机数状态没保存，续训不会逐位复现。"
+      ]
+    },
+    {
+      "id": "qwen-code-worktree-memory",
+      "title": "Qwen Code 让项目记忆跟着工作区走",
+      "category": "Agent / 工作区记忆",
+      "score": 8.5,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/18230",
+        "https://github.com/QwenLM/qwen-code/pull/18463",
+        "https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/design/auto-memory/worktree-memory-ownership.md"
+      ],
+      "event_time": "2026-11-28T10:00:05Z",
+      "published_at": "2026-11-28T10:00:05Z",
+      "window_status": "within_window",
+      "reason": "不同任务可以复用同一工作区记录的测试方式和约定。独立工作区仍可保持各自的规则，避免把临时路径的偶然位置当成长期记忆的身份。",
+      "key_claims": [
+        "11 月 28 日推向发行渠道的 v0.29.0 固化了自动记忆的工作区归属，并为托管运行时补充 Broker 故障切换后的原轮次恢复。",
+        "CLI 在创建任务工作树前记下启动目录，托管会话使用登记的工作区。迁移由模型提出主题变更，运行时显示冲突，经确认才写入。Broker 恢复调度依据已记账的工具结果以及检查点。",
+        "不同任务可以复用同一工作区记录的测试方式和约定。独立工作区仍可保持各自的规则，避免把临时路径的偶然位置当成长期记忆的身份。",
+        "直接从独立的链接工作树启动新会话使用自己的库，已遗留的库需选择后迁移。Broker 的作者复现针对托管环境，不能替所有工具的持久状态提供保证。"
+      ]
+    },
+    {
+      "id": "llamacpp-ci-smalltest",
+      "title": "llama.cpp 用小模型把三条推理路径带进快速测试",
+      "category": "开源 / 推理回归测试",
+      "score": 8,
+      "url": "https://github.com/ggml-org/llama.cpp/pull/28815",
+      "related_urls": [
+        "https://huggingface.co/Serveurperso/small-test"
+      ],
+      "event_time": "2026-11-28T13:08:47Z",
+      "published_at": "2026-11-28T13:08:47Z",
+      "window_status": "within_window",
+      "reason": "PR 作者报告 CPU 上约 11 秒跑完 13 个用例，覆盖指定工具调用、图中文字识别和推测解码草稿路径。改运行时可以更早发现接口回归。",
+      "key_claims": [
+        "11 月 28 日合并进 llama.cpp 的 #28815 把此前只在慢套件跑或被停用的一部分服务器用例接进快速测试。",
+        "测试模型从 31 层 Qwen3.5 裁到 6 层，再用恢复训练保持稳定输出。模型的文本部分和多词元预测头约 95M 参数，另有视觉塔，三个支路共用一个测试件。",
+        "PR 作者报告 CPU 上约 11 秒跑完 13 个用例，覆盖指定工具调用、图中文字识别和推测解码草稿路径。改运行时可以更早发现接口回归。",
+        "测试模型以确定、易核对的输出为目标，无法代表大模型的精度和吞吐。量化版也无法通过一项严格的草稿一致性测试。"
+      ]
+    }
+  ]
+}

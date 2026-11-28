@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "label": "1.59B 训练状态",
+      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-1B",
+      "section": "SwaFlow 把模型训练到一半的状态也公开了"
+    },
+    {
+      "label": "3B 训练状态",
+      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-3B",
+      "section": "SwaFlow 把模型训练到一半的状态也公开了"
+    },
+    {
+      "label": "自回归对照",
+      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-AR-1B",
+      "section": "SwaFlow 把模型训练到一半的状态也公开了"
+    },
+    {
+      "label": "训练代码",
+      "url": "https://github.com/swallow-llm/swaflow-suite",
+      "section": "SwaFlow 把模型训练到一半的状态也公开了"
+    },
+    {
+      "label": "检查点清单",
+      "url": "https://huggingface.co/tokyotech-llm/SwaFlow-1B/raw/main/states.csv",
+      "section": "SwaFlow 把模型训练到一半的状态也公开了"
+    },
+    {
+      "label": "0.29.0 发布说明",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "section": "Qwen Code 让项目记忆跟着工作区走"
+    },
+    {
+      "label": "工作区记忆改动",
+      "url": "https://github.com/QwenLM/qwen-code/pull/18230",
+      "section": "Qwen Code 让项目记忆跟着工作区走"
+    },
+    {
+      "label": "托管恢复改动",
+      "url": "https://github.com/QwenLM/qwen-code/pull/18463",
+      "section": "Qwen Code 让项目记忆跟着工作区走"
+    },
+    {
+      "label": "记忆归属设计",
+      "url": "https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/design/auto-memory/worktree-memory-ownership.md",
+      "section": "Qwen Code 让项目记忆跟着工作区走"
+    },
+    {
+      "label": "llama.cpp 合入记录",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/28815",
+      "section": "llama.cpp 用小模型把三条推理路径带进快速测试"
+    },
+    {
+      "label": "测试模型与文件说明",
+      "url": "https://huggingface.co/Serveurperso/small-test",
+      "section": "llama.cpp 用小模型把三条推理路径带进快速测试"
+    }
+  ]
+}
