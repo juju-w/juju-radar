@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "minicpm5-runtime-support",
+      "title": "MiniCPM5 的两套推理实现先合入主线",
+      "category": "基础模型 / 推理引擎",
+      "score": 8.5,
+      "url": "https://github.com/vllm-project/vllm/pull/69127",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/pull/32644",
+        "https://github.com/OpenBMB/MiniCPM-V-Apps"
+      ],
+      "event_time": "2026-11-29T09:51:02Z",
+      "published_at": "2026-11-29T09:51:02Z",
+      "window_status": "within_window",
+      "reason": "框架维护者可以分别检验服务端的 BF16/低精度路径和 GGUF 路径。开发者可先核查各自工具链的实现和回归条件，等权重可用再做端到端测量。",
+      "key_claims": [
+        "vLLM 与 llama.cpp 当日分别合入 MiniCPM5-15B-A2.5B 原生推理适配，DSpark 草稿机制均有实现路径。",
+        "vLLM 接上带门控的分组查询注意力、FP32 专家路由和现有混合专家内核。llama.cpp 接入 GGUF 模型加载及前向计算，两者均暴露中间表示供 DSpark 草拟后续词元。",
+        "框架维护者可以分别检验服务端的 BF16/低精度路径和 GGUF 路径。开发者可先核查各自工具链的实现和回归条件，等权重可用再做端到端测量。",
+        "官方 Hugging Face 主权重和移动端 GGUF 链接均返回 HTTP 401，不能认定公开可下载。作者的 DSpark 对照只有少量提示和内部工件，未提供普遍提速结论。"
+      ]
+    },
+    {
+      "id": "vllm-amd-dcp",
+      "title": "vLLM 让 AMD 解码卡分开保存上下文缓存",
+      "category": "芯片算力 / 分离式推理",
+      "score": 9,
+      "url": "https://github.com/vllm-project/vllm/pull/64722",
+      "related_urls": [
+        "https://github.com/vllm-project/vllm/commit/6d779a4ff1f8d1e5dd4c7990bb8c314f40b9cba5"
+      ],
+      "event_time": "2026-11-29T14:02:39Z",
+      "published_at": "2026-11-29T14:02:39Z",
+      "window_status": "within_window",
+      "reason": "作者以 8 张 MI355X 测 DeepSeek-R1，在指定重解码负载下，解码侧可用缓存容量约为旧配置的 3.9 倍，完成 640 个请求，原配置有 214 个因解码缓存块超时；每卡输出提升 19%。",
+      "key_claims": [
+        "vLLM 在 ROCm 的 MoRIIO 写入模式中加入预填充端与解码端采用不同上下文分片布局的支持。",
+        "预填充端按解码端每张卡实际保有的词元，把注意力缓存写入相应分片。解码端可以沿上下文切分缓存，减轻某些模型在多卡间的重复存储。",
+        "作者以 8 张 MI355X 测 DeepSeek-R1，在指定重解码负载下，解码侧可用缓存容量约为旧配置的 3.9 倍，完成 640 个请求，原配置有 214 个因解码缓存块超时；每卡输出提升 19%。",
+        "结果是指定模型、硬件、连接器、张量并行及解码上下文并行组合的作者测试。切片要匹配支持的布局，不能套到所有模型或所有 AMD 集群。"
+      ]
+    },
+    {
+      "id": "antigravity-disk-compact",
+      "title": "Antigravity 开始清理本地会话文件的重复记录",
+      "category": "Agent / 会话存储",
+      "score": 8,
+      "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20",
+      "related_urls": [
+        "https://antigravity.google/docs/commands/compact"
+      ],
+      "event_time": "2026-11-29T03:17:42Z",
+      "published_at": "2026-11-29T03:17:42Z",
+      "window_status": "within_window",
+      "reason": "保存很多编码轨迹的用户可以管理归档文件体积。外部脚本可以识别恢复失败，避免把误开的新会话当成原任务续跑。",
+      "key_claims": [
+        "Antigravity CLI 1.5.20 新增静置会话的本地文件压缩，并让无效会话 ID 的无界面调用返回非零退出码。",
+        "磁盘压缩剔除重复的轮次元数据，保留原文件作备份，可预览影响与撤销。模型上下文的 /compact 另行总结对话以腾出上下文空间。",
+        "保存很多编码轨迹的用户可以管理归档文件体积。外部脚本可以识别恢复失败，避免把误开的新会话当成原任务续跑。",
+        "手册没有测量典型可省比例。备份也占用空间，实际回收取决于旧会话的重复程度和是否清理备份。压缩磁盘文件没有新的上下文费用结论。"
+      ]
+    }
+  ]
+}

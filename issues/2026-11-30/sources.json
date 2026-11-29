@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "label": "vLLM 模型适配",
+      "url": "https://github.com/vllm-project/vllm/pull/69127",
+      "section": "MiniCPM5 的两套推理实现先合入主线"
+    },
+    {
+      "label": "llama.cpp 模型适配",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32644",
+      "section": "MiniCPM5 的两套推理实现先合入主线"
+    },
+    {
+      "label": "OpenBMB 客户端仓库",
+      "url": "https://github.com/OpenBMB/MiniCPM-V-Apps",
+      "section": "MiniCPM5 的两套推理实现先合入主线"
+    },
+    {
+      "label": "MoRIIO 合入记录与测试",
+      "url": "https://github.com/vllm-project/vllm/pull/64722",
+      "section": "vLLM 让 AMD 解码卡分开保存上下文缓存"
+    },
+    {
+      "label": "上游提交",
+      "url": "https://github.com/vllm-project/vllm/commit/6d779a4ff1f8d1e5dd4c7990bb8c314f40b9cba5",
+      "section": "vLLM 让 AMD 解码卡分开保存上下文缓存"
+    },
+    {
+      "label": "Antigravity CLI 1.5.20",
+      "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20",
+      "section": "Antigravity 开始清理本地会话文件的重复记录"
+    },
+    {
+      "label": "对话上下文压缩说明",
+      "url": "https://antigravity.google/docs/commands/compact",
+      "section": "Antigravity 开始清理本地会话文件的重复记录"
+    }
+  ]
+}
