@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "clipstral-mistral",
+      "title": "Mistral 把视频和多语种文字放进同一个索引",
+      "category": "基础模型 / 多模态检索",
+      "score": 9,
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "related_urls": [
+        "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b",
+        "https://github.com/mistralai/mistral-multimodal-embed"
+      ],
+      "event_time": "2026-11-30T12:00:18Z",
+      "published_at": "2026-11-30T12:00:18Z",
+      "window_status": "within_window",
+      "reason": "素材库可离线建立一套向量索引，用多语种文字查找图片、用图片查找相似片段。部署者可以在自己的素材库检验召回和延迟。",
+      "key_claims": [
+        "Mistral 发布 12.4 亿参数的 Apache 2.0 多模态检索权重、推理代码和技术报告。",
+        "图像按原宽高比例编码。视频逐帧提取图像特征，再让四层时空编码器交换各帧的信息。文字、图像和视频片段最终都投到 1,024 维向量空间。",
+        "素材库可离线建立一套向量索引，用多语种文字查找图片、用图片查找相似片段。部署者可以在自己的素材库检验召回和延迟。",
+        "作者评测中 8B 的 Qwen3-VL-Embedding 两项检索分数均更高。训练和评测以 16 帧短片段为主，稀有瞬间、长视频和文档检索需要另测。"
+      ]
+    },
+    {
+      "id": "seed-audio-15",
+      "title": "Seed Audio 1.5 看画面配声，按要求分轨",
+      "category": "视觉与音频 / 音频生成",
+      "score": 8.5,
+      "url": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "related_urls": [
+        "https://www.ithome.com/1/034/440.htm"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window",
+      "reason": "后期人员可复用环境声并单独重做某个角色的配音，或调整特定声效的音量和位置。",
+      "key_claims": [
+        "Seed Audio 1.5 加上视频参考、按角色或声音类别分轨，单次最长音频由约两分钟增至六分钟。",
+        "模型把视频、文本及参考音频对齐到同一条时间线来生成配声。另一条分离路径按文字指定的目标从混音中提取声音。",
+        "后期人员可复用环境声并单独重做某个角色的配音，或调整特定声效的音量和位置。",
+        "成功率出自厂商主观评估。多人重叠讲话、对白与配乐频段重合及长镜头口型对齐仍须用实际素材复测。公告确认即梦等入口，未核实全量 API 开放。"
+      ]
+    },
+    {
+      "id": "multiverse-tool-approval",
+      "title": "MultiVerse 把会不会先问用户纳入智能体评测",
+      "category": "Agent / 工具使用评测",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2611.37957",
+      "related_urls": [
+        "https://arxiv.org/html/2611.37957v1",
+        "https://multiverse-benchmark.com/",
+        "https://rss.arxiv.org/rss/cs.AI"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window",
+      "reason": "可以给跨邮箱、日历或企业应用的智能体加缺参数的对照测试，测问询和业务结果两套指标。部分模型换框架后，同一任务设置的结果变化逾 10 个百分点。",
+      "key_claims": [
+        "MultiVerse 在同一套模拟多服务任务上，比较 12 个模型和 5 套执行框架，并拆开评估最终状态、行为要求和澄清。",
+        "在 35 个模拟服务、809 个工具中，有的任务刻意留下一项仅模拟用户知道的信息。评测从固定服务初始状态起步，用终态断言及模型评审分别检查结果和行为。",
+        "可以给跨邮箱、日历或企业应用的智能体加缺参数的对照测试，测问询和业务结果两套指标。部分模型换框架后，同一任务设置的结果变化逾 10 个百分点。",
+        "服务为模拟实现，框架受同一测试配额和配置约束。29.5% 指多轮澄清设置中的尝试，并非线上总体概率。"
+      ]
+    },
+    {
+      "id": "aws-quick-kiro-bridge",
+      "title": "AWS Quick 能把研究简报交给本机 Kiro",
+      "category": "Agent / 工作流预览",
+      "score": 8,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+      "related_urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+      ],
+      "event_time": "2026-11-30T00:58:00Z",
+      "published_at": "2026-11-30T00:58:00Z",
+      "window_status": "within_window",
+      "reason": "业务人员可把研究上下文连同需求交给编码工具，预览亦提供跨 Quick 与 Kiro 的区域内点数池。",
+      "key_claims": [
+        "AWS 同日公布 Quick 与本机 Kiro 的任务交接预览，以及从邮件、会议等来源主动发现变化的预览。",
+        "Quick 把搜集到的材料组织成任务简报，启动本机 Kiro 会话并跟进多个会话。另一项预览可检测项目相关变更，准备后续动作并等待批准。",
+        "业务人员可把研究上下文连同需求交给编码工具，预览亦提供跨 Quick 与 Kiro 的区域内点数池。",
+        "Kiro 联动是申请制预览，官文列出美东弗吉尼亚北部与法兰克福。授权范围、交接质量和实际节省的往返次数还需要实测。"
+      ]
+    },
+    {
+      "id": "anthropic-training-timing",
+      "title": "Anthropic 把下一模型的预训练推迟至少六周",
+      "category": "公司战略 / 训练治理",
+      "score": 8.5,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "related_urls": [],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window",
+      "reason": "将训练启动和新模型参与能力研发设为两道可分别观察的门槛，给团队及外部评估留出时间。",
+      "key_claims": [
+        "CEO 首次在这篇文章中给出具体月份，下一模型原拟 11 月启动的预训练推至次年 1 月，至少六周，并宣布一项为期 14 天的内部试验规则。",
+        "公司给权重安全和模型对齐留出整改时间。另规定，每次训练出推动能力前沿的模型后，前 14 天暂停用它来提升后续模型的能力，满足安全门槛后可做安全工作。",
+        "将训练启动和新模型参与能力研发设为两道可分别观察的门槛，给团队及外部评估留出时间。",
+        "小规模内部研发持续。公司称延期是主动决策。1 月为计划时间，安全进展不足时可能继续延后，14 天试验成效尚无数据。"
+      ]
+    }
+  ]
+}

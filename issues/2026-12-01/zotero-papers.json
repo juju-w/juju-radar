@@ -1,0 +1,289 @@
+{
+  "issue_date": "2026-12-01",
+  "papers": [
+    {
+      "id": "mistral-clipstral-report",
+      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+      "url": "https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b",
+      "pdf_url": "https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b.pdf",
+      "doi": null,
+      "published_date": "2026-11-30",
+      "item_type": "report",
+      "tags": [
+        "Juju Radar",
+        "多模态检索",
+        "视频理解",
+        "待阅读"
+      ],
+      "note": "Clipstral 是 12.4 亿参数的多模态嵌入模型。ViT 按原宽高比例处理图像和逐帧视频特征。视频额外用四层时空编码器处理帧间信号，与文字经过各自路径投到 1,024 维共享空间。\n\n入选依据是发布页、公开权重及全文均可检查。作者的 37 项零样本评测里，在比较的 40 亿参数以内模型中，Clipstral 的图文与视频检索平均首位召回领先。8B Qwen3-VL-Embedding 参照在两项检索上更高。\n\n视频训练评测主要用 16 帧短片段。长视频中的瞬时事件、文字密集文档和自有素材上的延迟需要分别复测。无补看。\n\n原文 https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-01/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Tomasini, Umberto",
+        "Baldassarre, Federico",
+        "Menneer, Rupert",
+        "Futeral, Matthieu",
+        "Somerville Roberts, Josselin",
+        "Andre, Matthieu",
+        "Thimonier, Hugo",
+        "Cha, Sean",
+        "Tep, Kilian",
+        "Gottlob, Emmanuel",
+        "Hodan, Tomas",
+        "Vaze, Sagar"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Umberto",
+          "lastName": "Tomasini"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Federico",
+          "lastName": "Baldassarre"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rupert",
+          "lastName": "Menneer"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Matthieu",
+          "lastName": "Futeral"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Josselin",
+          "lastName": "Somerville Roberts"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Matthieu",
+          "lastName": "Andre"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hugo",
+          "lastName": "Thimonier"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sean",
+          "lastName": "Cha"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kilian",
+          "lastName": "Tep"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Emmanuel",
+          "lastName": "Gottlob"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tomas",
+          "lastName": "Hodan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sagar",
+          "lastName": "Vaze"
+        }
+      ],
+      "publicationTitle": "Mistral AI"
+    },
+    {
+      "id": "arxiv-2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "pdf_url": "https://arxiv.org/pdf/2611.37957",
+      "doi": null,
+      "published_date": "2026-11-27",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "智能体评测",
+        "工具使用",
+        "待阅读"
+      ],
+      "note": "MultiVerse 使用 35 个模拟服务、809 个工具，对比 12 个模型及五套执行框架。固定初始状态和可执行断言用于判断结果，多轮用户模拟器用于测试缺信息时能否发起澄清，同时记录遵循过程指令的情况。\n\n入选依据是其把问询与最终任务完成分开。论文报告多轮澄清设置中 29.5% 的尝试未向用户询问所需信息。模型更换执行框架后，表现既可上升也可下降。\n\n服务、用户及部分评分为模拟，框架经测试配置约束。v1 提交为 2026-11-27，11 月 30 日 arXiv 官方公告批次核实。无补看。\n\n原文 https://arxiv.org/abs/2611.37957\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-01/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Yang, Sohee",
+        "Gun, Selcuk",
+        "Kassner, Nora",
+        "Mosquera-Gómez, Rafael",
+        "Chang, Minsuk",
+        "Jun, Yennie",
+        "Shangguan, Yuan",
+        "Liu, Julie",
+        "Shtacher, Idan Heimlich",
+        "Bevilacqua, Michele",
+        "Song, Yang",
+        "Rao, Abhijit",
+        "Lee, Sun Jae",
+        "Zhu, Eric",
+        "Li, Chenmei",
+        "Jain, Palak",
+        "Gupta, Abhirut",
+        "Zhu, Jifan",
+        "Narayan, Shashi",
+        "Lee, Stephan",
+        "Kolhar, Prateek",
+        "Rayasam, Anirudha",
+        "Li, Xiaowei",
+        "Bollacker, Kurt",
+        "Mattson, Peter",
+        "Geva, Mor",
+        "Bartolo, Max",
+        "Riedel, Sebastian"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Sohee",
+          "lastName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Selcuk",
+          "lastName": "Gun"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nora",
+          "lastName": "Kassner"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rafael",
+          "lastName": "Mosquera-Gómez"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Minsuk",
+          "lastName": "Chang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yennie",
+          "lastName": "Jun"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuan",
+          "lastName": "Shangguan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Julie",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Idan Heimlich",
+          "lastName": "Shtacher"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Michele",
+          "lastName": "Bevilacqua"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yang",
+          "lastName": "Song"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Abhijit",
+          "lastName": "Rao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sun Jae",
+          "lastName": "Lee"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eric",
+          "lastName": "Zhu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chenmei",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Palak",
+          "lastName": "Jain"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Abhirut",
+          "lastName": "Gupta"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jifan",
+          "lastName": "Zhu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Shashi",
+          "lastName": "Narayan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Stephan",
+          "lastName": "Lee"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Prateek",
+          "lastName": "Kolhar"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anirudha",
+          "lastName": "Rayasam"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xiaowei",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kurt",
+          "lastName": "Bollacker"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Peter",
+          "lastName": "Mattson"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mor",
+          "lastName": "Geva"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Max",
+          "lastName": "Bartolo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sebastian",
+          "lastName": "Riedel"
+        }
+      ],
+      "date_kind": "submitted"
+    }
+  ]
+}
