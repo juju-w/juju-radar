@@ -1,0 +1,381 @@
+{
+  "issue_date": "2026-12-02",
+  "papers": [
+    {
+      "id": "arxiv-2611.41846",
+      "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "url": "https://arxiv.org/abs/2611.41846",
+      "pdf_url": "https://arxiv.org/pdf/2611.41846",
+      "doi": null,
+      "published_date": "2026-11-30",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "机器人",
+        "操作策略",
+        "待阅读"
+      ],
+      "note": "Harness² 让外层编码智能体在仿真中分解操作，通过专家接管定位失败来自感知或控制，并训练视觉定位器、闭环视觉动作技能，或调用脚本。冻结的内层工具包在双臂真机执行。\n\n值得记录的是将任务失败变成可测的逐阶段诊断。RoboDojo 八项精细操作作者均值为 69.0%，此前各任务最好成绩均值为 38.5%。真机三项每项 10 次，两个插入各 9 次成功，装蛋 5 次。\n\n仿真资产、物体 CAD、校准与测试同型硬件限制泛化。11 月 30 日是提交日，12 月 1 日官方公告批次，属本期新增。\n\n原文 https://arxiv.org/abs/2611.41846\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-02/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Li, Zekai",
+        "Yu, Jiayi",
+        "Zhang, Jinlu",
+        "Wei, Leyao",
+        "Liu, Xinze",
+        "Qi, Zekun",
+        "Wan, Yuxuan",
+        "Niu, Luyang",
+        "Liang, Sikai",
+        "Yu, Ruixi",
+        "Chen, Xuchuan",
+        "Cao, Zhuo",
+        "Liu, Dairu",
+        "Zhang, Yintianrun",
+        "Zhang, YingSheng",
+        "Wang, He",
+        "Wang, Yizhou",
+        "Yi, Li"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Zekai",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiayi",
+          "lastName": "Yu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jinlu",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Leyao",
+          "lastName": "Wei"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xinze",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zekun",
+          "lastName": "Qi"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuxuan",
+          "lastName": "Wan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Luyang",
+          "lastName": "Niu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sikai",
+          "lastName": "Liang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ruixi",
+          "lastName": "Yu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xuchuan",
+          "lastName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zhuo",
+          "lastName": "Cao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dairu",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yintianrun",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "YingSheng",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "He",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yizhou",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Li",
+          "lastName": "Yi"
+        }
+      ],
+      "date_kind": "submitted"
+    },
+    {
+      "id": "deepmind-dataset-curator-20261201",
+      "title": "Accurate Scientific Dataset Curation with Gemini",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "pdf_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "doi": null,
+      "published_date": "2026-12-01",
+      "item_type": "report",
+      "tags": [
+        "Juju Radar",
+        "文献数据提取",
+        "证据溯源",
+        "待阅读"
+      ],
+      "note": "Dataset Curator 先用澄清对话和结构化字段约定目标，然后检索论文并解析正文、图表和补充材料。中大型集合可分批抽取，界面把单条记录连回 PDF 对应位置。\n\n入选原因在于将原始出处纳入输出，便于研究者复核。作者的 12 项研究集合覆盖 1,036 篇论文，Carbon 的平均 F1 为 0.65。\n\n结果衡量指定提取字段，成本仅按公开 API 标价且不含宿主成本。需要逐项核对跨表、缺全文和复杂字段，本期随发布归档。\n\n原文 https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-02/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Willmore, Lindsay",
+        "Hariz, Elias",
+        "Tang, Silu",
+        "Mazumdar, Anoushka",
+        "Wong, Elisa Lai H.",
+        "Naciri, Mouad",
+        "Kremling, Karl",
+        "Leung, Nigel",
+        "Ramanan, Abi",
+        "Pati, Sailesh",
+        "Blackwell, Sam",
+        "King, James",
+        "Applebaum, Taylor",
+        "Wimalasiri, Eranga M.",
+        "Karunaratne, Asha S.",
+        "Fernando, Nirmana S.",
+        "Maveesha, Dakshini",
+        "Bandara, Binudi",
+        "Jinasena, Nimesha K.",
+        "Mayes, Sean",
+        "Kohli, Pushmeet"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Lindsay",
+          "lastName": "Willmore"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elias",
+          "lastName": "Hariz"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Silu",
+          "lastName": "Tang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anoushka",
+          "lastName": "Mazumdar"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Elisa Lai H.",
+          "lastName": "Wong"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mouad",
+          "lastName": "Naciri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Karl",
+          "lastName": "Kremling"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nigel",
+          "lastName": "Leung"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Abi",
+          "lastName": "Ramanan"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sailesh",
+          "lastName": "Pati"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sam",
+          "lastName": "Blackwell"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "James",
+          "lastName": "King"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Taylor",
+          "lastName": "Applebaum"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Eranga M.",
+          "lastName": "Wimalasiri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Asha S.",
+          "lastName": "Karunaratne"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nirmana S.",
+          "lastName": "Fernando"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dakshini",
+          "lastName": "Maveesha"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Binudi",
+          "lastName": "Bandara"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Nimesha K.",
+          "lastName": "Jinasena"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sean",
+          "lastName": "Mayes"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Pushmeet",
+          "lastName": "Kohli"
+        }
+      ],
+      "publicationTitle": "Google DeepMind"
+    },
+    {
+      "id": "deepmind-citation-checker-20261130",
+      "title": "Checking Scientific Citations with Antigravity",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "pdf_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "doi": null,
+      "published_date": "2026-11-30",
+      "item_type": "report",
+      "tags": [
+        "Juju Radar",
+        "引文验证",
+        "证据溯源",
+        "待阅读"
+      ],
+      "note": "Citation Checker 从手稿解析参考文献和归因于引用的具体论断，前者匹配文献库，后者在可获取的原文中找支持证据，界面并排高亮论断及来源段落。\n\n入选原因在于可区分虚构参考文献和真实文献被过度解读。报告在 17 篇稿件、969 条引文上评估文献存在性，问题识别精确率 90.2%，召回 70.1%。\n\n样本构成、可获取全文和论断的可判定性影响结果，筛查仍需作者复核。报告封面署 11 月 30 日，随 12 月 1 日工具发布关联收录。\n\n原文 https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-02/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Welbl, Johannes",
+        "Cemgil, Taylan",
+        "Mazumdar, Anoushka",
+        "Naciri, Mouad",
+        "Kohli, Pushmeet"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Johannes",
+          "lastName": "Welbl"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Taylan",
+          "lastName": "Cemgil"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anoushka",
+          "lastName": "Mazumdar"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mouad",
+          "lastName": "Naciri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Pushmeet",
+          "lastName": "Kohli"
+        }
+      ],
+      "publicationTitle": "Google DeepMind"
+    },
+    {
+      "id": "arxiv-2611.39858",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "url": "https://arxiv.org/abs/2611.39858",
+      "pdf_url": "https://arxiv.org/pdf/2611.39858",
+      "doi": null,
+      "published_date": "2026-11-29",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "权重编辑",
+        "视觉语言模型",
+        "待阅读"
+      ],
+      "note": "研究让 Claude Opus 5.5 不使用反向传播，通过有预算的前向迭代直接编辑 Qwen3.5-0.8B，编辑方案冻结后，在独立机器用私有测试集验收。\n\n英语 OCR 的字符错误率由 0.67 降至 0.36。数学练习的短输出惩罚让编辑偏向更早给出答案，MathVision 两个版本分别从 24.8% 降至 19.9%、17.1%。入选依据是同文公开正负结果并说明评测机制。\n\n仅研究一种底座和一个编辑智能体，私有测试缺提示或微调对照。11 月 29 日是提交日，12 月 1 日官方公告批次，本期非补看。\n\n原文 https://arxiv.org/abs/2611.39858\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-02/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Hennara, Khalil",
+        "Hreden, Muhammad",
+        "Chrouf, Sara",
+        "AlModhayan, Safwan"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Khalil",
+          "lastName": "Hennara"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Muhammad",
+          "lastName": "Hreden"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sara",
+          "lastName": "Chrouf"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Safwan",
+          "lastName": "AlModhayan"
+        }
+      ],
+      "date_kind": "submitted"
+    }
+  ]
+}

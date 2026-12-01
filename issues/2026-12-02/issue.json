@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-02",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "amazon-ergo-sram",
+      "title": "亚马逊开放 Ergo 权重，用 SRAM 加速生成",
+      "category": "基础模型 / 推理部署",
+      "score": 9.5,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "related_urls": [
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+      ],
+      "event_time": "2026-12-01T17:45:05.191Z",
+      "published_at": "2026-12-01T17:45:05.191Z",
+      "window_status": "within_window",
+      "reason": "开发团队可用同版公开权重做自托管或用 Bedrock 验收。输出很长的任务可把解码耗时拆出来检查。",
+      "key_claims": [
+        "亚马逊在 Bedrock 提供 Ergo，并公开已量化权重。Trainium3SR 分离提示预填充与逐词元生成，进入有限预览。",
+        "Ergo 是每词元激活 550 亿参数的混合专家模型。普通 Bedrock 使用 Trainium3。Trainium3SR 的 SRAM 芯片接管解码，让生成阶段更少受外部显存带宽约束。",
+        "开发团队可用同版公开权重做自托管或用 Bedrock 验收。输出很长的任务可把解码耗时拆出来检查。",
+        "400+ 和最高 2,200 词元每秒对应不同硬件路径，后一项处于有限预览，缺少可并列的批量与时延口径。权重按专用条款发布。"
+      ]
+    },
+    {
+      "id": "nvidia-cerebras-split",
+      "title": "英伟达处理提示，Cerebras 接手生成",
+      "category": "芯片算力 / 分离式推理",
+      "score": 9,
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "related_urls": [
+        "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+      ],
+      "event_time": "2026-12-01T10:00:00Z",
+      "published_at": "2026-12-01T10:00:00Z",
+      "window_status": "within_window",
+      "reason": "部署者可以分别扩预填充和解码容量，并把空闲的 NVIDIA 卡分回其他任务。",
+      "key_claims": [
+        "英伟达与 Cerebras 公布多年合作与首个异构推理参考架构。Cerebras Cloud 正在部署。",
+        "GB300 NVL72 负责提示预填充，CS-3 负责解码。Dynamo 按缓存调度，KVPortal 通过支持远程直接内存访问的以太网转交键值缓存。",
+        "部署者可以分别扩预填充和解码容量，并把空闲的 NVIDIA 卡分回其他任务。",
+        "厂商称已启动部分客户机房部署，云端可用预计在本年内。联合公告未给出同工作负载下的端到端对照和每兆瓦吞吐数据。"
+      ]
+    },
+    {
+      "id": "step5-general-api",
+      "title": "阶跃公布 Step 5 正式 API 和任务耗用",
+      "category": "基础模型 / Agent 推理",
+      "score": 8.5,
+      "url": "https://x.com/StepFun_ai/status/2127593712020799889",
+      "related_urls": [
+        "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+        "https://artificialanalysis.ai/models/step-5"
+      ],
+      "event_time": "2026-12-01T02:40:44Z",
+      "published_at": "2026-12-01T02:40:44Z",
+      "window_status": "within_window",
+      "reason": "可以按用例给推理设预算，并用每项成功交付的费用比较 Preview 和正式版。",
+      "key_claims": [
+        "阶跃在 12 月 1 日公布 Step 5 的正式 API 和对照结果，区分正式版与先前伙伴端的 HungerG/Step 5。",
+        "稀疏混合专家总参 6000 亿，每词元激活 270 亿。API 提供五档推理强度，模型在团队的基准口径下以更少输出词元完成任务。",
+        "可以按用例给推理设预算，并用每项成功交付的费用比较 Preview 和正式版。",
+        "40 对 29 可用 Artificial Analysis 对照，平均每项少 53% 的输出词元是阶跃自己的统计口径。正式版权重仍待开放，第三方平台可用时间早于本次公告。"
+      ]
+    },
+    {
+      "id": "harness2-galbot",
+      "title": "Harness² 先找机械臂卡在哪一步，再训练工具",
+      "category": "机器人 / 精细操作",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2611.41846",
+      "related_urls": [
+        "https://arxiv.org/html/2611.41846v1",
+        "https://galaxygeneralrobotics.github.io/Harness-2/"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window",
+      "reason": "八项 RoboDojo 精细操作作者报平均成功率 69.0%，此前每任务最佳平均 38.5%。真机两种插入各 9/10，装鸡蛋 5/10。",
+      "key_claims": [
+        "研究让编码智能体在仿真中为不同操作阶段训练视觉定位器和动作技能，将冻结工具迁到真机。",
+        "逐阶段替换成仿真专家以诊断失败来自坐标判断还是动作执行，再给该段训练专用定位器、动作策略或脚本，返回首个失败阶段复测。",
+        "八项 RoboDojo 精细操作作者报平均成功率 69.0%，此前每任务最佳平均 38.5%。真机两种插入各 9/10，装鸡蛋 5/10。",
+        "真实场景仅同一型双臂、每项 10 次试验。真机物体由仿真资产打印，依赖校准、CAD 与任务模拟器，未核到公开的训练实现。"
+      ]
+    },
+    {
+      "id": "deepmind-literature-tools",
+      "title": "DeepMind 让论文表格和引文都能回到原文",
+      "category": "AI for Science / 文献核验",
+      "score": 8.5,
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "related_urls": [
+        "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+        "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf"
+      ],
+      "event_time": "2026-12-01T17:00:00Z",
+      "published_at": "2026-12-01T17:00:00Z",
+      "window_status": "within_window",
+      "reason": "做综述的人可逐条核回提取表格，处理引文时可直接跳到原文段落看语境，避免手动重找两份 PDF。",
+      "key_claims": [
+        "Scientific Literature 插件加入 Dataset Curator 和 Citation Checker，公开两份技术报告。",
+        "先确认字段和单位，再解析正文、图表及附件并按文献提取数据。校验器分别检查参考文献是否有真实记录、引用的论断是否获原文支持。",
+        "做综述的人可逐条核回提取表格，处理引文时可直接跳到原文段落看语境，避免手动重找两份 PDF。",
+        "作者的跨自然、物理、社会科学 12 项集合上 Carbon 平均 F1 0.65。引文存在性检查报告召回 70.1%，全文不足和细微论断依赖人工复核。"
+      ]
+    },
+    {
+      "id": "wsp-vlm-retest",
+      "title": "改权重让 OCR 少出错，数学测试却掉分",
+      "category": "开源与论文 / 权重编辑",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2611.39858",
+      "related_urls": [
+        "https://arxiv.org/html/2611.39858v1",
+        "https://github.com/misraj-ai/wsp-vlm",
+        "https://huggingface.co/datasets/Misraj/wsp_bundle/tree/main"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window",
+      "reason": "英语 OCR 的作者私有测试字符错误率从 0.67 降至 0.36，有望用于局部输出问题的可审计修补。",
+      "key_claims": [
+        "一项复验用 Claude Opus 5.5 在无反向传播条件下反复改 Qwen3.5-0.8B，在独立机器上以未公开测试集验证。",
+        "根据前向输出诊断后对少量位置做定向调整，修复输出格式、漏截或重复。数学练习中的 256 词元限制给了编辑器偏向短答案的激励。",
+        "英语 OCR 的作者私有测试字符错误率从 0.67 降至 0.36，有望用于局部输出问题的可审计修补。",
+        "MathVision 的两组数学编辑从基线 24.8% 降至 19.9% 与 17.1%。单一模型和代理、无私有集提示或微调对照，且每任务只有两次编辑。"
+      ]
+    }
+  ]
+}

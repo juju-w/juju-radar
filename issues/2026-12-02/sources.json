@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "label": "Ergo 发布与评测",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "section": "亚马逊开放 Ergo 权重，用 SRAM 加速生成"
+    },
+    {
+      "label": "模型权重",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "section": "亚马逊开放 Ergo 权重，用 SRAM 加速生成"
+    },
+    {
+      "label": "Trainium3SR 说明",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "section": "亚马逊开放 Ergo 权重，用 SRAM 加速生成"
+    },
+    {
+      "label": "Bedrock 上线公告",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "section": "亚马逊开放 Ergo 权重，用 SRAM 加速生成"
+    },
+    {
+      "label": "权重许可",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html",
+      "section": "亚马逊开放 Ergo 权重，用 SRAM 加速生成"
+    },
+    {
+      "label": "英伟达联合公告",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "section": "英伟达处理提示，Cerebras 接手生成"
+    },
+    {
+      "label": "Cerebras 参考设计",
+      "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "section": "英伟达处理提示，Cerebras 接手生成"
+    },
+    {
+      "label": "阶跃正式发布",
+      "url": "https://x.com/StepFun_ai/status/2127593712020799889",
+      "section": "阶跃公布 Step 5 正式 API 和任务耗用"
+    },
+    {
+      "label": "API 文档",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+      "section": "阶跃公布 Step 5 正式 API 和任务耗用"
+    },
+    {
+      "label": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/step-5",
+      "section": "阶跃公布 Step 5 正式 API 和任务耗用"
+    },
+    {
+      "label": "论文摘要",
+      "url": "https://arxiv.org/abs/2611.41846",
+      "section": "Harness² 先找机械臂卡在哪一步，再训练工具"
+    },
+    {
+      "label": "实验方法与结果",
+      "url": "https://arxiv.org/html/2611.41846v1",
+      "section": "Harness² 先找机械臂卡在哪一步，再训练工具"
+    },
+    {
+      "label": "真机演示与项目页",
+      "url": "https://galaxygeneralrobotics.github.io/Harness-2/",
+      "section": "Harness² 先找机械臂卡在哪一步，再训练工具"
+    },
+    {
+      "label": "DeepMind 项目公告",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "section": "DeepMind 让论文表格和引文都能回到原文"
+    },
+    {
+      "label": "数据整理报告",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "section": "DeepMind 让论文表格和引文都能回到原文"
+    },
+    {
+      "label": "引文核验报告",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "section": "DeepMind 让论文表格和引文都能回到原文"
+    },
+    {
+      "label": "论文摘要",
+      "url": "https://arxiv.org/abs/2611.39858",
+      "section": "改权重让 OCR 少出错，数学测试却掉分"
+    },
+    {
+      "label": "完整实验",
+      "url": "https://arxiv.org/html/2611.39858v1",
+      "section": "改权重让 OCR 少出错，数学测试却掉分"
+    },
+    {
+      "label": "核验代码",
+      "url": "https://github.com/misraj-ai/wsp-vlm",
+      "section": "改权重让 OCR 少出错，数学测试却掉分"
+    },
+    {
+      "label": "实验工件",
+      "url": "https://huggingface.co/datasets/Misraj/wsp_bundle/tree/main",
+      "section": "改权重让 OCR 少出错，数学测试却掉分"
+    }
+  ]
+}
