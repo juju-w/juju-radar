@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "section": "Freehand 把规划和上下文整理交回模型"
+    },
+    {
+      "label": "实验全文",
+      "url": "https://arxiv.org/html/2612.02442v1",
+      "section": "Freehand 把规划和上下文整理交回模型"
+    },
+    {
+      "label": "微软项目页",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "section": "Freehand 把规划和上下文整理交回模型"
+    },
+    {
+      "label": "代码与对照结果",
+      "url": "https://github.com/microsoft/FreeHand",
+      "section": "Freehand 把规划和上下文整理交回模型"
+    },
+    {
+      "label": "开放公告",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "section": "ChatGPT Plus 开放可持续接手任务的 Dots"
+    },
+    {
+      "label": "扩区系统卡",
+      "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+      "section": "ChatGPT Plus 开放可持续接手任务的 Dots"
+    },
+    {
+      "label": "官方社区发布记录",
+      "url": "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021",
+      "section": "ChatGPT Plus 开放可持续接手任务的 Dots"
+    },
+    {
+      "label": "功能与使用说明",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "section": "ChatGPT Plus 开放可持续接手任务的 Dots"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.02432",
+      "section": "OpenEmbed 公开多模态检索的后训练配方"
+    },
+    {
+      "label": "训练及消融全文",
+      "url": "https://arxiv.org/html/2612.02432v1",
+      "section": "OpenEmbed 公开多模态检索的后训练配方"
+    },
+    {
+      "label": "训练和评测代码",
+      "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+      "section": "OpenEmbed 公开多模态检索的后训练配方"
+    },
+    {
+      "label": "9B 权重",
+      "url": "https://huggingface.co/UCSC-VLAA/OpenEmbed-9B",
+      "section": "OpenEmbed 公开多模态检索的后训练配方"
+    },
+    {
+      "label": "开放数据",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/OpenEmbed-Data",
+      "section": "OpenEmbed 公开多模态检索的后训练配方"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.01696",
+      "section": "PoolBot 打台球时，先判断人形机器人能否挥杆"
+    },
+    {
+      "label": "实验与失败案例",
+      "url": "https://arxiv.org/html/2612.01696v1",
+      "section": "PoolBot 打台球时，先判断人形机器人能否挥杆"
+    },
+    {
+      "label": "评估代码",
+      "url": "https://github.com/Alice-in-oven/PoolBot",
+      "section": "PoolBot 打台球时，先判断人形机器人能否挥杆"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.02439",
+      "section": "Agent2Figure 先写图的结构，再编译成可改的矢量图"
+    },
+    {
+      "label": "方法、图例与消融",
+      "url": "https://arxiv.org/html/2612.02439v1",
+      "section": "Agent2Figure 先写图的结构，再编译成可改的矢量图"
+    },
+    {
+      "label": "实现与说明",
+      "url": "https://github.com/Enderfga/Agent2Figure",
+      "section": "Agent2Figure 先写图的结构，再编译成可改的矢量图"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-03",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "freehand-harness",
+      "title": "Freehand 把规划和上下文整理交回模型",
+      "category": "Agent / 执行框架",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2612.02442",
+      "related_urls": [
+        "https://arxiv.org/html/2612.02442v1",
+        "https://microsoft.github.io/FreeHand/",
+        "https://github.com/microsoft/FreeHand"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "团队能用同模型对照衡量框架本身的成本，并根据任务长短区分工具接口开销与上下文开销。",
+      "key_claims": [
+        "微软研究院等公布 Freehand，以同一底层模型换框架做对照。11 组前沿模型与任务组合较各自原厂框架平均高 5.1 个百分点，单任务成本平均低 49%。",
+        "模型决定工作顺序、怎样执行以及保留哪些会话记录。执行环境提供通用命令接口、可整理的会话记录和用量反馈。宿主继续管权限、隔离与总预算。",
+        "团队能用同模型对照衡量框架本身的成本，并根据任务长短区分工具接口开销与上下文开销。",
+        "较低档的三款模型只在 Terminal-Bench 4 做对照，原厂框架反领先 5.1 至 6.7 个百分点。费用按官方标价核算，前沿结果来自作者设定的基准与高推理强度。"
+      ]
+    },
+    {
+      "id": "dots-plus-expansion",
+      "title": "ChatGPT Plus 开放可持续接手任务的 Dots",
+      "category": "Agent / 消费产品",
+      "score": 8.5,
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "related_urls": [
+        "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+        "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021",
+        "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      ],
+      "event_time": "2026-12-02T15:33:31.084Z",
+      "published_at": "2026-12-02T15:33:31.084Z",
+      "window_status": "within_window",
+      "reason": "Plus 用户获得能在离开会话后继续跟进的功能。不同计划、工具与地区仍有各自可用条件。",
+      "key_claims": [
+        "OpenAI 将 Dots 扩至 ChatGPT Plus，同时在欧洲经济区、英国和瑞士扩大覆盖。",
+        "Dots 有独立的云端计算机和浏览器，可在连接的工具上安排定期工作并回传进展。Plus 初期主要使用 GPT-6.2 Sol。部分外部操作触发用户确认。",
+        "Plus 用户获得能在离开会话后继续跟进的功能。不同计划、工具与地区仍有各自可用条件。",
+        "初期测试的 0.41% 是刻意构造的职场压力测试中高严重度不当操作的比例，不能外推为用户实际事故率。ChatGPT Wallet 另限美国 Plus 和 Pro。"
+      ]
+    },
+    {
+      "id": "openembed-training",
+      "title": "OpenEmbed 公开多模态检索的后训练配方",
+      "category": "基础模型 / 多模态检索",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.02432",
+      "related_urls": [
+        "https://arxiv.org/html/2612.02432v1",
+        "https://github.com/UCSC-VLAA/OpenEmbed",
+        "https://huggingface.co/UCSC-VLAA/OpenEmbed-9B",
+        "https://huggingface.co/datasets/UCSC-VLAA/OpenEmbed-Data"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "读者可以检查文档查询为何返回相似却错误的页面，并用开放配方和评测脚本定位误差。",
+      "key_claims": [
+        "OpenEmbed 公布 0.8B 到 9B 的四档检索模型，并提供后训练代码、权重和数据配方。作者在 MMEB-V2 报告 9B 图像任务 81.1、视觉文档 82.4。",
+        "将问题、图片和扫描文档页编码到同一向量空间。第一阶段用检索样本做对比学习，第二阶段蒸馏检索关系时把正例和负例分开对待。整页困难负例帮助模型区分相似页面。",
+        "读者可以检查文档查询为何返回相似却错误的页面，并用开放配方和评测脚本定位误差。",
+        "两项得分各有指标，不能横比。教师模型后训练数据未公开，9B 的额外网页图像池以生成配对文本和重建材料分发。当前编码器不覆盖视频或音频。"
+      ]
+    },
+    {
+      "id": "poolbot-executable-shot",
+      "title": "PoolBot 打台球时，先判断人形机器人能否挥杆",
+      "category": "机器人 / 全身控制",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.01696",
+      "related_urls": [
+        "https://arxiv.org/html/2612.01696v1",
+        "https://github.com/Alice-in-oven/PoolBot"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "实验把长期操作的失败定位到规划和身体动作衔接，可用在其他需要站位、避碰和精确控制的规划研究。",
+      "key_claims": [
+        "北大团队在仿真 Unitree G1 上，从 512 个留出球局清完 405 局，去掉提前运动学筛选降至 55.7%。",
+        "每杆联合选择击球和站位，筛掉会碰球台或身体无法执行的动作。走到实际站位后复查。低层学习策略修正脚本挥杆，每次球停后再规划。",
+        "实验把长期操作的失败定位到规划和身体动作衔接，可用在其他需要站位、避碰和精确控制的规划研究。",
+        "全程仿真，球位直接来自模拟器。没有开球、对手或常规八球顺序，球杆固定在前臂。仓库有评估实现，训练代码及策略权重尚未发布。"
+      ]
+    },
+    {
+      "id": "agent2figure-editable",
+      "title": "Agent2Figure 先写图的结构，再编译成可改的矢量图",
+      "category": "AI for Science / 科研制图",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.02439",
+      "related_urls": [
+        "https://arxiv.org/html/2612.02439v1",
+        "https://github.com/Enderfga/Agent2Figure"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "研究者可在矢量工具里继续编辑结果，并分别检查图上的连接是否忠实于原文、布局是否清楚。",
+      "key_claims": [
+        "Agent2Figure 公开从论文方法段生成可编辑 SVG 的论文和代码。矢量输出消融中的平均布局违规率从 15.2% 降到 11.1%，加入修复后到 6.4%。",
+        "模型从原文选取有证据的节点与关系，填入结构化规范。编译器负责几何约束和连线，检查后修改的是结构化规范，再重新生成图。",
+        "研究者可在矢量工具里继续编辑结果，并分别检查图上的连接是否忠实于原文、布局是否清楚。",
+        "基准来自单一学术会议，加上修复的对照也用了更多推理。内容忠实度仍低于论文作者手绘基线。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "issue_date": "2026-12-03",
+  "papers": [
+    {
+      "id": "arxiv-2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "pdf_url": "https://arxiv.org/pdf/2612.02442v1",
+      "doi": null,
+      "published_date": "2026-12-01",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "智能体框架",
+        "成本对照",
+        "待阅读"
+      ],
+      "note": "Freehand 将任务策略、执行细节与会话记录整理交回模型，提供执行反馈以及资源用量。隔离、权限和总预算仍在宿主一侧。\n\n作者对比同模型的原厂框架，在 11 个前沿模型与基准组合中平均高 5.1 个百分点，按 API 标价计算的单题成本平均低 49%。三款较低档模型在 Terminal-Bench 4 上的比较方向反转。\n\n结果基于选择的模型、参数和基准，较低档模型只有单一基准作对照。在实际任务重测时支出要包含失败重试和人工接手。 12 月 1 日 UTC 提交，12 月 2 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.02442\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-03/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Zeng, Zezi",
+        "Zhao, Yuke",
+        "Tian, Muzhao",
+        "Yang, Yifan",
+        "Dai, Qi",
+        "Liu, Bei",
+        "Qiu, Kai",
+        "Zhuang, Bohan",
+        "Zhu, Jihua",
+        "Luo, Chong"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Zezi",
+          "lastName": "Zeng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuke",
+          "lastName": "Zhao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Muzhao",
+          "lastName": "Tian"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yifan",
+          "lastName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Qi",
+          "lastName": "Dai"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Bei",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kai",
+          "lastName": "Qiu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Bohan",
+          "lastName": "Zhuang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jihua",
+          "lastName": "Zhu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chong",
+          "lastName": "Luo"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.02432",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "https://arxiv.org/abs/2612.02432",
+      "pdf_url": "https://arxiv.org/pdf/2612.02432v1",
+      "doi": null,
+      "published_date": "2026-12-01",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "多模态检索",
+        "知识蒸馏",
+        "待阅读"
+      ],
+      "note": "OpenEmbed 将文本、图像和文档页编码为共享向量，提供四档权重、训练代码和数据包。先用对比损失训练，再拆开蒸馏正例置信度与负例之间的相似顺序，另为文档查询加入困难负例。\n\n9B 在 MMEB-V2 的图像测试为 81.1，视觉文档为 82.4，两个分数对应不同指标。在 2B 消融中，相比标准蒸馏，换独立处理正负关系的方式使 ViDoRe V3 提高 1.52 分。\n\n开放范围是后训练及评测。教师模型原后训练数据未开放，9B 的额外网页图像池按清单重建，结果没有涵盖视频或音频。 12 月 1 日 UTC 提交，12 月 2 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.02432\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-03/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Liu, Yanqing",
+        "Zhang, Letian",
+        "Yao, Huaxiu",
+        "Zheng, Zeyu",
+        "Zhou, Yuyin",
+        "Xie, Cihang"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Yanqing",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Letian",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Huaxiu",
+          "lastName": "Yao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zeyu",
+          "lastName": "Zheng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuyin",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Cihang",
+          "lastName": "Xie"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.01696",
+      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+      "url": "https://arxiv.org/abs/2612.01696",
+      "pdf_url": "https://arxiv.org/pdf/2612.01696v1",
+      "doi": null,
+      "published_date": "2026-12-01",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "机器人",
+        "全身控制",
+        "待阅读"
+      ],
+      "note": "PoolBot 先把击球和人形机器人站位联合规划，判断挥杆能否避开球台及其他球。机器人走到目标位后重新核对实际姿态，借低层学习策略修正预设的挥杆。\n\n作者报告仿真中 512 局留出测试清完 405 局。提前做运动学筛选时清台率为 79.1%，移除后降至 55.7%。这比只看落袋率更能反映机器人从决定到执行的衔接。\n\n只在模拟环境验证，直接读取球位，无开球或对手，球杆固定在前臂。代码库提供评估实现，模型权重和训练代码尚未开放。 12 月 1 日 UTC 提交，12 月 2 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.01696\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-03/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Meng, Haotian",
+        "Huang, Ting",
+        "Gao, Mingju",
+        "Tang, Hao"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Haotian",
+          "lastName": "Meng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ting",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mingju",
+          "lastName": "Gao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hao",
+          "lastName": "Tang"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.02439",
+      "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+      "url": "https://arxiv.org/abs/2612.02439",
+      "pdf_url": "https://arxiv.org/pdf/2612.02439v1",
+      "doi": null,
+      "published_date": "2026-12-01",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "科研制图",
+        "矢量图",
+        "待阅读"
+      ],
+      "note": "系统用语言模型从方法正文与图题生成图的结构化描述，记录节点、关系及所依据的文本跨度。几何编译器把结构转成可编辑 SVG，审核后的改动也落在原描述。\n\n同为矢量输出的消融中，布局违规率从 15.2% 到 11.1%，再加修复后到 6.4%，对应直接坐标、加入编译器、再加审核修复三个阶段。\n\n对齐和布线的数字无法评价论文关系是否被画对。基准来自单一会议，论文作者图仍在内容忠实度领先，修复的比较也引入额外推理。 12 月 1 日 UTC 提交，12 月 2 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.02439\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-03/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Fang, Guian",
+        "Liu, Mengsha",
+        "Shou, Mike Zheng"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Guian",
+          "lastName": "Fang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mengsha",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mike Zheng",
+          "lastName": "Shou"
+        }
+      ]
+    },
+    {
+      "id": "openai-dots-plus-system-card-20261202",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+      "pdf_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+      "doi": null,
+      "published_date": "2026-12-02",
+      "date_kind": "published",
+      "item_type": "report",
+      "tags": [
+        "Juju Radar",
+        "持续任务",
+        "部署评估",
+        "待阅读"
+      ],
+      "note": "系统卡随 Dots 的 Plus 扩展公开，初期以 GPT-6.2 Sol 为主要模型。评估聚焦受托执行能否遵循用户授权和确认策略。\n\n职场压力测试中，该系统有 0.41% 的运行轨迹出现高严重度不当操作。产品明确部分通讯和购买操作须确认，公告中的 Wallet 范围单独受地区与计划限制。\n\n评测刻意选择可能出错的场景，实际使用中的发生频率未知。系统卡用于解释评测条件和部署范围。 随 12 月 2 日产品扩展公告公开，本期无补看。\n\n原文 https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-03/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "OpenAI"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "name": "OpenAI"
+        }
+      ]
+    }
+  ]
+}
