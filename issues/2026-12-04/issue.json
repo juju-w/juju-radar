@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-04",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "fantasticml-research",
+      "title": "FantasticML 让智能体和已发表的方法同场复跑",
+      "category": "AI for Science / 科研评测",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2612.03329",
+      "related_urls": [
+        "https://arxiv.org/html/2612.03329v1",
+        "https://fantastic-ml.com/",
+        "https://github.com/imbernoulli/fantastic-ml"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "可以观察一个改动是否超出同环境下的现有方法，以及它会不会只在一个数据集或规模上奏效。",
+      "key_claims": [
+        "FantasticML 提供 48 道经验机器学习研究题。作者报告，45 道题至少有一个受测智能体高于该题最强的已发表对照。",
+        "每题由至少两名相关方向专家参与建设与复核，重跑竞争方法。每题复现方法数的中位数为 10。智能体交新实现，独立验证容器在预先设定的条件重跑。",
+        "可以观察一个改动是否超出同环境下的现有方法，以及它会不会只在一个数据集或规模上奏效。",
+        "45 是七套系统按题取并集。作者评阅认为多数结果是已有方法迭代。单模型完整评估约耗 3,000 H100 小时，且含验证。"
+      ]
+    },
+    {
+      "id": "paddleocr18-layout",
+      "title": "PaddleOCR-VL-1.8 先校正页面再识别",
+      "category": "基础模型 / 文档识别",
+      "score": 9,
+      "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0",
+      "related_urls": [
+        "https://ai.baidu.com/support/news?action=detail&id=3293",
+        "https://arxiv.org/abs/2612.04209",
+        "https://arxiv.org/html/2612.04209v1",
+        "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+      ],
+      "event_time": "2026-12-03T06:06:06Z",
+      "published_at": "2026-12-03T06:06:06Z",
+      "window_status": "within_window",
+      "reason": "手机拍摄的倾斜古籍、杂志和跨页报告可在字符识别之前尽量纠正版面，减少错栏、断表和先后顺序错误。",
+      "key_claims": [
+        "PaddleOCR 3.8.0 将 VL-1.8 设为默认文档解析流程。官方发布日志 12 月 3 日 06:06:06 UTC，权重库包含模型文件。",
+        "保留 0.9B 的识别器，改进版面模型，使同次推理给出四点框、形变和阅读顺序。训练补进生僻字、复杂表格与少数民族文字。系统通过合批和异步调度提高吞吐。",
+        "手机拍摄的倾斜古籍、杂志和跨页报告可在字符识别之前尽量纠正版面，减少错栏、断表和先后顺序错误。",
+        "97.44 是 OmniDocBench v1.6 的综合得分。单张 A100 的 4.34 页/秒出自作者配置。版面复杂度、排队与资源配置会影响部署时的耗时。"
+      ]
+    },
+    {
+      "id": "codecmem-video",
+      "title": "CodecMem 用运动预测减轻视频模型的记忆负担",
+      "category": "芯片算力 / 视频推理",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.04174",
+      "related_urls": [
+        "https://arxiv.org/html/2612.04174v1",
+        "https://research.nvidia.com/labs/amri/projects/codecmem/"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "视频较长时，可以把显存与计算优先留给新进入画面、快速变化或此前遮挡的物体。",
+      "key_claims": [
+        "英伟达与斯坦福等研究者提出 CodecMem。指定 Wan2.1 1.3B、30 秒历史的成本对照中，表 1 每生成块推理计算从 5.73 降至 0.32 PFLOPs。",
+        "用光流估计画面运动，先从前帧重建当前画面，再把预测不到的局部跨帧块写入记忆；模型查阅整段保留下来的历史。",
+        "视频较长时，可以把显存与计算优先留给新进入画面、快速变化或此前遮挡的物体。",
+        "约十八分之一是指定配置下的浮点运算量。跨片段重复出现的内容会被再次记忆，快镜头消耗更多；作者的跟踪外推好于全历史密集注意力，检索等其他项目仍有小幅差距。"
+      ]
+    },
+    {
+      "id": "anyh-latency",
+      "title": "AnyH 让机械臂按推理延迟调整每次动作长度",
+      "category": "机器人 / 动作控制",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.04360",
+      "related_urls": [
+        "https://arxiv.org/html/2612.04360v1",
+        "https://enderfga.cn/AnyH",
+        "https://github.com/Enderfga/AnyH"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "部署时可在同一套权重上消化某些已知延迟变化，减少分别维护多个动作长度检查点的需求。",
+      "key_claims": [
+        "AnyH 将一次执行的动作步数变成运行时参数。在三档固定注入延迟的 Franka 真机静态抓放中成功 59/60 次；表现最好的固定长度对照为 51/60。",
+        "同一模型在一次前向中按指定长度生成动作序列，外部控制器根据延迟选择长度。推理变慢时拉长队列以避免断档，场景变化快时缩短执行以便读取新观察。",
+        "部署时可在同一套权重上消化某些已知延迟变化，减少分别维护多个动作长度检查点的需求。",
+        "真机只验证指定延迟和静态物体；传送带动态试验来自仿真。能执行多个长度后，什么时候切换仍需要可靠的控制器。"
+      ]
+    },
+    {
+      "id": "kimi-code-managed-policy",
+      "title": "Kimi Code 将组织策略应用到恢复会话",
+      "category": "Agent / 编码工具",
+      "score": 8,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0",
+      "related_urls": [
+        "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0",
+        "https://github.com/MoonshotAI/kimi-code/pull/5748"
+      ],
+      "event_time": "2026-12-03T12:15:41Z",
+      "published_at": "2026-12-03T12:15:41Z",
+      "window_status": "within_window",
+      "reason": "编码任务跨成员或隔天继续时，团队可以沿用同一套允许使用的工具和接入规则。",
+      "key_claims": [
+        "Kimi Code CLI 2.9.0 和桌面端 1.6.0 稳定版加入组织统一配置，覆盖新建和恢复会话。",
+        "管理员可统一设置模型、工具和插件权限，同时下发提示、钩子与只读管理插件。产品把这些限制放在组织级，而非逐会话选择。",
+        "编码任务跨成员或隔天继续时，团队可以沿用同一套允许使用的工具和接入规则。",
+        "发行说明核实产品能力。团队仍需在自己的终端、会话恢复和工具接入组合上验证生效情况。"
+      ]
+    }
+  ]
+}

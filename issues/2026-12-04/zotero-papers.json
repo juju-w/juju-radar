@@ -1,0 +1,731 @@
+{
+  "issue_date": "2026-12-04",
+  "papers": [
+    {
+      "id": "arxiv-2612.03329",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "pdf_url": "https://arxiv.org/pdf/2612.03329v1",
+      "doi": null,
+      "published_date": "2026-12-02",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "科研智能体",
+        "独立评测",
+        "待阅读"
+      ],
+      "note": "FantasticML 由相关方向专家建设 48 项经验机器学习研究任务，每题至少两位专家参与，复现竞争方法数的中位数为 10。智能体可使用现有代码尝试新方法，最终由单独环境在预先设定的数据及条件中重新运行提交。\n\n作者报告 45/48 道题至少有一套受测系统高于重跑的最强已发表方法。真正有新机制的结果较少，多数依旧是已有方法的迭代。单个模型完整验证约耗 3,000 H100 小时。\n\n汇总取各题最高结果，会比单个模型的表现乐观。评测环境限制题意、范围和资源，有利于可复核比较，也限制了能测试的研究类型。 12 月 2 日 UTC 提交，12 月 3 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.03329\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-04/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Lyu, Bohan",
+        "Fu, Hengyu",
+        "Li, Zhifei",
+        "Huang, Siqiao",
+        "Zhang, Jiaru",
+        "Wu, Fang",
+        "Cheng, Wenduo",
+        "He, Wenkun",
+        "Wang, Zichen",
+        "Xie, Ji",
+        "Shen, Shuaike",
+        "Tang, Bingda",
+        "Xu, Qixin",
+        "Jiang, Haozhe",
+        "Wang, Zixuan",
+        "Dang, Xingyu",
+        "Xie, Jingxu",
+        "Zhang, Zhining",
+        "Yang, Yucheng",
+        "Wu, Haixu",
+        "Oko, Kazusato",
+        "Luo, Gan",
+        "Chen, Ruogu",
+        "Liu, Ming",
+        "Teoh, Jayden",
+        "Li, Kunjun",
+        "Wang, Zirui",
+        "Deng, Zeyun",
+        "Huang, Benhao",
+        "Varambally, Sumanth",
+        "Cachay, Salva Rühling",
+        "Wang, Kun",
+        "Lou, Hantao",
+        "Geng, Yihan",
+        "Kumbong, Hermann",
+        "Wang, Yichuan",
+        "Chai, Wenhao",
+        "Li, Xingyang",
+        "Huang, Runhan",
+        "Zhang, Xiangcheng",
+        "Rosen, Yanay",
+        "Ai, Xinyue",
+        "Hu, Zeyuan",
+        "Trop, Evan",
+        "Nie, Fan",
+        "Ye, Haotian",
+        "Zhang, Yiran",
+        "Qiang, Rushi",
+        "He, Yunjia",
+        "Li, Xinghan",
+        "Li, Yuetai",
+        "Han, Xinyang",
+        "Shi, Chengshuai",
+        "Cao, Yadi",
+        "Zhang, Ruqi",
+        "Wang, Ziran",
+        "Zhou, Chao Beyond",
+        "Yu, Rose",
+        "Chang, Serina",
+        "Simchowitz, Max",
+        "Morency, Louis-Philippe",
+        "Ma, Jian",
+        "Du, Yilun",
+        "Ramchandran, Kannan",
+        "Darrell, Trevor",
+        "Abbeel, Pieter",
+        "Lee, Jason D.",
+        "Blanchet, Jose",
+        "Leskovec, Jure",
+        "Netravali, Ravi",
+        "Dao, Tri",
+        "Chen, Danqi",
+        "Jiao, Jiantao",
+        "Stoica, Ion",
+        "Song, Dawn"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Bohan",
+          "lastName": "Lyu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hengyu",
+          "lastName": "Fu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zhifei",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Siqiao",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiaru",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Fang",
+          "lastName": "Wu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Wenduo",
+          "lastName": "Cheng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Wenkun",
+          "lastName": "He"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zichen",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ji",
+          "lastName": "Xie"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Shuaike",
+          "lastName": "Shen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Bingda",
+          "lastName": "Tang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Qixin",
+          "lastName": "Xu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Haozhe",
+          "lastName": "Jiang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zixuan",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xingyu",
+          "lastName": "Dang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jingxu",
+          "lastName": "Xie"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zhining",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yucheng",
+          "lastName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Haixu",
+          "lastName": "Wu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kazusato",
+          "lastName": "Oko"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Gan",
+          "lastName": "Luo"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ruogu",
+          "lastName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ming",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jayden",
+          "lastName": "Teoh"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kunjun",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zirui",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zeyun",
+          "lastName": "Deng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Benhao",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Sumanth",
+          "lastName": "Varambally"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Salva Rühling",
+          "lastName": "Cachay"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kun",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hantao",
+          "lastName": "Lou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yihan",
+          "lastName": "Geng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hermann",
+          "lastName": "Kumbong"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yichuan",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Wenhao",
+          "lastName": "Chai"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xingyang",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Runhan",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xiangcheng",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yanay",
+          "lastName": "Rosen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xinyue",
+          "lastName": "Ai"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zeyuan",
+          "lastName": "Hu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Evan",
+          "lastName": "Trop"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Fan",
+          "lastName": "Nie"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Haotian",
+          "lastName": "Ye"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yiran",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rushi",
+          "lastName": "Qiang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yunjia",
+          "lastName": "He"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xinghan",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuetai",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xinyang",
+          "lastName": "Han"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chengshuai",
+          "lastName": "Shi"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yadi",
+          "lastName": "Cao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ruqi",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ziran",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chao Beyond",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rose",
+          "lastName": "Yu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Serina",
+          "lastName": "Chang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Max",
+          "lastName": "Simchowitz"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Louis-Philippe",
+          "lastName": "Morency"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jian",
+          "lastName": "Ma"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yilun",
+          "lastName": "Du"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Kannan",
+          "lastName": "Ramchandran"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Trevor",
+          "lastName": "Darrell"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Pieter",
+          "lastName": "Abbeel"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jason D.",
+          "lastName": "Lee"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jose",
+          "lastName": "Blanchet"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jure",
+          "lastName": "Leskovec"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ravi",
+          "lastName": "Netravali"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tri",
+          "lastName": "Dao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Danqi",
+          "lastName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiantao",
+          "lastName": "Jiao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ion",
+          "lastName": "Stoica"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dawn",
+          "lastName": "Song"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.04209",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "url": "https://arxiv.org/abs/2612.04209",
+      "pdf_url": "https://arxiv.org/pdf/2612.04209v1",
+      "doi": null,
+      "published_date": "2026-12-02",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "文档解析",
+        "多模态",
+        "待阅读"
+      ],
+      "note": "PaddleOCR-VL-1.8 保留版面分析和 0.9B 区域识别两阶段。PP-DocLayoutV4 同时预测四点框、页面形变和阅读顺序，训练资料增加罕见文字、不同书写系统和复杂表格。部署用合批与异步流水线增加吞吐。\n\n作者在 OmniDocBench v1.6 报告 97.44，在单张 A100 GPU 上报告 4.34 页每秒。它成为 PaddleOCR 3.8.0 的默认文档解析方案，公开仓库列有权重与推理文件。\n\n吞吐依赖硬件、并发和页面复杂度。手机拍摄、双栏顺序及跨页表格值得按现有档案做独立回归。 12 月 2 日 UTC 提交，12 月 3 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.04209\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-04/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Cui, Cheng",
+        "Liu, Zhichao",
+        "Zhang, Yubo",
+        "Wang, Mengjie",
+        "Zhuang, Jiyu",
+        "Huang, Yizhan",
+        "Zhou, Changda",
+        "Fu, Yannian",
+        "Xie, Qunyi",
+        "Ma, Xiaolong",
+        "Zhang, Hongbin",
+        "Yang, Yi",
+        "Jia, Lei"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Cheng",
+          "lastName": "Cui"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Zhichao",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yubo",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mengjie",
+          "lastName": "Wang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiyu",
+          "lastName": "Zhuang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yizhan",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Changda",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yannian",
+          "lastName": "Fu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Qunyi",
+          "lastName": "Xie"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xiaolong",
+          "lastName": "Ma"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hongbin",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yi",
+          "lastName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Lei",
+          "lastName": "Jia"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.04174",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "url": "https://arxiv.org/abs/2612.04174",
+      "pdf_url": "https://arxiv.org/pdf/2612.04174v1",
+      "doi": null,
+      "published_date": "2026-12-02",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "视频生成",
+        "视觉记忆",
+        "推理效率",
+        "待阅读"
+      ],
+      "note": "CodecMem 按光流运动重建前一帧来预测后续画面，将预测不好的局部时空块存进记忆。生成模型使用这段压缩历史，避免密集访问全部旧词元。\n\n在 Wan2.1-T2V-1.3B 的 30 秒历史配置，作者按块报告推理计算从 5.73 降至 0.32 PFLOPs。压缩历史在杯球追踪外推的结果较好，检索和重访视角的部分指标仍有差距。\n\n反复回看同一区域容易重复记忆，快速画面变化也会占预算。FLOPs 是特定参照配置的运算量，整段端到端生成还有其他耗时。 12 月 2 日 UTC 提交，12 月 3 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.04174\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-04/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Zhu, Liyuan",
+        "Liu, Chao",
+        "Berner, Julius",
+        "Sun, Tao",
+        "Shen, Ying",
+        "Huang, Shengyu",
+        "Li, Tianye",
+        "Mazumdar, Amrita",
+        "Karp, Rafał",
+        "Liu, Enting",
+        "Turki, Haithem",
+        "Wetzstein, Gordon",
+        "Armeni, Iro",
+        "De Mello, Shalini",
+        "Trevithick, Alex"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Liyuan",
+          "lastName": "Zhu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chao",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Julius",
+          "lastName": "Berner"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tao",
+          "lastName": "Sun"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ying",
+          "lastName": "Shen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Shengyu",
+          "lastName": "Huang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tianye",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Amrita",
+          "lastName": "Mazumdar"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Rafał",
+          "lastName": "Karp"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Enting",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Haithem",
+          "lastName": "Turki"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Gordon",
+          "lastName": "Wetzstein"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Iro",
+          "lastName": "Armeni"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Shalini",
+          "lastName": "De Mello"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Alex",
+          "lastName": "Trevithick"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.04360",
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "url": "https://arxiv.org/abs/2612.04360",
+      "pdf_url": "https://arxiv.org/pdf/2612.04360v1",
+      "doi": null,
+      "published_date": "2026-12-02",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "机器人",
+        "推理延迟",
+        "动作控制",
+        "待阅读"
+      ],
+      "note": "AnyH 让同一动作策略在运行中接收执行长度，一次前向生成相应的动作块前缀。控制器可按延迟等条件决定何时拉长动作队列，何时增加重新观测频率。\n\n作者在 Franka 真机静态抓放的 0.2、0.5、1 秒注入固定延迟组中，动态策略合计成功 59/60 次，固定长度最佳为 51/60。动态传送带是另一组仿真试验。\n\n动作长度能调不代表选择器在未知场景一直有效。真机需要更多运动条件和随时间突变的延迟验证。 12 月 2 日 UTC 提交，12 月 3 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.04360\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-04/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Fang, Guian",
+        "Ci, Hai",
+        "Shou, Mike Zheng"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Guian",
+          "lastName": "Fang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hai",
+          "lastName": "Ci"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mike Zheng",
+          "lastName": "Shou"
+        }
+      ]
+    }
+  ]
+}

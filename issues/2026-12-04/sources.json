@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "section": "FantasticML 让智能体和已发表的方法同场复跑"
+    },
+    {
+      "label": "评测方法与结果",
+      "url": "https://arxiv.org/html/2612.03329v1",
+      "section": "FantasticML 让智能体和已发表的方法同场复跑"
+    },
+    {
+      "label": "项目与任务",
+      "url": "https://fantastic-ml.com/",
+      "section": "FantasticML 让智能体和已发表的方法同场复跑"
+    },
+    {
+      "label": "基准代码",
+      "url": "https://github.com/imbernoulli/fantastic-ml",
+      "section": "FantasticML 让智能体和已发表的方法同场复跑"
+    },
+    {
+      "label": "3.8.0 发布说明",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0",
+      "section": "PaddleOCR-VL-1.8 先校正页面再识别"
+    },
+    {
+      "label": "百度发布说明",
+      "url": "https://ai.baidu.com/support/news?action=detail&id=3293",
+      "section": "PaddleOCR-VL-1.8 先校正页面再识别"
+    },
+    {
+      "label": "技术报告",
+      "url": "https://arxiv.org/abs/2612.04209",
+      "section": "PaddleOCR-VL-1.8 先校正页面再识别"
+    },
+    {
+      "label": "报告全文",
+      "url": "https://arxiv.org/html/2612.04209v1",
+      "section": "PaddleOCR-VL-1.8 先校正页面再识别"
+    },
+    {
+      "label": "识别模型权重",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+      "section": "PaddleOCR-VL-1.8 先校正页面再识别"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.04174",
+      "section": "CodecMem 用运动预测减轻视频模型的记忆负担"
+    },
+    {
+      "label": "实验全文",
+      "url": "https://arxiv.org/html/2612.04174v1",
+      "section": "CodecMem 用运动预测减轻视频模型的记忆负担"
+    },
+    {
+      "label": "英伟达项目页与演示",
+      "url": "https://research.nvidia.com/labs/amri/projects/codecmem/",
+      "section": "CodecMem 用运动预测减轻视频模型的记忆负担"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.04360",
+      "section": "AnyH 让机械臂按推理延迟调整每次动作长度"
+    },
+    {
+      "label": "真机对照与消融",
+      "url": "https://arxiv.org/html/2612.04360v1",
+      "section": "AnyH 让机械臂按推理延迟调整每次动作长度"
+    },
+    {
+      "label": "项目演示",
+      "url": "https://enderfga.cn/AnyH",
+      "section": "AnyH 让机械臂按推理延迟调整每次动作长度"
+    },
+    {
+      "label": "训练与控制代码",
+      "url": "https://github.com/Enderfga/AnyH",
+      "section": "AnyH 让机械臂按推理延迟调整每次动作长度"
+    },
+    {
+      "label": "CLI 稳定版",
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0",
+      "section": "Kimi Code 将组织策略应用到恢复会话"
+    },
+    {
+      "label": "桌面稳定版",
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0",
+      "section": "Kimi Code 将组织策略应用到恢复会话"
+    },
+    {
+      "label": "组织策略变更记录",
+      "url": "https://github.com/MoonshotAI/kimi-code/pull/5748",
+      "section": "Kimi Code 将组织策略应用到恢复会话"
+    }
+  ]
+}
