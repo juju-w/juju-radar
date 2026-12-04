@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-05",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "qwen4-a3b-open",
+      "title": "Qwen4-35B-A3B 开放权重，主干之外还有大词表",
+      "category": "基础模型 / 多模态",
+      "score": 9.5,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "related_urls": [
+        "https://huggingface.co/blog/qwen4",
+        "https://github.com/QwenLM/Qwen4",
+        "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+      ],
+      "event_time": "2026-12-04T03:20:31Z",
+      "published_at": "2026-12-04T03:20:31Z",
+      "window_status": "within_window",
+      "reason": "活跃专家少可减轻每个词元的计算负担。压缩和分层存放嵌入表可改善本地部署空间。",
+      "key_claims": [
+        "千问公布 Apache 2.0 权重，模型支持文本、图像、视频输入与百万词元上下文。Ollama 稳定版有对应的同日支持。",
+        "四层一组，前三层通过循环式状态更新读上下文，第四层从历史中选取少量词元做稀疏注意力。主干另接大规模词组嵌入表，按附近二元和三元词组查少量行。",
+        "活跃专家少可减轻每个词元的计算负担。压缩和分层存放嵌入表可改善本地部署空间。",
+        "约 350 亿主体参数之外有约 200 亿词组嵌入与预测模块。端侧所需内存和可用上下文取决于量化、卸载与框架，模型支持约百万词元不代表所有端侧配置都可达。"
+      ]
+    },
+    {
+      "id": "sglang-10-release",
+      "title": "SGLang 1.0 更新服务兼容规则并接入磁盘专家分页",
+      "category": "芯片算力 / 推理框架",
+      "score": 9,
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "related_urls": [
+        "https://pypi.org/project/sgl-router/0.1.0/",
+        "https://github.com/sgl-project/sglang/pull/49195"
+      ],
+      "event_time": "2026-12-04T22:25:32Z",
+      "published_at": "2026-12-04T22:25:32Z",
+      "window_status": "within_window",
+      "reason": "小显存机器可以尝试负担更大的混合专家权重。现有集群升级需要检查启动选项和路由配置。",
+      "key_claims": [
+        "SGLang 1.0 稳定版发布，带版本化 Rust 路由器，收紧旧配置兼容规则，允许从磁盘分页读取专家权重。",
+        "推理服务把专家权重分层存放，用到再加载。路由器负责把请求分给工作进程。已弃用的部分参数将报错，管理员接口用单独的管理密钥。",
+        "小显存机器可以尝试负担更大的混合专家权重。现有集群升级需要检查启动选项和路由配置。",
+        "167 GB DeepSeek-V4-Flash 检查点的约 14 词元/秒是项目方在 16 GB GPU、62 GB 系统内存配置的测量，受磁盘、内存及模型访问模式影响。Rust HTTP 前端仍为实验功能。"
+      ]
+    },
+    {
+      "id": "flung8b-flow",
+      "title": "FLUNG 8B 试验在一块文字里并行去噪",
+      "category": "基础模型 / 语言生成",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.06003",
+      "related_urls": [
+        "https://arxiv.org/html/2612.06003v1",
+        "https://bfl.ai/research/flung",
+        "https://huggingface.co/black-forest-labs/flung-8b"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "如果一轮能稳定生成多个词元，长输出可减少模型前向运算次数。公开权重可用于复查质量与步数的取舍。",
+      "key_claims": [
+        "Black Forest Labs 发布从头训练的 FLUNG 8B 权重和推理实现。研究对照连续去噪与离散扩散的并行生成。",
+        "将词元表示当连续变量来去噪，块内同时修改多个位置，块与块仍依次生成。蒸馏让学生模型跳过教师去噪轨迹的一些中间步。",
+        "如果一轮能稳定生成多个词元，长输出可减少模型前向运算次数。公开权重可用于复查质量与步数的取舍。",
+        "最多约 6.5 词元每次前向和相对教师最多约 13 倍前向次数缩减依赖作者的提前停机设定。端到端时延另测，同论文多数任务仍落后较强自回归参考。"
+      ]
+    },
+    {
+      "id": "tensorlean-gpu-proof",
+      "title": "TensorLean 直接验证编译后的 GPU 算子",
+      "category": "芯片算力 / 算子正确性",
+      "score": 9,
+      "url": "https://arxiv.org/abs/2612.05654",
+      "related_urls": [
+        "https://arxiv.org/html/2612.05654v1",
+        "https://tensorlean.ai/",
+        "https://github.com/TensorLean/TensorLean"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "同一数学规格可覆盖若干硬件、精度或切块变体，让内核团队有机会把关键算子的正确性检查放到发布前。",
+      "key_claims": [
+        "TensorLean 的论文和 Lean 工件公开。作者评估 FlashAttention、DeepGEMM 与 Liger Kernel 的 143 个算子、2078 个编译实例。",
+        "以张量级数学规格规定计算与浮点误差边界，读取 GPU 的 PTX 中间代码，将并发线程可能的执行次序符号化，检查冲突、终止和计算结果。",
+        "同一数学规格可覆盖若干硬件、精度或切块变体，让内核团队有机会把关键算子的正确性检查放到发布前。",
+        "论文表 4 中 1180 个实例通过全部四类检查，66 项正确性问题对应 888 个实例，10 个实例超出工具范围。工具面向满足前提的单 GPU 确定性算子，证明依赖规格和编译实例。"
+      ]
+    },
+    {
+      "id": "wbench-long-revisits",
+      "title": "WBench-Long 测世界模型能否走回十分钟前的地方",
+      "category": "视觉视频 / 交互世界模型",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.05396",
+      "related_urls": [
+        "https://arxiv.org/html/2612.05396v1",
+        "https://meituan-longcat.github.io/WBench/long/",
+        "https://github.com/meituan-longcat/WBench/tree/main/wbench-long"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "交互视频需要离开再回来时，可以分别测方向控制、地点恢复和视角对齐。",
+      "key_claims": [
+        "美团 LongCat 等公开从 1 分钟到 1 小时的交互评测，840 段路线覆盖 120 个环境，论文评测 17 个开放权重模型。",
+        "把导航动作组织成出发与反向返回的脚本，先验证画面确实离开并走完返回段，再检查是否恢复地点。局部估计相机运动帮助区分方向控制和画面记忆。",
+        "交互视频需要离开再回来时，可以分别测方向控制、地点恢复和视角对齐。",
+        "WorldCrafter 在 0.5–2 分钟间隔的回访对里通过 82.52%，10 分钟以上为 19.39%。再要求几何闭合时表 41 所列为 5.58%。场景以合成静态导航为主，姿态估计有误差。"
+      ]
+    },
+    {
+      "id": "sagevla-a2-history",
+      "title": "SageVLA-A2 用视觉历史辅助机器人执行新指令",
+      "category": "机器人 / 视觉语言动作",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.06090",
+      "related_urls": [
+        "https://arxiv.org/html/2612.06090v1",
+        "https://sage-physicalai.github.io/sagevla-a2",
+        "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+        "https://huggingface.co/InternRobotics/SageVLA-A2-base"
+      ],
+      "event_time": null,
+      "published_at": null,
+      "window_status": "within_window_announcement_feed",
+      "reason": "可执行新的叠杯顺序等任务，并在另外的抓取试验里学习根据刚才失败的画面调整动作。",
+      "key_claims": [
+        "SageVLA-A2 技术报告、代码与基础权重公开可查。作者在两款预训练见过的机器人上直接评估新任务。",
+        "同一视觉语言主干读取历史画面，用结构化文字推断已完成步骤和眼下目标，同时学习预测视觉变化和动作。轻量动作解码器输出连续控制信号。",
+        "可执行新的叠杯顺序等任务，并在另外的抓取试验里学习根据刚才失败的画面调整动作。",
+        "零样本结论限训练见过的 ARX 平台，三项多步任务报平均步骤进度。抓钉 11/12 次首轮失败后恢复来自经过微调的单独试验。"
+      ]
+    }
+  ]
+}

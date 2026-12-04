@@ -1,0 +1,331 @@
+{
+  "issue_date": "2026-12-05",
+  "papers": [
+    {
+      "id": "arxiv-2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "url": "https://arxiv.org/abs/2612.06003",
+      "pdf_url": "https://arxiv.org/pdf/2612.06003v1",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "语言模型",
+        "连续扩散",
+        "并行解码",
+        "待阅读"
+      ],
+      "note": "FLUNG 8B 用词元的连续表示进行流匹配训练，把输出分成 128 词元的块，每个块内一起去噪。1B 受控实验固定训练预算和数据，观察到比离散扩散更能承受并行度提高。\n\n蒸馏后的采样器可跳过教师轨迹里的中间步。在 32 步加提前停止设置下，作者报告最高约 6.5 词元每次前向。模型和推理实现有公开入口。\n\n每次前向的词元数和实际等待时间衡量不同维度。多数任务上仍落后较强的自回归参考。 12 月 3 日 UTC 提交，12 月 4 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.06003\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-05/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Abdessaied, Adnen",
+        "Addanki, Ravichandra",
+        "Sauer, Axel",
+        "Podell, Dustin",
+        "Rombach, Robin"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Adnen",
+          "lastName": "Abdessaied"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ravichandra",
+          "lastName": "Addanki"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Axel",
+          "lastName": "Sauer"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dustin",
+          "lastName": "Podell"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Robin",
+          "lastName": "Rombach"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.05654",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.05654",
+      "pdf_url": "https://arxiv.org/pdf/2612.05654v1",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "GPU",
+        "形式化验证",
+        "算子工程",
+        "待阅读"
+      ],
+      "note": "TensorLean 用 Lean 描述张量计算和可接受的浮点误差，对编译后的 PTX 建立并发执行关系的符号模型。分别检查数据竞争、终止、数学结果及浮点容差。\n\n作者在 143 个生产算子的 2078 个编译实例上测试。论文表 4 中 1180 个实例通过四项检查，888 个涉及 66 项正确性问题，10 个超出当前范围。\n\n多套硬件与精度组合可以共享上层规格，但结论依赖规格、编译实例和同步前提。本论文范围主要是单 GPU 的确定性算子。 12 月 3 日 UTC 提交，12 月 4 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.05654\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-05/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Qiang, Wei",
+        "Yang, Ganxiang",
+        "Rong, Yi",
+        "Gu, Ronghui"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Wei",
+          "lastName": "Qiang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ganxiang",
+          "lastName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yi",
+          "lastName": "Rong"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ronghui",
+          "lastName": "Gu"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "url": "https://arxiv.org/abs/2612.05396",
+      "pdf_url": "https://arxiv.org/pdf/2612.05396v1",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "世界模型",
+        "空间记忆",
+        "长程评测",
+        "待阅读"
+      ],
+      "note": "基准包含 120 个初始环境与 840 段导航，最长一小时。采用持续时长相同的来回动作，先检查是否实际离开，再比对返回画面。地点评分和估计相机的几何闭合分列。\n\n论文在 17 个开放权重模型上做对照。WorldCrafter 在 0.5–2 分钟回访中的通过率为 82.52%，间隔超过十分钟降至 19.39%。加上几何闭合条件为 5.58%。\n\n场景以合成静态场地为主，方向或位移的估计有误差，结果不直接外推至可交互物体或动态城市。 12 月 3 日 UTC 提交，12 月 4 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.05396\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-05/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Ying, Kaining",
+        "Hu, Hengrui",
+        "Ren, Siyu",
+        "Chen, Fengjiao",
+        "Cao, Xuezhi",
+        "Ding, Henghui"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Kaining",
+          "lastName": "Ying"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hengrui",
+          "lastName": "Hu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Siyu",
+          "lastName": "Ren"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Fengjiao",
+          "lastName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xuezhi",
+          "lastName": "Cao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Henghui",
+          "lastName": "Ding"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "url": "https://arxiv.org/abs/2612.06090",
+      "pdf_url": "https://arxiv.org/pdf/2612.06090v1",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Juju Radar",
+        "机器人",
+        "多步控制",
+        "视觉历史",
+        "待阅读"
+      ],
+      "note": "SageVLA-A2 结合当前及历史图像，从主干生成场景状态与下一步的文字表示，并用轻量动作模块生成连续控制。作者用同一个预训练检查点在两款 ARX 机器人上测试新指令。\n\n新叠杯或倒液体任务的评测按平均步骤完成比例计。另一个用微调模型的抓钉实验中，12 次首轮失败里有 11 次在第二轮恢复。\n\n两款真机已在预训练见过。失败恢复和零样本任务属于不同实验。需要区分未见过的任务、具体物品和机器人形态。 12 月 3 日 UTC 提交，12 月 4 日进入 arXiv 官方新公告批次，本期无补看。\n\n原文 https://arxiv.org/abs/2612.06090\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-05/\nAI 辅助整理。",
+      "evidence_status": "primary_verified",
+      "authors": [
+        "Ma, Haoxiang",
+        "Jiang, Jiahao",
+        "He, Liqun",
+        "Xu, Xiaoxu",
+        "Zhou, Yuxiang",
+        "He, Ziyan",
+        "Cao, Jiafei",
+        "Peng, Jiaqi",
+        "Liu, Hangxu",
+        "Li, Guosheng",
+        "Zhaxizhuoma",
+        "Zhang, Hongtao",
+        "Tang, Yili",
+        "Zhou, Yunsong",
+        "Tian, Yang",
+        "Cai, Junhao",
+        "Zhu, Yangkun",
+        "Gao, Yuan",
+        "Gao, Xing",
+        "Zhou, Dongzhan",
+        "Zhou, Ming",
+        "Shen, Chunhua",
+        "Mu, Yao",
+        "Zhang, Weinan"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Haoxiang",
+          "lastName": "Ma"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiahao",
+          "lastName": "Jiang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Liqun",
+          "lastName": "He"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xiaoxu",
+          "lastName": "Xu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuxiang",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ziyan",
+          "lastName": "He"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiafei",
+          "lastName": "Cao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jiaqi",
+          "lastName": "Peng"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hangxu",
+          "lastName": "Liu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Guosheng",
+          "lastName": "Li"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "",
+          "lastName": "Zhaxizhuoma"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Hongtao",
+          "lastName": "Zhang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yili",
+          "lastName": "Tang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yunsong",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yang",
+          "lastName": "Tian"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Junhao",
+          "lastName": "Cai"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yangkun",
+          "lastName": "Zhu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yuan",
+          "lastName": "Gao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Xing",
+          "lastName": "Gao"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Dongzhan",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Ming",
+          "lastName": "Zhou"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Chunhua",
+          "lastName": "Shen"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yao",
+          "lastName": "Mu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Weinan",
+          "lastName": "Zhang"
+        }
+      ]
+    }
+  ]
+}

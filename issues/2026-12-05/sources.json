@@ -1,0 +1,129 @@
+{
+  "sources": [
+    {
+      "label": "千问模型卡和权重",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "section": "Qwen4-35B-A3B 开放权重，主干之外还有大词表"
+    },
+    {
+      "label": "架构与部署",
+      "url": "https://huggingface.co/blog/qwen4",
+      "section": "Qwen4-35B-A3B 开放权重，主干之外还有大词表"
+    },
+    {
+      "label": "千问项目",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "section": "Qwen4-35B-A3B 开放权重，主干之外还有大词表"
+    },
+    {
+      "label": "GGUF 权重",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "section": "Qwen4-35B-A3B 开放权重，主干之外还有大词表"
+    },
+    {
+      "label": "Ollama 支持",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "section": "Qwen4-35B-A3B 开放权重，主干之外还有大词表"
+    },
+    {
+      "label": "SGLang 1.0 发布与迁移说明",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "section": "SGLang 1.0 更新服务兼容规则并接入磁盘专家分页"
+    },
+    {
+      "label": "路由器发布包",
+      "url": "https://pypi.org/project/sgl-router/0.1.0/",
+      "section": "SGLang 1.0 更新服务兼容规则并接入磁盘专家分页"
+    },
+    {
+      "label": "磁盘分页实现记录",
+      "url": "https://github.com/sgl-project/sglang/pull/49195",
+      "section": "SGLang 1.0 更新服务兼容规则并接入磁盘专家分页"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.06003",
+      "section": "FLUNG 8B 试验在一块文字里并行去噪"
+    },
+    {
+      "label": "训练与采样对照",
+      "url": "https://arxiv.org/html/2612.06003v1",
+      "section": "FLUNG 8B 试验在一块文字里并行去噪"
+    },
+    {
+      "label": "Black Forest Labs 研究页",
+      "url": "https://bfl.ai/research/flung",
+      "section": "FLUNG 8B 试验在一块文字里并行去噪"
+    },
+    {
+      "label": "权重与推理实现",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "section": "FLUNG 8B 试验在一块文字里并行去噪"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.05654",
+      "section": "TensorLean 直接验证编译后的 GPU 算子"
+    },
+    {
+      "label": "论文与实验表",
+      "url": "https://arxiv.org/html/2612.05654v1",
+      "section": "TensorLean 直接验证编译后的 GPU 算子"
+    },
+    {
+      "label": "项目说明",
+      "url": "https://tensorlean.ai/",
+      "section": "TensorLean 直接验证编译后的 GPU 算子"
+    },
+    {
+      "label": "Lean 规格与证明",
+      "url": "https://github.com/TensorLean/TensorLean",
+      "section": "TensorLean 直接验证编译后的 GPU 算子"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.05396",
+      "section": "WBench-Long 测世界模型能否走回十分钟前的地方"
+    },
+    {
+      "label": "回访分组与局限",
+      "url": "https://arxiv.org/html/2612.05396v1",
+      "section": "WBench-Long 测世界模型能否走回十分钟前的地方"
+    },
+    {
+      "label": "项目演示",
+      "url": "https://meituan-longcat.github.io/WBench/long/",
+      "section": "WBench-Long 测世界模型能否走回十分钟前的地方"
+    },
+    {
+      "label": "评测代码",
+      "url": "https://github.com/meituan-longcat/WBench/tree/main/wbench-long",
+      "section": "WBench-Long 测世界模型能否走回十分钟前的地方"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.06090",
+      "section": "SageVLA-A2 用视觉历史辅助机器人执行新指令"
+    },
+    {
+      "label": "真机任务与实验全文",
+      "url": "https://arxiv.org/html/2612.06090v1",
+      "section": "SageVLA-A2 用视觉历史辅助机器人执行新指令"
+    },
+    {
+      "label": "项目演示",
+      "url": "https://sage-physicalai.github.io/sagevla-a2",
+      "section": "SageVLA-A2 用视觉历史辅助机器人执行新指令"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+      "section": "SageVLA-A2 用视觉历史辅助机器人执行新指令"
+    },
+    {
+      "label": "基础权重",
+      "url": "https://huggingface.co/InternRobotics/SageVLA-A2-base",
+      "section": "SageVLA-A2 用视觉历史辅助机器人执行新指令"
+    }
+  ]
+}
