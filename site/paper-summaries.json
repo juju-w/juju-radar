@@ -695,6 +695,10 @@
     "title_zh": "带外力条件下的 Navier–Stokes 有限时间爆破证明",
     "summary": "OpenAI 公布分析证明与 Lean 形式化材料。阅读时需要核对外力假设、定理范围及研究过程争议；本期未独立复核证明。"
   },
+  "openai-yamabe-exotic-four-sphere-20261205": {
+    "title_zh": "四维球面反例稿：用曲率不变量区分光滑结构",
+    "summary": "OpenAI稿件声称构造奇异四维球面并计算其Yamabe不变量。另附Lean直接排除微分同胚的路线；本期核查公开材料，未独立编译或确认数学结论。12月5日首次提交公开。"
+  },
   "pika-h3-flex-technical-20261029": {
     "title_zh": "Pika H3 Flex：六步音视频生成的后训练与部署范围",
     "summary": "官方网页技术报告：先SFT、再PDMD蒸馏至六步，随后合并奖励与偏好适配器。7秒只计DiT，另有8xB300固定模型优化测试；4K与音轨分离当前托管，公开生成器和成片服务范围需分开。"

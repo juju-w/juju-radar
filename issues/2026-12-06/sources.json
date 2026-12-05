@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "范围说明",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/docs/381.md",
+      "section": "OpenAI 公开四维球面反例稿及 Lean 证明文件"
+    },
+    {
+      "label": "本期阅读的数学稿",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+      "section": "OpenAI 公开四维球面反例稿及 Lean 证明文件"
+    },
+    {
+      "label": "仓库核验状态说明",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/README.md",
+      "section": "OpenAI 公开四维球面反例稿及 Lean 证明文件"
+    },
+    {
+      "label": "实际证明入口",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/OAI/Geometry/SmoothPoincare.lean",
+      "section": "OpenAI 公开四维球面反例稿及 Lean 证明文件"
+    },
+    {
+      "label": "比较器配置",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/ComparatorChallenges/SmoothPoincare.json",
+      "section": "OpenAI 公开四维球面反例稿及 Lean 证明文件"
+    },
+    {
+      "label": "OpenAI 联合声明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "section": "OpenAI 与 Anthropic 确认发现密码学弱点，提前迁移系统"
+    },
+    {
+      "label": "Anthropic 同步声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "section": "OpenAI 与 Anthropic 确认发现密码学弱点，提前迁移系统"
+    },
+    {
+      "label": "美国政府联合声明",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "section": "OpenAI 与 Anthropic 确认发现密码学弱点，提前迁移系统"
+    },
+    {
+      "label": "NCSC 对此前研究的评估",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf",
+      "section": "OpenAI 与 Anthropic 确认发现密码学弱点，提前迁移系统"
+    }
+  ]
+}

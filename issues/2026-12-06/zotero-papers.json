@@ -1,0 +1,32 @@
+{
+  "issue_date": "2026-12-06",
+  "papers": [
+    {
+      "id": "openai-yamabe-exotic-four-sphere-20261205",
+      "title": "The exact Yamabe invariant of an exotic four-sphere",
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+      "pdf_url": "https://raw.githubusercontent.com/openai/math/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+      "doi": null,
+      "published_date": "2026-12-05",
+      "item_type": "preprint",
+      "authors": [
+        "OpenAI"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "数学",
+        "光滑四维庞加莱猜想",
+        "形式化证明",
+        "待阅读"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "稿件内部版次为2026年12月4日，首次公开提交为12月5日00:56:16 UTC。作者为OpenAI，仓库称内容由未公开内部模型产生。本期核对61页PDF的主要构造与曲率不变量论证，并读取范围说明及Lean证明入口。\n\n作者声称构造与标准四维球面同胚但非微分同胚的流形，计算其Yamabe不变量为负以与标准球面区分。附带Lean采用单极子计数直接排除微分同胚，并不计算完整Yamabe值。\n\n比较器挑战模块有占位，实际解答为OAI.Geometry.SmoothPoincare，允许propext、Quot.sound、Classical.choice。本期未编译全部Lean库、未审计所有依赖或独立裁定数学正确性；只核实公开材料与作者主张。原文 https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-06/\nAI辅助整理。"
+    }
+  ]
+}

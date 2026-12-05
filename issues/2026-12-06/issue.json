@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "openai-exotic-four-sphere",
+      "title": "OpenAI 公开四维球面反例稿及 Lean 证明文件",
+      "category": "AI for Science / 数学研究",
+      "score": 9,
+      "url": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/docs/381.md",
+      "related_urls": [
+        "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+        "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/README.md",
+        "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/OAI/Geometry/SmoothPoincare.lean",
+        "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/ComparatorChallenges/SmoothPoincare.json"
+      ],
+      "event_time": "2026-12-05T00:56:16Z",
+      "published_at": "2026-12-05T00:56:16Z",
+      "window_status": "within_window",
+      "reason": "稿件给出曲率不变量区分光滑结构的具体方法，形式化入口连接Mathlib标准流形定义；重大数学主张有公开原稿可查，但不替代专家审查。",
+      "key_claims": [
+        "新增六份稿件与Lean材料，首个公开提交00:56:16 UTC；稿件内部版次写12月4日。",
+        "本期读其中Yamabe不变量稿，作者声称构造与标准四维球面同胚但非微分同胚的流形。",
+        "Lean路线直接使用非阿贝尔单极子计数，不计算完整Yamabe不变量；比较器允许三项标准公理。",
+        "未本机编译、未审计全部依赖或独立确认数学正确性。"
+      ]
+    },
+    {
+      "id": "joint-cryptography-disclosure",
+      "title": "OpenAI 与 Anthropic 确认发现密码学弱点，提前迁移系统",
+      "category": "真实风险 / 密码学披露",
+      "score": 9,
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "related_urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf"
+      ],
+      "event_time": "2026-12-05",
+      "published_at": "2026-12-05",
+      "window_status": "within_window",
+      "reason": "联合声明确认底层数学弱点并将两家自己的迁移计划提前至2027年上半年，直接改变工程时间表。具体攻击方法不公开，不能外推出受影响算法。",
+      "key_claims": [
+        "两家公司称使用未发布模型分别发现现用密码系统底层数学弱点，并已报告美国政府。",
+        "声明称不影响NIST后量子标准，也不同于此前格密码论文。",
+        "两家公司将本来数年后的迁移提前到2027年上半年，关键系统更早完成。",
+        "未发布算法名称、方法、发现时间线或攻击资源，无法独立评估实用威胁。"
+      ]
+    }
+  ]
+}
