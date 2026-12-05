@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "kind": "special",
+  "sources": [
+    {
+      "id": "ewokos-code",
+      "title": "EwokOS 和 KUDA 的跨 GPU 推理实现",
+      "url": "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/README.md",
+      "related_urls": [
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/include/kuda.h",
+        "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/docs/wiki/28-kuda.zh.md",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/src/launch.c#L89-L182",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/libs/engine/src/llm.c#L1366-L1395",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/ops/gemv_an.cu",
+        "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/qcom/8gen3/system/libs/kuda/src/backend.c#L551-L566",
+        "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/qcom/8gen3/docs/q8b-kuda-gemv-optimization.md",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/docs/handover.md",
+        "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/system/basic/libc/libewoksys/ewoksys/src/ipc.c#L74-L96",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/Makefile",
+        "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/scripts/run_sim_selftest.sh",
+        "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/nvidia/orin.nano/docs/ga10b-3d-handover.md"
+      ],
+      "category": "推理系统 / 源码解读",
+      "score": 8.5,
+      "reason": "用户指定深度解读，核查量化、融合、批量提交及IPC版本差异。"
+    }
+  ],
+  "issue_id": "2026-12-05-ewokos",
+  "section": "深度解读",
+  "published_at": "2026-12-05T15:34:46.683555+08:00"
+}

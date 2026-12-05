@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "label": "EwokOS 主仓库",
+      "url": "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/README.md",
+      "section": "原始资料"
+    },
+    {
+      "label": "接口头文件",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/include/kuda.h",
+      "section": "同一套推理代码，怎样跨过 GPU 厂商"
+    },
+    {
+      "label": "计算栈说明",
+      "url": "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/docs/wiki/28-kuda.zh.md",
+      "section": "同一套推理代码，怎样跨过 GPU 厂商"
+    },
+    {
+      "label": "KUDA 接口实现",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/src/launch.c#L89-L182",
+      "section": "同一套推理代码，怎样跨过 GPU 厂商"
+    },
+    {
+      "label": "Orin 测试记录",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/docs/handover.md",
+      "section": "一个 token 的成本，首先是一遍遍读权重"
+    },
+    {
+      "label": "量化融合核",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/ops/gemv_an.cu",
+      "section": "一个 token 的成本，首先是一遍遍读权重"
+    },
+    {
+      "label": "引擎第 1377—1380 行",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/libs/engine/src/llm.c#L1366-L1395",
+      "section": "融合算子，省下一次提交和一份中间结果"
+    },
+    {
+      "label": "高通批量提交实现",
+      "url": "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/qcom/8gen3/system/libs/kuda/src/backend.c#L551-L566",
+      "section": "小任务攒成一批，再交给 GPU"
+    },
+    {
+      "label": "Adreno 优化记录",
+      "url": "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/qcom/8gen3/docs/q8b-kuda-gemv-optimization.md",
+      "section": "小任务攒成一批，再交给 GPU"
+    },
+    {
+      "label": "当前 IPC 源码",
+      "url": "https://github.com/MisaZhu/ewokos/blob/7441105728dba78de9139b28c0c96dacba706ad2/system/basic/libc/libewoksys/ewoksys/src/ipc.c#L74-L96",
+      "section": "微内核的代价，会直接出现在出字速度里"
+    },
+    {
+      "label": "构建清单",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/kuda/libs/kuda/Makefile",
+      "section": "怎样判断那些“超过 TensorRT”的数字"
+    },
+    {
+      "label": "原始测试脚本",
+      "url": "https://github.com/MisaZhu/ewokos.projects/blob/dcdca257982a4405a0c8a8b440d61fcbbbbed829/llm/scripts/run_sim_selftest.sh",
+      "section": "怎样判断那些“超过 TensorRT”的数字"
+    },
+    {
+      "label": "英伟达后端记录",
+      "url": "https://github.com/MisaZhu/ewokos.hardwares/blob/843266fad708814cf33d942c9b8a5913c54b7390/nvidia/orin.nano/docs/ga10b-3d-handover.md",
+      "section": "它最可能先改变哪类设备"
+    }
+  ]
+}
