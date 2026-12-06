@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "label": "节点说明与安装条件",
+      "url": "https://github.com/NVlabs/AnyFlow/blob/31a283088f14de4af3a6a5483e870c59b94e58e8/README.md",
+      "section": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.05524",
+      "section": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频"
+    },
+    {
+      "label": "输出头适配源码",
+      "url": "https://github.com/NVlabs/AnyFlow/blob/31a283088f14de4af3a6a5483e870c59b94e58e8/anyflow2/basis.py",
+      "section": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频"
+    },
+    {
+      "label": "在线演示",
+      "url": "https://huggingface.co/spaces/Enderfga/AnyFlow2",
+      "section": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频"
+    },
+    {
+      "label": "已有 LoRA 权重",
+      "url": "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
+      "section": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频"
+    },
+    {
+      "label": "正式版发布记录",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "section": "Qwen Code 让工具调用复用数据，并核对子进程是否停止"
+    },
+    {
+      "label": "持久运行时设计",
+      "url": "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/docs/design/persistent-code-mode.zh-CN.md",
+      "section": "Qwen Code 让工具调用复用数据，并核对子进程是否停止"
+    },
+    {
+      "label": "压缩与恢复提示源码",
+      "url": "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/packages/core/src/core/repl-request-notice.ts",
+      "section": "Qwen Code 让工具调用复用数据，并核对子进程是否停止"
+    },
+    {
+      "label": "托管 Shell 隔离设计",
+      "url": "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/docs/design/managed-agents/2026-11-21-managed-hosted-confinement.zh-CN.md",
+      "section": "Qwen Code 让工具调用复用数据，并核对子进程是否停止"
+    },
+    {
+      "label": "上游 Linux 测试记录",
+      "url": "https://github.com/QwenLM/qwen-code/pull/18155",
+      "section": "Qwen Code 让工具调用复用数据，并核对子进程是否停止"
+    }
+  ]
+}

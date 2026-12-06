@@ -1,0 +1,135 @@
+{
+  "issue_date": "2026-12-07",
+  "papers": [
+    {
+      "id": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://arxiv.org/abs/2612.05524",
+      "pdf_url": "https://arxiv.org/pdf/2612.05524",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "authors": [
+        "Yuchao Gu",
+        "Guian Fang",
+        "Yiren Song",
+        "Junyi Wu",
+        "Lan Chen",
+        "Jingyu Xin",
+        "Yuxin Jiang",
+        "Guanqi Zhan",
+        "Liming Lu",
+        "Junyu Chen",
+        "Wenhang Ge",
+        "Qi Mao",
+        "Yixuan Ye",
+        "Dongyue Lu",
+        "Junchao Huang",
+        "Mike Zheng Shou",
+        "Song Han",
+        "Han Cai"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Gu",
+          "firstName": "Yuchao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Fang",
+          "firstName": "Guian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Song",
+          "firstName": "Yiren"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wu",
+          "firstName": "Junyi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Lan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xin",
+          "firstName": "Jingyu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Jiang",
+          "firstName": "Yuxin"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhan",
+          "firstName": "Guanqi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Lu",
+          "firstName": "Liming"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Junyu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ge",
+          "firstName": "Wenhang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Mao",
+          "firstName": "Qi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ye",
+          "firstName": "Yixuan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Lu",
+          "firstName": "Dongyue"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Huang",
+          "firstName": "Junchao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Shou",
+          "firstName": "Mike Zheng"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Han",
+          "firstName": "Song"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Cai",
+          "firstName": "Han"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "扩散蒸馏",
+        "音视频生成",
+        "待阅读"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-07\n\n论文12月3日提交；本期因12月6日新增Gradio和ComfyUI工件入选，旧权重仓库建立于12月4日，不把工件发布当新论文。读取HTML正文第3节连续曲率头、分布轨迹回归及第4节实验与局限。\n\nDTR在同一学生中间状态联合轨迹与分布监督，降低有限步数造成的中间分布漂移。ComfyUI实现把128个时间基的系数收缩到LoRA B矩阵，适配H3原生输出层，提供文本和参考素材生成同步音视频的四步工作流。\n\n重要度7.5/10。论文主要考察4次网络评估，1—2次未系统检验；训练成本增加，需要额外fake-score模型。性能是作者报告，本期没有本机生成、显存或速度复测。大底模与编码器仍需加载。\n原始论文 https://arxiv.org/abs/2612.05524\n本期代码 https://github.com/NVlabs/AnyFlow/blob/31a283088f14de4af3a6a5483e870c59b94e58e8/README.md\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-07/\nAI辅助整理。"
+    }
+  ]
+}

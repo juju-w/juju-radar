@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "anyflow2-comfy-gradio-release",
+      "title": "AnyFlow 2.0 新增 ComfyUI 节点，四步生成同步音视频",
+      "category": "视觉视频语音 / 扩散蒸馏",
+      "score": 7.5,
+      "url": "https://github.com/NVlabs/AnyFlow/blob/31a283088f14de4af3a6a5483e870c59b94e58e8/README.md",
+      "related_urls": [
+        "https://arxiv.org/abs/2612.05524",
+        "https://github.com/NVlabs/AnyFlow/blob/31a283088f14de4af3a6a5483e870c59b94e58e8/anyflow2/basis.py",
+        "https://huggingface.co/spaces/Enderfga/AnyFlow2",
+        "https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections"
+      ],
+      "event_time": "2026-12-06T15:38:50Z",
+      "published_at": "2026-12-06T15:38:50Z",
+      "artifact_released_at": "2026-12-06T15:38:50Z",
+      "arxiv_submitted_at": "2026-12-03T11:44:42Z",
+      "announced_at": "2026-12-06T16:15:13Z",
+      "community_featured_on": [
+        "2026-12-04"
+      ],
+      "window_status": "within_window",
+      "reason": "先读较早论文再核对新增工件：12月6日Gradio Space首次建立，官方仓库新增Gradio和ComfyUI分支，提供四步H3同步音视频生成工作流与特殊输出头适配。不是把HF推荐或README徽章当新研究，旧论文只作机制依据。",
+      "key_claims": [
+        "ComfyUI分支首个提交15:38:50Z；Gradio分支首个提交13:40:42Z，Space创建11:12:50Z，核对时RUNNING。",
+        "节点适配已有MiniMax-H3文本到音视频和参考到音视频四步LoRA；需ComfyUI原生H3支持及底模/文本编码器/VAE。",
+        "DTR在同一学生中间状态联合施加轨迹与分布监督，缓解有限步数下的漂移和多样性损失，性能为论文作者报告。",
+        "basis.py将128个基的加权组合先收缩进LoRA的B矩阵，再做低秩投影，不为每个基展开一份完整输出头。",
+        "论文实验重点为4次网络评估，1—2次预算未系统研究；蒸馏训练需额外fake-score模型。"
+      ]
+    },
+    {
+      "id": "qwen-code-persistent-repl-confinement",
+      "title": "Qwen Code 让工具调用复用数据，并核对子进程是否停止",
+      "category": "Agent / Coding",
+      "score": 7,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/docs/design/persistent-code-mode.zh-CN.md",
+        "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/packages/core/src/core/repl-request-notice.ts",
+        "https://github.com/QwenLM/qwen-code/blob/a0e171c6590aee49c8f4301c77daabe8f466e959/docs/design/managed-agents/2026-11-21-managed-hosted-confinement.zh-CN.md",
+        "https://github.com/QwenLM/qwen-code/pull/18155"
+      ],
+      "event_time": "2026-12-06T15:11:43Z",
+      "published_at": "2026-12-06T15:11:43Z",
+      "artifact_released_at": "2026-12-06T15:11:43Z",
+      "window_status": "within_window",
+      "reason": "虽为0.29.5版本，新增主会话持久REPL模式与显式启用的Hosted Shell私有根隔离，改变工具数据复用和工作区交还方式，超出普通修复。前三项PR均在12月4日合并，本期报道12月6日正式版本收录，不声称功能当天首次提出。",
+      "key_claims": [
+        "主会话REPL跨调用共享QuickJS运行时；压缩后提示变量名，恢复磁盘会话时运行时重建。",
+        "持久引用仍通过当前工具注册表与权限调度器，已撤销工具不能凭旧引用调用。",
+        "显式启用的Hosted私有根Shell限定持久、Session独占、Linux本地Runtime和已登记工作区根；无网络、私有临时目录与只读镜像。",
+        "worker退出不代表所有写入者退出；Broker核对原cgroup成员与身份，缺少停止证据保留工作区所有权。"
+      ]
+    }
+  ]
+}
