@@ -1,0 +1,124 @@
+{
+  "sources": [
+    {
+      "label": "正式发布介绍",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "section": "Cohere 转写自带时间戳，部署方式决定时间分辨率"
+    },
+    {
+      "label": "完整模型与接口",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "section": "Cohere 转写自带时间戳，部署方式决定时间分辨率"
+    },
+    {
+      "label": "Nano 模型",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "section": "Cohere 转写自带时间戳，部署方式决定时间分辨率"
+    },
+    {
+      "label": "技术报告",
+      "url": "https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+      "section": "Cohere 转写自带时间戳，部署方式决定时间分辨率"
+    },
+    {
+      "label": "代码与运行条件",
+      "url": "https://github.com/shengshu-ai/Vidu-S3/blob/8bbc0e7fa769264212d85b4ab2eb1d3572b6bf85/README.md",
+      "section": "Vidu S3 开放 Avatar 与 Editing，实时运行仍需多卡"
+    },
+    {
+      "label": "模型权重",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "section": "Vidu S3 开放 Avatar 与 Editing，实时运行仍需多卡"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.05429",
+      "section": "Vidu S3 开放 Avatar 与 Editing，实时运行仍需多卡"
+    },
+    {
+      "label": "许可证",
+      "url": "https://github.com/shengshu-ai/Vidu-S3/blob/8bbc0e7fa769264212d85b4ab2eb1d3572b6bf85/LICENSE",
+      "section": "Vidu S3 开放 Avatar 与 Editing，实时运行仍需多卡"
+    },
+    {
+      "label": "代码与微调示例",
+      "url": "https://github.com/Spirit-AI-Tech/spirit-v1.8/blob/7eeaa12cba5a5c376ddd3fcf52fddec3b88709ce/README.md",
+      "section": "Spirit v1.8 开放权重与微调入口，重点是数据效率"
+    },
+    {
+      "label": "研究介绍与评测",
+      "url": "https://www.spirit-ai.com/research/spirit-v1-8",
+      "section": "Spirit v1.8 开放权重与微调入口，重点是数据效率"
+    },
+    {
+      "label": "Franka 权重",
+      "url": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka",
+      "section": "Spirit v1.8 开放权重与微调入口，重点是数据效率"
+    },
+    {
+      "label": "Moz1 权重",
+      "url": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1",
+      "section": "Spirit v1.8 开放权重与微调入口，重点是数据效率"
+    },
+    {
+      "label": "新公开的 Harness",
+      "url": "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/README.md",
+      "section": "CodeV 先写程序排动作，再检查画面是否照做"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "section": "CodeV 先写程序排动作，再检查画面是否照做"
+    },
+    {
+      "label": "镜头测量源码",
+      "url": "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/pvgharness/checks/shot_verify.py",
+      "section": "CodeV 先写程序排动作，再检查画面是否照做"
+    },
+    {
+      "label": "验证器源码",
+      "url": "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/pvgharness/agents/verifier.py",
+      "section": "CodeV 先写程序排动作，再检查画面是否照做"
+    },
+    {
+      "label": "RFDpoly 论文",
+      "url": "https://www.nature.com/articles/s41592-026-03340-2",
+      "section": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列"
+    },
+    {
+      "label": "NA-MPNN 论文",
+      "url": "https://www.nature.com/articles/s41592-026-03313-5",
+      "section": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列"
+    },
+    {
+      "label": "结构生成代码",
+      "url": "https://github.com/RosettaCommons/RFDpoly",
+      "section": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列"
+    },
+    {
+      "label": "序列设计代码",
+      "url": "https://github.com/baker-laboratory/NA-MPNN",
+      "section": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列"
+    },
+    {
+      "label": "研究机构介绍",
+      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "section": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列"
+    },
+    {
+      "label": "实验、配置与限制",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "section": "vLLM 让休眠推理交还显存，收益要看训练批量门槛"
+    },
+    {
+      "label": "主线检查点功能",
+      "url": "https://github.com/vllm-project/vllm/pull/64186",
+      "section": "vLLM 让休眠推理交还显存，收益要看训练批量门槛"
+    },
+    {
+      "label": "作者实验版本",
+      "url": "https://github.com/aoshen02/vllm/tree/143e7db7d",
+      "section": "vLLM 让休眠推理交还显存，收益要看训练批量门槛"
+    }
+  ]
+}

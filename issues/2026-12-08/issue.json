@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-08",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "cohere-transcribe2-release",
+      "title": "Cohere 转写自带时间戳，部署方式决定时间分辨率",
+      "category": "视觉视频语音 / 语音识别",
+      "score": 8,
+      "url": "https://cohere.com/blog/transcribe-2",
+      "related_urls": [
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+        "https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07"
+      ],
+      "event_time": "2026-12-07T14:00:59.654Z",
+      "published_at": "2026-12-07T14:00:59.654Z",
+      "window_status": "within_window",
+      "reason": "12月7日正式介绍2B和450M转写模型及原生时间戳；权重仓库较早建立，不称权重首次公开。",
+      "key_claims": [
+        "共享编码器输出转写与CTC对齐，再由上采样边界头从80毫秒细化到10毫秒；中文和日文按token定时。",
+        "字幕、音频引用和片段剪辑减少另接强制对齐器的步骤；Transformers与vLLM的时间分辨率不同。",
+        "词时间戳仅在英法荷语评测；无原生流式、无说话人区分。10毫秒是输出分辨率，不是所有语言误差上限；未本机测速。"
+      ]
+    },
+    {
+      "id": "vidu-s3-code-weights",
+      "title": "Vidu S3 开放 Avatar 与 Editing，实时运行仍需多卡",
+      "category": "视觉视频语音 / 实时视频",
+      "score": 8,
+      "url": "https://github.com/shengshu-ai/Vidu-S3/blob/8bbc0e7fa769264212d85b4ab2eb1d3572b6bf85/README.md",
+      "related_urls": [
+        "https://huggingface.co/GensPI/Vidu-S3",
+        "https://arxiv.org/abs/2612.05429",
+        "https://github.com/shengshu-ai/Vidu-S3/blob/8bbc0e7fa769264212d85b4ab2eb1d3572b6bf85/LICENSE"
+      ],
+      "event_time": "2026-12-07T12:25:56Z",
+      "published_at": "2026-12-07T12:25:56Z",
+      "window_status": "within_window",
+      "reason": "12月7日发布Avatar和Editing推理代码与权重；报告12月3日已提交，Game不在本次开放权重范围。",
+      "key_claims": [
+        "按因果视频块生成；Self-Replay Forcing重放学生自己的局部生成历史，降低长时间累积漂移；主干后接一步细化器。",
+        "实时数字人和视频编辑有公开实现、配置、浏览器客户端，开发者能沿代码验证流式链路。",
+        "Studio默认配置8张NVIDIA GPU、建议每卡至少32GB；离线CLI默认4卡。实时指标属作者条件，非单卡承诺；自定义社区许可证有地域和商业条件。"
+      ]
+    },
+    {
+      "id": "spirit18-code-weights",
+      "title": "Spirit v1.8 开放权重与微调入口，重点是数据效率",
+      "category": "机器人 / 具身",
+      "score": 8,
+      "url": "https://github.com/Spirit-AI-Tech/spirit-v1.8/blob/7eeaa12cba5a5c376ddd3fcf52fddec3b88709ce/README.md",
+      "related_urls": [
+        "https://www.spirit-ai.com/research/spirit-v1-8",
+        "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka",
+        "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1"
+      ],
+      "event_time": "2026-12-07T03:39:17Z",
+      "published_at": "2026-12-07T03:39:17Z",
+      "window_status": "within_window",
+      "reason": "研究介绍12月2日已发布；12月7日代码和Franka、Moz1权重出现，含推理、训练与微调示例。",
+      "key_claims": [
+        "Qwen3-VL-4B视觉语言主干配动作专家和流匹配；改进数据质量、跨机器人坐标对齐及数据混合。",
+        "机器人团队获得可检查的数据到动作模型及微调入口；评价数据规模时可比较预测误差曲线而非只比较小时数。",
+        "500小时优于旧版5000小时指动作预测误差，不是成功率十倍；40.4%为适配Moz1后未见任务测试，非任意机器人直接可用。未独立复现实机测试。"
+      ]
+    },
+    {
+      "id": "codev-harness-release",
+      "title": "CodeV 先写程序排动作，再检查画面是否照做",
+      "category": "Agent / Coding / 视频生成",
+      "score": 7.5,
+      "url": "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/README.md",
+      "related_urls": [
+        "https://arxiv.org/abs/2612.07890",
+        "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/pvgharness/checks/shot_verify.py",
+        "https://github.com/robingg1/CodeV/blob/28c05b8227273a5b027fb0a083af18f38817118a/harness/pvgharness/agents/verifier.py"
+      ],
+      "event_time": "2026-12-07T09:05:09Z",
+      "published_at": "2026-12-07T09:05:09Z",
+      "window_status": "within_window",
+      "reason": "12月7日固定提交实际新增205个harness文件；论文12月4日已提交，顶层README待办未及时勾选，不能据此判定未开放。",
+      "key_claims": [
+        "导演拆镜头，编码代理搭3D代理场景；验证器读取逐帧轨迹做数值检查，并用视觉模型看片，问题按职责返工。",
+        "左右位置、动作先后和镜头构图等要求可落成可测约束；仓库保存的示例可不接模型API重放。",
+        "新生成仍需支持视觉和工具调用的模型；公开harness不等于论文写实扩散渲染器和完整基准全部开放，代理正确不保证最终视频保持全部约束。"
+      ]
+    },
+    {
+      "id": "rfdpoly-namppn-journal",
+      "title": "RFDpoly 与 NA-MPNN：先设计核酸形状，再寻找序列",
+      "category": "AI for Science / 核酸设计",
+      "score": 8,
+      "url": "https://www.nature.com/articles/s41592-026-03340-2",
+      "related_urls": [
+        "https://www.nature.com/articles/s41592-026-03313-5",
+        "https://github.com/RosettaCommons/RFDpoly",
+        "https://github.com/baker-laboratory/NA-MPNN",
+        "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
+      ],
+      "event_time": "2026-12-07",
+      "published_at": "2026-12-07",
+      "window_status": "date_only_window_uncertain",
+      "reason": "两篇Nature Methods论文12月7日正式发表，此前已有预印本和代码；期刊只给日期，不推断具体小时。",
+      "key_claims": [
+        "RFDpoly扩散生成RNA、DNA与蛋白复合物骨架；NA-MPNN将几何环境转为图消息传递，以结构为条件设计碱基序列。",
+        "给核酸设计补上结构生成、序列设计和实验验证链条，可探索新形状与结合界面。",
+        "50个预选240nt RNA设计中42个达到SHAPE-seq/OpenKnot阈值，主要是二级结构证据；不等于42个高分辨率三维结构。部分样本另有电镜/晶体学验证，无临床效果证据。"
+      ]
+    },
+    {
+      "id": "vllm-sleep-checkpoint-report",
+      "title": "vLLM 让休眠推理进程交还显存，训练收益要看批量门槛",
+      "category": "芯片算力 / 训练推理调度",
+      "score": 8,
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "related_urls": [
+        "https://github.com/vllm-project/vllm/pull/64186",
+        "https://github.com/aoshen02/vllm/tree/143e7db7d"
+      ],
+      "event_time": "2026-12-07T13:55:24Z",
+      "published_at": "2026-12-07T13:55:24Z",
+      "window_status": "within_window",
+      "reason": "12月7日新技术文章和实验披露，博客首次提交13:55:24Z；单机TP检查点功能10月28日已合并，不称本期新功能首发。",
+      "key_claims": [
+        "先卸载权重和KV缓存，再对工作进程做CUDA检查点；把上下文与图状态搬到主机，并在恢复时重建通信映射，以保留图和地址。",
+        "强化学习同卡部署中将推理让出的显存交还训练；在46B训练实验中跨过微批量门槛可提升约6—7%，继续腾空并不带来等比例加速。",
+        "3MiB结果依赖作者GB300、driver610及fork/待合并补丁、驱动设置；主线目前仅支持受限单机TP，部分默认通信优化要禁用，可能牺牲解码速度。不是模型推理只需3MiB，也不是跨主机迁移；未独立复测。"
+      ]
+    }
+  ]
+}

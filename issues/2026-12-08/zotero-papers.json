@@ -1,0 +1,616 @@
+{
+  "issue_date": "2026-12-08",
+  "papers": [
+    {
+      "id": "cohere-transcribe-2-20261207",
+      "title": "cohere-transcribe-2.0: Robust Speech Recognition with Timestamps",
+      "url": "https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+      "pdf_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf",
+      "doi": null,
+      "published_date": "2026-12-07",
+      "date_kind": "published",
+      "item_type": "report",
+      "authors": [
+        "Julian Mack",
+        "Ekagra Ranjan",
+        "Shaun Cassini",
+        "Bharat Venkitesh",
+        "Dhruti Joshi",
+        "Pierre Richemond",
+        "Acyr Locatelli"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Mack",
+          "firstName": "Julian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ranjan",
+          "firstName": "Ekagra"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Cassini",
+          "firstName": "Shaun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Venkitesh",
+          "firstName": "Bharat"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Joshi",
+          "firstName": "Dhruti"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Richemond",
+          "firstName": "Pierre"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Locatelli",
+          "firstName": "Acyr"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "语音识别"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-08\n\n12月7日正式介绍2B和450M转写模型及原生时间戳；权重仓库较早建立，不称权重首次公开。\n\n共享编码器输出转写与CTC对齐，再由上采样边界头从80毫秒细化到10毫秒；中文和日文按token定时。 字幕、音频引用和片段剪辑减少另接强制对齐器的步骤；Transformers与vLLM的时间分辨率不同。\n\n词时间戳仅在英法荷语评测；无原生流式、无说话人区分。10毫秒是输出分辨率，不是所有语言误差上限；未本机测速。\n重要度8/10。已读原始正文与方法/局限，未独立复现实验；非补看。\n原文 https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-08/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "url": "https://arxiv.org/abs/2612.05429",
+      "pdf_url": "https://arxiv.org/pdf/2612.05429",
+      "doi": null,
+      "published_date": "2026-12-03",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu",
+        "Haopeng Jin",
+        "Jingjiang Zhou",
+        "Zikun Dai",
+        "Zhanqiang Zhang",
+        "Huimei Wu",
+        "Shuyue Xiong",
+        "Baijun Song",
+        "Xuanyi Liu",
+        "Siyu Tao",
+        "Haoxu Wang",
+        "Ran Li",
+        "Dechuang Chen",
+        "Yuji Wang",
+        "Mang Ning",
+        "Chengyang Ye",
+        "Lei Zhao",
+        "Min Zhao",
+        "Hongzhou Zhu",
+        "Hengkai Tan",
+        "Zeyuan Wang",
+        "Chendong Xiang",
+        "Kaiwen Zheng",
+        "Zhijie Deng",
+        "Fan Bao",
+        "Jianfei Chen",
+        "Jun Zhu"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Jintao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Jiang",
+          "firstName": "Kai"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Jintao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Deyuan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Yaole"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Xu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Jungang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Guo",
+          "firstName": "Zinan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Jia",
+          "firstName": "Qi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Dai",
+          "firstName": "Kunyan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Xiaohang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Yangshuai"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Jin",
+          "firstName": "Haopeng"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhou",
+          "firstName": "Jingjiang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Dai",
+          "firstName": "Zikun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Zhanqiang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wu",
+          "firstName": "Huimei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xiong",
+          "firstName": "Shuyue"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Song",
+          "firstName": "Baijun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Xuanyi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Tao",
+          "firstName": "Siyu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Haoxu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Ran"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Dechuang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Yuji"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ning",
+          "firstName": "Mang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ye",
+          "firstName": "Chengyang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhao",
+          "firstName": "Lei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhao",
+          "firstName": "Min"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhu",
+          "firstName": "Hongzhou"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Tan",
+          "firstName": "Hengkai"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Zeyuan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xiang",
+          "firstName": "Chendong"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zheng",
+          "firstName": "Kaiwen"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Deng",
+          "firstName": "Zhijie"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Bao",
+          "firstName": "Fan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Jianfei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhu",
+          "firstName": "Jun"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "实时视频"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-08\n\n12月7日发布Avatar和Editing推理代码与权重；报告12月3日已提交，Game不在本次开放权重范围。\n\n按因果视频块生成；Self-Replay Forcing重放学生自己的局部生成历史，降低长时间累积漂移；主干后接一步细化器。 实时数字人和视频编辑有公开实现、配置、浏览器客户端，开发者能沿代码验证流式链路。\n\nStudio默认配置8张NVIDIA GPU、建议每卡至少32GB；离线CLI默认4卡。实时指标属作者条件，非单卡承诺；自定义社区许可证有地域和商业条件。\n重要度8/10。已读原始正文与方法/局限，未独立复现实验；非补看。\n原文 https://arxiv.org/abs/2612.05429\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-08/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.07890",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "pdf_url": "https://arxiv.org/pdf/2612.07890",
+      "doi": null,
+      "published_date": "2026-12-04",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "authors": [
+        "Longbin Ji",
+        "Wenxue Li",
+        "Kaifei Wang",
+        "Yujia Zhang",
+        "Jiaqi Xu",
+        "Songlian Li",
+        "Xiaodi Li",
+        "Le Wang",
+        "Quande Liu",
+        "Xi Chen"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Ji",
+          "firstName": "Longbin"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Wenxue"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Kaifei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Yujia"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xu",
+          "firstName": "Jiaqi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Songlian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Xiaodi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Le"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Quande"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Xi"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "视频生成"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-08\n\n12月7日固定提交实际新增205个harness文件；论文12月4日已提交，顶层README待办未及时勾选，不能据此判定未开放。\n\n导演拆镜头，编码代理搭3D代理场景；验证器读取逐帧轨迹做数值检查，并用视觉模型看片，问题按职责返工。 左右位置、动作先后和镜头构图等要求可落成可测约束；仓库保存的示例可不接模型API重放。\n\n新生成仍需支持视觉和工具调用的模型；公开harness不等于论文写实扩散渲染器和完整基准全部开放，代理正确不保证最终视频保持全部约束。\n重要度7.5/10。已读原始正文与方法/局限，未独立复现实验；非补看。\n原文 https://arxiv.org/abs/2612.07890\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-08/\nAI辅助整理。"
+    },
+    {
+      "id": "10.1038/s41592-026-03340-2",
+      "title": "De novo design of RNA and nucleoprotein complexes",
+      "url": "https://www.nature.com/articles/s41592-026-03340-2",
+      "pdf_url": "https://www.nature.com/articles/s41592-026-03340-2.pdf",
+      "doi": "10.1038/s41592-026-03340-2",
+      "published_date": "2026-12-07",
+      "date_kind": "published",
+      "item_type": "journalArticle",
+      "authors": [
+        "Andrew Favor",
+        "Riley Quijano",
+        "Elizaveta Chernova",
+        "Andrew Kubaney",
+        "Connor Weidle",
+        "Morgan A. Esler",
+        "Lilian McHugh",
+        "Ann Carr",
+        "Yang Hsia",
+        "David Juergens",
+        "Kenneth D. Carr",
+        "Paul T. Kim",
+        "Yuliya Politanska",
+        "Enisha Sehgal",
+        "Paul S. Kwon",
+        "Robert J. Pecoraro",
+        "Cameron Glasscock",
+        "Andrew J. Borst",
+        "Frank DiMaio",
+        "Barry L. Stoddard",
+        "David Baker"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Favor",
+          "firstName": "Andrew"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Quijano",
+          "firstName": "Riley"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chernova",
+          "firstName": "Elizaveta"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Kubaney",
+          "firstName": "Andrew"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Weidle",
+          "firstName": "Connor"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Esler",
+          "firstName": "Morgan A."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "McHugh",
+          "firstName": "Lilian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Carr",
+          "firstName": "Ann"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Hsia",
+          "firstName": "Yang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Juergens",
+          "firstName": "David"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Carr",
+          "firstName": "Kenneth D."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Kim",
+          "firstName": "Paul T."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Politanska",
+          "firstName": "Yuliya"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Sehgal",
+          "firstName": "Enisha"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Kwon",
+          "firstName": "Paul S."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Pecoraro",
+          "firstName": "Robert J."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Glasscock",
+          "firstName": "Cameron"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Borst",
+          "firstName": "Andrew J."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "DiMaio",
+          "firstName": "Frank"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Stoddard",
+          "firstName": "Barry L."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Baker",
+          "firstName": "David"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "核酸设计"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-08\n\n两篇Nature Methods论文12月7日正式发表，此前已有预印本和代码；期刊只给日期，不推断具体小时。\n\nRFDpoly扩散生成RNA、DNA与蛋白复合物骨架；NA-MPNN将几何环境转为图消息传递，以结构为条件设计碱基序列。 给核酸设计补上结构生成、序列设计和实验验证链条，可探索新形状与结合界面。\n\n50个预选240nt RNA设计中42个达到SHAPE-seq/OpenKnot阈值，主要是二级结构证据；不等于42个高分辨率三维结构。部分样本另有电镜/晶体学验证，无临床效果证据。\n重要度8/10。已读原始正文与方法/局限，未独立复现实验；非补看。\n原文 https://www.nature.com/articles/s41592-026-03340-2\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-08/\nAI辅助整理。",
+      "publicationTitle": "Nature Methods"
+    },
+    {
+      "id": "10.1038/s41592-026-03313-5",
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "url": "https://www.nature.com/articles/s41592-026-03313-5",
+      "pdf_url": "https://www.nature.com/articles/s41592-026-03313-5.pdf",
+      "doi": "10.1038/s41592-026-03313-5",
+      "published_date": "2026-12-07",
+      "date_kind": "published",
+      "item_type": "journalArticle",
+      "authors": [
+        "Andrew Kubaney",
+        "Andrew Favor",
+        "Raktim Mitra",
+        "Lilian McHugh",
+        "Robert J. Pecoraro",
+        "Justas Dauparas",
+        "Cameron Glasscock",
+        "David Baker"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Kubaney",
+          "firstName": "Andrew"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Favor",
+          "firstName": "Andrew"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Mitra",
+          "firstName": "Raktim"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "McHugh",
+          "firstName": "Lilian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Pecoraro",
+          "firstName": "Robert J."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Dauparas",
+          "firstName": "Justas"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Glasscock",
+          "firstName": "Cameron"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Baker",
+          "firstName": "David"
+        }
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "核酸设计"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-08\n\n两篇Nature Methods论文12月7日正式发表，此前已有预印本和代码；期刊只给日期，不推断具体小时。\n\nRFDpoly扩散生成RNA、DNA与蛋白复合物骨架；NA-MPNN将几何环境转为图消息传递，以结构为条件设计碱基序列。 给核酸设计补上结构生成、序列设计和实验验证链条，可探索新形状与结合界面。\n\n50个预选240nt RNA设计中42个达到SHAPE-seq/OpenKnot阈值，主要是二级结构证据；不等于42个高分辨率三维结构。部分样本另有电镜/晶体学验证，无临床效果证据。\n重要度8/10。已读原始正文与方法/局限，未独立复现实验；非补看。\n原文 https://www.nature.com/articles/s41592-026-03313-5\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-08/\nAI辅助整理。",
+      "publicationTitle": "Nature Methods"
+    }
+  ]
+}
