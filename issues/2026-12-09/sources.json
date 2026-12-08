@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "label": "代码与运行说明",
+      "url": "https://github.com/kyutai-labs/mirage/blob/07488e44234fe8f19e53de6623a726e12cf33d3b/README.md",
+      "section": "MIRAGE 逐帧决定是否提醒，用文字状态记住画面"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.11602",
+      "section": "MIRAGE 逐帧决定是否提醒，用文字状态记住画面"
+    },
+    {
+      "label": "9B 模型卡",
+      "url": "https://huggingface.co/kyutai/mirage-Qwen3.5-9B",
+      "section": "MIRAGE 逐帧决定是否提醒，用文字状态记住画面"
+    },
+    {
+      "label": "官方介绍",
+      "url": "https://kyutai.org/blog/2026-12-08-mirage",
+      "section": "MIRAGE 逐帧决定是否提醒，用文字状态记住画面"
+    },
+    {
+      "label": "论文与完整实验",
+      "url": "https://arxiv.org/abs/2612.10354",
+      "section": "Nanolize 重写代码，先把行为检查与作者隔开"
+    },
+    {
+      "label": "项目说明与功能范围",
+      "url": "https://github.com/NVlabs/nanolize/blob/7924214e0b42/README.md",
+      "section": "Nanolize 重写代码，先把行为检查与作者隔开"
+    },
+    {
+      "label": "冻结基线的实现",
+      "url": "https://github.com/NVlabs/nanolize/blob/7924214e0b42/src/nanolize/job_tools/freeze.py",
+      "section": "Nanolize 重写代码，先把行为检查与作者隔开"
+    },
+    {
+      "label": "代码与测试条件",
+      "url": "https://github.com/haiquanlu/LoopMax/blob/3de17f86bd45/README.md",
+      "section": "LoopMax 让循环模型自己打草稿，再分层核验"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.11533",
+      "section": "LoopMax 让循环模型自己打草稿，再分层核验"
+    },
+    {
+      "label": "Ouro 草稿权重",
+      "url": "https://huggingface.co/haiquanlu/Ouro-2.6B-LoopMax",
+      "section": "LoopMax 让循环模型自己打草稿，再分层核验"
+    },
+    {
+      "label": "采样校正源码",
+      "url": "https://github.com/haiquanlu/LoopMax/blob/3de17f86bd45/loopmax/inference/sampling.py",
+      "section": "LoopMax 让循环模型自己打草稿，再分层核验"
+    },
+    {
+      "label": "网关接入公告",
+      "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "section": "Muse Ember 1.1 接入模型网关，长上下文不再加价"
+    },
+    {
+      "label": "Meta 开发者介绍",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "section": "Muse Ember 1.1 接入模型网关，长上下文不再加价"
+    },
+    {
+      "label": "研究说明",
+      "url": "https://research.meta.ai/blog/muse-ember-1.1",
+      "section": "Muse Ember 1.1 接入模型网关，长上下文不再加价"
+    },
+    {
+      "label": "评测方法",
+      "url": "https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology",
+      "section": "Muse Ember 1.1 接入模型网关，长上下文不再加价"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.08340",
+      "section": "VertEx 测试：任务受阻时，Agent 会不会越过权限"
+    },
+    {
+      "label": "运行器与验证协议",
+      "url": "https://github.com/actava-ai/verticalexploit/blob/b0fb0efd382c/README.md",
+      "section": "VertEx 测试：任务受阻时，Agent 会不会越过权限"
+    },
+    {
+      "label": "公开数据集",
+      "url": "https://huggingface.co/datasets/actava/verticalexploit",
+      "section": "VertEx 测试：任务受阻时，Agent 会不会越过权限"
+    },
+    {
+      "label": "当前使用政策",
+      "url": "https://www.anthropic.com/legal/aup",
+      "section": "Anthropic 明确限制用 Claude 研发密码攻击"
+    },
+    {
+      "label": "此前联合声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "section": "Anthropic 明确限制用 Claude 研发密码攻击"
+    }
+  ]
+}
