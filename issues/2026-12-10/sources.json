@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "label": "技术报告",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "section": "Sophon：可以先开口，结论得等推理追上"
+    },
+    {
+      "label": "固定版本代码说明",
+      "url": "https://github.com/adventists-ai/sophon-realtime/blob/8a3d92a2a3380374b02f7be26730681adce31759/README.md",
+      "section": "Sophon：可以先开口，结论得等推理追上"
+    },
+    {
+      "label": "29B 权重",
+      "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+      "section": "Sophon：可以先开口，结论得等推理追上"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.12838",
+      "section": "RSI-Exam：改进方法以后，还得过隐藏测试"
+    },
+    {
+      "label": "评测说明",
+      "url": "https://github.com/aiming-lab/RSI-Exam/blob/f3b92fa9c95e8351a91b5ad0799ce1d2859ba444/README.md",
+      "section": "RSI-Exam：改进方法以后，还得过隐藏测试"
+    },
+    {
+      "label": "本窗基础设施提交",
+      "url": "https://github.com/aiming-lab/RSI-Exam/commit/282b6f6f6a78",
+      "section": "RSI-Exam：改进方法以后，还得过隐藏测试"
+    },
+    {
+      "label": "公开任务",
+      "url": "https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0",
+      "section": "RSI-Exam：改进方法以后，还得过隐藏测试"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.12434",
+      "section": "RiboLoop：同一组层反复计算，RNA 表征逐步变化"
+    },
+    {
+      "label": "代码与输入限制",
+      "url": "https://github.com/mbzuai-pai/RiboLoop/blob/48efdf3658c888680a0d54733f14735040c643f0/README.md",
+      "section": "RiboLoop：同一组层反复计算，RNA 表征逐步变化"
+    },
+    {
+      "label": "项目页",
+      "url": "https://pa-interp.github.io/riboloop/",
+      "section": "RiboLoop：同一组层反复计算，RNA 表征逐步变化"
+    },
+    {
+      "label": "Beta 权重",
+      "url": "https://huggingface.co/mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base",
+      "section": "RiboLoop：同一组层反复计算，RNA 表征逐步变化"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "section": "AmphionLive：后台做任务，前台仍能听你改口"
+    },
+    {
+      "label": "代码与接入说明",
+      "url": "https://github.com/AmphionTeam/AmphionLive/blob/b3f41854b979/README.md",
+      "section": "AmphionLive：后台做任务，前台仍能听你改口"
+    },
+    {
+      "label": "9B 权重",
+      "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-9B",
+      "section": "AmphionLive：后台做任务，前台仍能听你改口"
+    },
+    {
+      "label": "EmiliaDuplex 数据",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "section": "AmphionLive：后台做任务，前台仍能听你改口"
+    },
+    {
+      "label": "新版正式发布说明",
+      "url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise/release-notes",
+      "section": "Gemini Enterprise 把模型选择和企业控制放进任务入口"
+    },
+    {
+      "label": "经典版更新记录",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+      "section": "Gemini Enterprise 把模型选择和企业控制放进任务入口"
+    },
+    {
+      "label": "OpenAI 原文",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "section": "ChatGPT 把部分暴力风险干预延伸到多轮对话"
+    },
+    {
+      "label": "合作机构说明",
+      "url": "https://moonshotteam.com/ai-safety-lab/",
+      "section": "ChatGPT 把部分暴力风险干预延伸到多轮对话"
+    }
+  ]
+}

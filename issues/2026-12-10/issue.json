@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-10",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "sophon-v2-report",
+      "title": "Sophon：可以先开口，结论得等推理追上",
+      "category": "视觉视频语音 / 实时语音",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.12517",
+      "related_urls": [
+        "https://github.com/adventists-ai/sophon-realtime/blob/8a3d92a2a3380374b02f7be26730681adce31759/README.md",
+        "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+      ],
+      "event_time": "2026-12-09T02:13:34Z",
+      "published_at": "2026-12-09T02:13:34Z",
+      "window_status": "within_window",
+      "window_uncertain": false,
+      "reason": "12月9日arXiv新列表公开技术报告，9日02:13:34Z仓库更新v2完整功能包。模型仓库8日建立，不声称权重首次在9日上传。",
+      "key_claims": [
+        "同一27B模型在单GPU并行充当轮次判断、后台制作人EP和前台主播；主播可以铺垫，但EP没有支持前不能说结论词或数字。输出按语音队列节奏生成，留算力给后台推理。",
+        "同权重、GPU及1000道Big Bench Audio题的消融中，仅增加承诺规则使实际说出的答案准确率83.1%升97.6%，改口率11.6%降2.2%，首声多等0.34秒；发布29B系统成绩97.1%须分开。",
+        "作者自测未独立复现，收益来自公开英语基准；规则主要覆盖中英结论词和数字，不能保证所有实体准确。书面格式IFEval下降16.8个百分点，无听感对照研究，ASR及LLM评判误差未单独估计。"
+      ]
+    },
+    {
+      "id": "rsi-exam10-infra",
+      "title": "RSI-Exam：改进方法以后，还得过隐藏测试",
+      "category": "Agent / Coding",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.12838",
+      "related_urls": [
+        "https://github.com/aiming-lab/RSI-Exam/blob/f3b92fa9c95e8351a91b5ad0799ce1d2859ba444/README.md",
+        "https://github.com/aiming-lab/RSI-Exam/commit/282b6f6f6a78",
+        "https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0"
+      ],
+      "event_time": "2026-12-09T04:00:34Z",
+      "published_at": "2026-12-09T04:00:34Z",
+      "window_status": "within_window",
+      "window_uncertain": false,
+      "reason": "README发布新闻标12月8日；12月9日04:00:34Z实际提交1.0评测基础设施及新说明，论文进入9日arXiv新列表。报道本窗可核实的基础设施更新与研究结果，不将8日标注改为9日全球首发。",
+      "key_claims": [
+        "80项六领域任务从可运行方法出发，Agent最多12小时改进，可用可见输入自测；独立验证器只在最终方法上执行隐藏输入，防止只对已见样本调参。35项公开45项私有。",
+        "19组模型与编程框架共1520次运行，最高GPT-6.2 Astra配Codex平均48.7/100；参考实现60、工作起点0、任务上限100。改进研究流程可以分离可见样本拟合与泛化。",
+        "48.7不是任务通过率，分数属于模型与harness配对；所有系统隐藏成绩都低于可见成绩，单容器固定12小时上限。没有证明模型自主修改自身权重或形成可持续递归进化。"
+      ]
+    },
+    {
+      "id": "riboloop-report",
+      "title": "RiboLoop：同一组层反复计算，RNA 表征逐步变化",
+      "category": "AI for Science / 生物医药",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.12434",
+      "related_urls": [
+        "https://github.com/mbzuai-pai/RiboLoop/blob/48efdf3658c888680a0d54733f14735040c643f0/README.md",
+        "https://pa-interp.github.io/riboloop/",
+        "https://huggingface.co/mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base"
+      ],
+      "event_time": "2026-12-09",
+      "published_at": "2026-12-09",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "技术报告进入12月9日arXiv新列表；代码/权重6日已有、9日补报告链接，仓库无更早报告PDF。本期报道新公开的完整机制、实验和表征分析，不称9日首次模型开放。",
+      "key_claims": [
+        "循环Transformer复用同一组层增加计算深度，不随循环增加独立参数。Alpha可变循环次数，Beta固定循环。冻结表征接相同小预测器，并用稀疏自编码器观察各圈特征。",
+        "31项非编码RNA活性突变实验中，约158.5M参数Beta在受测模型居前，约为Evo2 40B的1/260。功能预测较早接近最终表现，二级结构随更多循环逐步改善，显示任务所需计算深度不同。",
+        "有限RNA任务排序不能外推全部生物学；多个下游任务训练了小预测器，不都是零样本。推理接口长于1022核苷酸会截断；非药物疗效和临床证据，未独立湿实验或复训。"
+      ]
+    },
+    {
+      "id": "amphionlive-report",
+      "title": "AmphionLive：后台做任务，前台仍能听你改口",
+      "category": "视觉视频语音 / 语音 Agent",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.13684",
+      "related_urls": [
+        "https://github.com/AmphionTeam/AmphionLive/blob/b3f41854b979/README.md",
+        "https://huggingface.co/AmphionLive/AmphionLive-1.0-9B",
+        "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex"
+      ],
+      "event_time": "2026-12-09T04:47:47Z",
+      "published_at": "2026-12-09T04:47:47Z",
+      "window_status": "within_window",
+      "window_uncertain": false,
+      "reason": "12月9日04:47:47Z仓库正式公告技术报告，同日进入arXiv新列表。模型仓库11月28日已建、数据仓库12月7日已建，不称代码/权重在9日首次开放。",
+      "key_claims": [
+        "全双工语音前端持续听说、判断打断，耗时工作异步交给后台LLM Agent；训练数据含委派过程、进度回应和语音/粘贴文字交替，让用户在任务尚未完成时纠正需求。",
+        "EmiliaDuplex提供55.8k小时十语言合成双通道对话；1.7B/4B/9B前端由公开文本模型轻量LoRA适配，可接DeepSeek Harness、Pi、Claude Code和Codex CLI。每80毫秒判断轮次/打断，是交互决策粒度。",
+        "80毫秒不是端到端延迟。9B在真实对话暂停处接管39.8%，合成暂停13.1%；仍对88%旁人说话与80%背景语音回应，实测停止延迟0.99秒，受测闭源复杂工具调用领先。未独立实机验证。"
+      ]
+    },
+    {
+      "id": "gemini-enterprise-ga",
+      "title": "Gemini Enterprise 把模型选择和企业控制放进任务入口",
+      "category": "战略 / 企业产品",
+      "score": 8,
+      "url": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise/release-notes",
+      "related_urls": [
+        "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes"
+      ],
+      "event_time": "2026-12-09",
+      "published_at": "2026-12-09",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月9日官方发布说明宣布新版Standard、Plus和Pay-as-you-go正式可用；经典版更早已有伙伴模型接入，不把Claude单独可选当成本日首次能力。仅日期精度，小时不确定。",
+      "key_claims": [
+        "同一任务界面集成多步骤工作、定时任务、技能、插件、连接器、项目和记忆；用户可选Google及管理员允许的伙伴模型如Claude。管理员管模型、功能、连接器和月预算。",
+        "企业购买入口从对话席位扩到持续执行任务，预算与数据访问需要跟任务并行治理。内置Agent Gateway及Model Armor提供阻断控制，自建远程/VPC MCP仍为预览。",
+        "发布说明未承诺每个伙伴模型和所有企业功能同时普遍可用，不据媒体标题声称OpenAI已全面上线。GA是产品阶段，不证明模型能力提升或企业权限事故已解决。"
+      ]
+    },
+    {
+      "id": "openai-violence-interventions",
+      "title": "ChatGPT 把部分暴力风险干预延伸到多轮对话",
+      "category": "战略 / 安全干预",
+      "score": 8,
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "related_urls": [
+        "https://moonshotteam.com/ai-safety-lab/"
+      ],
+      "event_time": "2026-12-09",
+      "published_at": "2026-12-09",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月9日OpenAI与暴力预防机构Moonshot介绍新干预层：警告、结束或限制对话及部分账号24小时暂停，并逐步扩展已关联青少年账号的家长通知。Moonshot不是Kimi公司。",
+      "key_claims": [
+        "在已有拒答外，按持续且令人担忧的暴力行为模式跨对话施加分级摩擦；普通讨论暴力本身不是触发标准，严重违规永久停用属另一路径。",
+        "公司回测称复核风险账号约60%可更早干预，早期对照中风险信号消息少43%；把风险处理从单次回答推进到对话及账号状态，需考察误报和干预后的行为。",
+        "43%是风险消息变化，不是现实暴力降低43%；未见完整样本、随机化及误报率，不能当独立效果验证。合作机构同源说明只能交叉核对合作，非真实世界效果证明。"
+      ]
+    }
+  ]
+}
