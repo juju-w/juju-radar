@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "label": "研究介绍",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "section": "OpenAI：写代码重建冷冻电镜结构，难点仍在科学判断"
+    },
+    {
+      "label": "完整预印本",
+      "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "section": "OpenAI：写代码重建冷冻电镜结构，难点仍在科学判断"
+    },
+    {
+      "label": "研究介绍",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "section": "AlphaFold Kinome：给未知的磷酸化位点列出候选激酶"
+    },
+    {
+      "label": "完整预印本",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "section": "AlphaFold Kinome：给未知的磷酸化位点列出候选激酶"
+    },
+    {
+      "label": "AlphaFold 数据库",
+      "url": "https://alphafold.ebi.ac.uk/",
+      "section": "AlphaFold Kinome：给未知的磷酸化位点列出候选激酶"
+    },
+    {
+      "label": "正式发布说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "section": "Gemini 转写分成实时与长录音两条工作流"
+    },
+    {
+      "label": "开发者文档",
+      "url": "https://ai.google.dev/gemini-api/docs/transcribe",
+      "section": "Gemini 转写分成实时与长录音两条工作流"
+    },
+    {
+      "label": "企业模型说明",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+      "section": "Gemini 转写分成实时与长录音两条工作流"
+    },
+    {
+      "label": "代码、服务与示例",
+      "url": "https://github.com/Tencent/WeMM-Embedding/blob/845ddf6d95b3f0fbe8d6af1b572a25fb037d8a11/README.md",
+      "section": "WeMM 把音轨一起编码进视频检索向量"
+    },
+    {
+      "label": "技术报告",
+      "url": "https://arxiv.org/abs/2612.15097",
+      "section": "WeMM 把音轨一起编码进视频检索向量"
+    },
+    {
+      "label": "3B 模型",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B",
+      "section": "WeMM 把音轨一起编码进视频检索向量"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.14607",
+      "section": "SpatialRT 把静态背景只存一份，动态物体再合成"
+    },
+    {
+      "label": "发布说明",
+      "url": "https://github.com/xkqin/SpatialRT/blob/db4454b0f568308ca4ecc3bc36ad6dcdfb256e5a/README.md",
+      "section": "SpatialRT 把静态背景只存一份，动态物体再合成"
+    },
+    {
+      "label": "架构与内核说明",
+      "url": "https://github.com/xkqin/SpatialRT/blob/db4454b0f568308ca4ecc3bc36ad6dcdfb256e5a/docs/architecture.md",
+      "section": "SpatialRT 把静态背景只存一份，动态物体再合成"
+    },
+    {
+      "label": "原始论文",
+      "url": "https://arxiv.org/abs/2612.15467",
+      "section": "MixLoop 让不同推理深度的请求共用一个服务"
+    }
+  ]
+}

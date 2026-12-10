@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-11",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "cryoanalysisbench-release",
+      "title": "OpenAI：写代码重建冷冻电镜结构，难点仍在科学判断",
+      "category": "AI for Science / 结构生物学",
+      "score": 9,
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "related_urls": [
+        "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
+      ],
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-10",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月10日OpenAI与Ligo Biosciences公布CryoAnalysisBench完整43页预印本和100任务评测。新节点是原始冷冻电镜分析与模型构建研究，不声称所有数据和代码已开放。",
+      "key_claims": [
+        "Codex中的GPT-6.2 Astra在隔离容器里处理真实显微镜电影数据，编写运动校正、颗粒挑选、分类和三维重建算法，并根据中间图像调整流程。参考结构保留在评测环境外，数值库和CPU/GPU仍可用。",
+        "20S蛋白酶体1.7TB、1173段电影示例3.5小时重建至2.03Å，专家2.10Å；部分标准样本接近专家分辨率。工作流从调用固定工具扩展到在原始数据上实现分析程序并验证改动。",
+        "对小、非对称及低信号复合物明显较弱，早期错误会持续传导；无Coot时27/30原子模型的几何多项指标劣于专家，提供Coot相关工具平均模型构建奖励0.76升0.90。不是无需专业知识或算力，也未证明临床疗效。作者实验未独立复现。"
+      ]
+    },
+    {
+      "id": "alphafold-kinome-release",
+      "title": "AlphaFold Kinome：给未知的磷酸化位点列出候选激酶",
+      "category": "AI for Science / 生物医药",
+      "score": 9,
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "related_urls": [
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+        "https://alphafold.ebi.ac.uk/"
+      ],
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-10",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月10日DeepMind公布AlphaFold Kinome预印本，称联合EMBL-EBI在AlphaFold数据库提供六物种逾1.5亿激酶信号预测；数据库根页200，未逐条审计所有预测下载。",
+      "key_claims": [
+        "基于AlphaFold3的结构表征共同建模激酶、完整靶蛋白及催化辅因子，学习局部催化口袋和远端对接。输出候选配对概率与位点信任层级，最低信任层建议弃权。",
+        "617个保留人类位点、372种活性丝氨酸/苏氨酸激酶中，已知真激酶排名中位数12，短肽筛选模型33。未用酵母训练的跨物种预测在裂殖酵母Ark1关停实验中获得新靶标磷酸化下降的支持。",
+        "三维生化相容性不足以证明活细胞同一时间/部位实际相遇；仅Ser/Thr激酶，不含酪氨酸激酶，非催化调节亚基及极远同源仍受限。大部分预测未逐项湿实验，免费非商用研究预测不等于模型权重开放。"
+      ]
+    },
+    {
+      "id": "gemini-transcribe1-release",
+      "title": "Gemini 转写分成实时与长录音两条工作流",
+      "category": "视觉视频语音 / 语音识别",
+      "score": 8,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "related_urls": [
+        "https://ai.google.dev/gemini-api/docs/transcribe",
+        "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+      ],
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-10",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月10日Google发布Gemini Transcribe Live1和Transcribe1，Gemini API及AI Studio开始开放；不是先前Gemini3.5转写的旧公告或12月2日Live语音翻译更新。",
+      "key_claims": [
+        "实时版对8kHz电话、短噪声回答和字母数字优化；批处理版支持最长8小时录音及逐词时间戳。两者可加入最多1000个自定义词，返回识别语言标签。",
+        "实时覆盖88种语言、批处理93种；长会议信息可以在一条请求中转成可对齐文字，专有词和账户号处理对后续代理操作尤为关键。少于15分钟录音才声明最多8人说话人分离。",
+        "8小时长度、逐词时间戳与8人识别不可拼成无限制保证；词表是上下文偏置不保证任何药名零错误。WER是不同基准/流式条件指标，不采用笼统全榜第一；未独立测中文口音与噪声。"
+      ]
+    },
+    {
+      "id": "wemm-omni-code-release",
+      "title": "WeMM 把音轨一起编码进视频检索向量",
+      "category": "基础模型 / 多模态嵌入",
+      "score": 8.5,
+      "url": "https://github.com/Tencent/WeMM-Embedding/blob/845ddf6d95b3f0fbe8d6af1b572a25fb037d8a11/README.md",
+      "related_urls": [
+        "https://arxiv.org/abs/2612.15097",
+        "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B"
+      ],
+      "event_time": "2026-12-10T04:27:31Z",
+      "published_at": "2026-12-10T04:27:31Z",
+      "window_status": "within_window",
+      "window_uncertain": false,
+      "reason": "README新闻写12月8日、模型仓库7日建立；本窗10日04:27:31Z提交Omni推理示例、vLLM/SGLang适配、GGUF运行时和MMEB-v3评测，完整报告10日新列表公开，不改写为权重首次10日上传。",
+      "key_claims": [
+        "在WeMM-Video骨干上经跨模态对齐、多教师蒸馏及联合匹配训练，将文本、图像、视觉文档、音频和带音轨视频投到共享空间；多尺度可变维向量，长序列支持多向量。视频音轨需显式use_audio_in_video=True。",
+        "0.9B至35B-A3B五档；0.9B在MMEB-v3得58.1，35B-A3B65.4，9B音视频MVEB70.4。检索可同时利用画面和声音，减少仅字幕或静帧表示丢失证据的问题。",
+        "MMEB-v3总分对不支持模态记0，整体覆盖优势不可说每类任务都压过专用模型；具体参数/任务赢家不同。是嵌入和候选匹配，不是通用生成Agent；开启音轨仍需时长/切片与实际检索评测，未本机推理。"
+      ]
+    },
+    {
+      "id": "spatialrt-report",
+      "title": "SpatialRT 把静态背景只存一份，动态物体再合成",
+      "category": "机器人 / 具身仿真",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.14607",
+      "related_urls": [
+        "https://github.com/xkqin/SpatialRT/blob/db4454b0f568308ca4ecc3bc36ad6dcdfb256e5a/README.md",
+        "https://github.com/xkqin/SpatialRT/blob/db4454b0f568308ca4ecc3bc36ad6dcdfb256e5a/docs/architecture.md"
+      ],
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-10",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月10日cs.LG新提交列表公开完整论文；cs.AI同日属交叉列表，代码8/9日已有，不用10日README加链接当首次开源。当前树无更早PDF，论文与代码时间分开。",
+      "key_claims": [
+        "静态建筑、地形与光照先烘焙成360度RGB-D探针及距离场组成的Scene Capsule，多环境共享一份。动态关节/物体由物理引擎提供位姿，CUDA内核按深度把它们合成，脱离图形API及RT核。",
+        "可在无RT核A800/H100类训练卡上提供相机，避免每个环境复制重场景；静态80×80画面4090峰值1.01M FPS，11关节128×128机器人4090约405.9K、8192环境，展示不同配置的吞吐量。",
+        "百万FPS并非单个世界，也不是200倍训练收益；静态缓存共享不表示动态状态或全部显存恒定。图形/分辨率/批量与物理耦合口径不同，论文另报6B后训练耦合加速3.3倍；未独立复跑或证实真实机器人迁移。"
+      ]
+    },
+    {
+      "id": "mixloop-report",
+      "title": "MixLoop 让不同推理深度的请求共用一个服务",
+      "category": "芯片算力 / 推理服务",
+      "score": 7.5,
+      "url": "https://arxiv.org/abs/2612.15467",
+      "related_urls": [],
+      "event_time": "2026-12-10",
+      "published_at": "2026-12-10",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月10日cs.LG新提交公开MixLoop论文，cs.DC为交叉列表；提交9日18:50:22Z不等于公众当时已可读。未核可下载训练权重和完整服务代码，不声称即插即用开放部署。",
+      "key_claims": [
+        "为每种循环深度独立训练低秩适配器，冻结共享骨干；以一次完整层栈执行为调度单元，把不同循环位置的兼容请求合批，KV历史按请求与循环隔离，容量从共享池按深度分配。",
+        "针对HRM-Text1B和Ouro2.6B在L4/H100测试，异质计算预算请求下离线吞吐最高2.36倍。浅深请求不必按最深请求预留相同缓存，轻请求有机会减少排队和显存浪费。",
+        "深度由用户在请求进入时指定，全程固定，不是自动识别难题或逐token改深度；每档需训练适配器。只在受测循环模型和队列设置有证据，训练成本未包含到吞吐倍数中，非所有大模型无损2.36倍。"
+      ]
+    }
+  ]
+}
