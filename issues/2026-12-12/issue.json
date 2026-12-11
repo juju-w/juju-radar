@@ -32,11 +32,11 @@
         "https://github.com/QwenLM/Qwen-SVG/blob/bb976b0b694277c87d0af3d94de572a92c1b2281/README.md",
         "https://qwen.ai/blog?id=qwen-svg&show-html=home"
       ],
-      "event_time": "2026-12-11",
-      "published_at": "2026-12-11",
-      "window_status": "date_only_window_uncertain",
-      "window_uncertain": true,
-      "reason": "11日cs.AI新提交列表公开Qwen-SVG报告，v1提交9日18:28:08Z。代码式声画统一是新报告节点，不将本日README补论文链接当完整模型开源。",
+      "event_time": "2026-12-10T06:50:29Z",
+      "published_at": "2026-12-10T06:50:29Z",
+      "window_status": "explicit_catchup",
+      "window_uncertain": false,
+      "reason": "12月10日06:50:29Z官方GitHub已加入Qwen-SVG完整技术报告；11日只补arXiv链接，新列表不重置首发。本期将其作为唯一超窗补看，注明原日期12月10日。仓库仍仅介绍与PDF，未交付完整模型实现。",
       "key_claims": [
         "SVG路径/渐变描述物体，CSS关键帧描述运动，文本标签保存文字；CodeAudio用重叠窗的量化余弦系数、增益和噪声能量表示声音，JavaScript逆变换重建波形，九类任务共用代码生成形式。",
         "场景中的杯子、运动与字幕都有可定位的参数，适合需要局部修改和组合的动画、图文与交互创作；声音不再只是外部音频文件。但频谱系数可编辑不代表每个系数都具有音素或词义。",
