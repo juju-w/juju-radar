@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "label": "发布说明",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "section": "GPT‑6.3 Astra：长任务可以继续推进，授权边界也更难守"
+    },
+    {
+      "label": "系统卡与完整条件",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "section": "GPT‑6.3 Astra：长任务可以继续推进，授权边界也更难守"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "section": "Qwen‑SVG：画面、字幕和声音写进同一份代码"
+    },
+    {
+      "label": "官方仓库",
+      "url": "https://github.com/QwenLM/Qwen-SVG/blob/bb976b0b694277c87d0af3d94de572a92c1b2281/README.md",
+      "section": "Qwen‑SVG：画面、字幕和声音写进同一份代码"
+    },
+    {
+      "label": "官方说明",
+      "url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+      "section": "Qwen‑SVG：画面、字幕和声音写进同一份代码"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "section": "PyRUA‑Coder：机器人用短程序保留动作逻辑"
+    },
+    {
+      "label": "项目与实机展示",
+      "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "section": "PyRUA‑Coder：机器人用短程序保留动作逻辑"
+    },
+    {
+      "label": "新版分支状态",
+      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/ce1e723b14d67775fafa44ed4117a7c501776f54",
+      "section": "PyRUA‑Coder：机器人用短程序保留动作逻辑"
+    },
+    {
+      "label": "论文与方法、筛选条件",
+      "url": "https://arxiv.org/abs/2612.17224",
+      "section": "MatterGen2：把材料设计扩展到更大的晶胞"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.17346",
+      "section": "Code as Pixels：代码改准结构，生成模型补自然外观"
+    },
+    {
+      "label": "固定版本代码",
+      "url": "https://github.com/Hongyang-Du/code_as_pixels/tree/901374062e3b77a8aba7676a514089c76fdd8e9b",
+      "section": "Code as Pixels：代码改准结构，生成模型补自然外观"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.17284",
+      "section": "视频模型可能凭压缩痕迹判断正放、倒放"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/gmum/aot-cheat/tree/c56f854e8b62b1ba3bc1bcced013de04b9963788",
+      "section": "视频模型可能凭压缩痕迹判断正放、倒放"
+    },
+    {
+      "label": "AoT‑CF 数据",
+      "url": "https://huggingface.co/datasets/Jessica-bader/AoT-CF",
+      "section": "视频模型可能凭压缩痕迹判断正放、倒放"
+    },
+    {
+      "label": "COCOCHAOS 数据",
+      "url": "https://huggingface.co/datasets/Jessica-bader/COCOCHAOS",
+      "section": "视频模型可能凭压缩痕迹判断正放、倒放"
+    }
+  ]
+}

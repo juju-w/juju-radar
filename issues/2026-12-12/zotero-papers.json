@@ -1,0 +1,512 @@
+{
+  "issue_date": "2026-12-12",
+  "papers": [
+    {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "pdf_url": "https://arxiv.org/pdf/2612.15631",
+      "doi": null,
+      "published_date": "2026-12-09",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Zekai"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Yanran"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Yin",
+          "firstName": "Shengming"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Yan",
+          "firstName": "Kun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xu",
+          "firstName": "Xiao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Dayiheng"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zheng",
+          "firstName": "Bo"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wu",
+          "firstName": "Chenfei"
+        }
+      ],
+      "authors": [
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Shengming Yin",
+        "Kun Yan",
+        "Xiao Xu",
+        "Dayiheng Liu",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "多模态生成"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-12\n\n11日cs.AI新提交列表公开Qwen-SVG报告，v1提交9日18:28:08Z。代码式声画统一是新报告节点，不将本日README补论文链接当完整模型开源。\n\nSVG路径/渐变描述物体，CSS关键帧描述运动，文本标签保存文字；CodeAudio用重叠窗的量化余弦系数、增益和噪声能量表示声音，JavaScript逆变换重建波形，九类任务共用代码生成形式。 场景中的杯子、运动与字幕都有可定位的参数，适合需要局部修改和组合的动画、图文与交互创作；声音不再只是外部音频文件。但频谱系数可编辑不代表每个系数都具有音素或词义。\n\n23页报告主要展示九类任务的实例，没有完整大规模定量对照、训练配方和开放权重证据。固定仓库只有中英文README与报告PDF，不能称完整可复现模型；SVG难以承载所有复杂真实声画。\n重要度8/10。已读原始研究方法、实验和限制，未独立复现；本期为新报告，无超窗补看。\n原始研究 https://arxiv.org/abs/2612.15631\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-12/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "pdf_url": "https://arxiv.org/pdf/2612.17172",
+      "doi": null,
+      "published_date": "2026-12-10",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Si",
+          "firstName": "Ruiyang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Lv",
+          "firstName": "Guodong"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Huang",
+          "firstName": "Jiayu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Haoqing"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Xiaoyi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Kewei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ruan",
+          "firstName": "Feixiang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Yintianrun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Deng",
+          "firstName": "Yufan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Liu",
+          "firstName": "Yichen"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Huang",
+          "firstName": "Xu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Huang",
+          "firstName": "Ye"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhang",
+          "firstName": "Yihao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Chen",
+          "firstName": "Hao"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Gong",
+          "firstName": "Shukai"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Duomin"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Feng",
+          "firstName": "Haiwen"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Li",
+          "firstName": "Xiuyu"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Dong",
+          "firstName": "Zhen"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhou",
+          "firstName": "Daquan"
+        }
+      ],
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "具身控制"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-12\n\n11日cs.RO新提交公开PyRUA-Coder1.0报告，模拟训练27B模型用短Python和残余上下文推理；Coder分支实际仍是Coming soon占位，未核到27B新权重交付。\n\n代码自身承载坐标计算、动作先后和条件分支，只在行级注释里保留代码无法表达的目标、失败原因和场景语义。持久Python会话保留变量；训练专用多token预测头和FP8服务进一步减少延迟。 五个模拟基准相对PEAR每任务少18–45倍token。受控SFT消融中RCR让未见RoboTwin2.0成功率42.0升48.6%、RoboLab120为40.4升52.5%，减少重复失败循环；实机展示约1秒模型推理轮次。\n\n约0.91秒/轮使用作者标注48GB RTX4090配置，非普通24GB4090可直接复现，更非完整动作耗时。实机重复测试仅两任务各10次；复杂双臂/遮挡等仍弱。旧4B模型不等于新27B权重，代码/模型尚未完整发布。\n重要度8.5/10。已读原始研究方法、实验和限制，未独立复现；本期为新报告，无超窗补看。\n原始研究 https://arxiv.org/abs/2612.17172\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-12/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.17224",
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "url": "https://arxiv.org/abs/2612.17224",
+      "pdf_url": "https://arxiv.org/pdf/2612.17224",
+      "doi": null,
+      "published_date": "2026-12-10",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Zügner",
+          "firstName": "Daniel"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Fowler",
+          "firstName": "Andrew"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Großmann",
+          "firstName": "Max"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "de Souza",
+          "firstName": "Daniel"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Veeling",
+          "firstName": "Bastiaan S."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Diaconu",
+          "firstName": "Cristiana"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Mondal",
+          "firstName": "Arnab"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Cha",
+          "firstName": "Yuhyun"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Jiao",
+          "firstName": "Rui"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Bai",
+          "firstName": "Yeqi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Thiemann",
+          "firstName": "Fabian L."
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Karczewski",
+          "firstName": "Rafał"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Berg",
+          "firstName": "Rianne van den"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Carratino",
+          "firstName": "Luigi"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Riechert",
+          "firstName": "Maik"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Schulz",
+          "firstName": "Hannes"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Gunceler",
+          "firstName": "Deniz"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Tomioka",
+          "firstName": "Ryota"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Sordillo",
+          "firstName": "Roberto"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "De Rosa",
+          "firstName": "Rosa"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ueda",
+          "firstName": "Shoko"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xie",
+          "firstName": "Tian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zeni",
+          "firstName": "Claudio"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Pinsler",
+          "firstName": "Robert"
+        }
+      ],
+      "authors": [
+        "Daniel Zügner",
+        "Andrew Fowler",
+        "Max Großmann",
+        "Daniel de Souza",
+        "Bastiaan S. Veeling",
+        "Cristiana Diaconu",
+        "Arnab Mondal",
+        "Yuhyun Cha",
+        "Rui Jiao",
+        "Yeqi Bai",
+        "Fabian L. Thiemann",
+        "Rafał Karczewski",
+        "Rianne van den Berg",
+        "Luigi Carratino",
+        "Maik Riechert",
+        "Hannes Schulz",
+        "Deniz Gunceler",
+        "Ryota Tomioka",
+        "Roberto Sordillo",
+        "Rosa De Rosa",
+        "Shoko Ueda",
+        "Tian Xie",
+        "Claudio Zeni",
+        "Robert Pinsler"
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "材料设计"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-12\n\n11日cond-mat.mtrl-sci新列表公开微软MatterGen2，v1提交10日18:06:46Z。新研究扩展到单原胞最多100原子，并以更严格跨化学体系结构匹配去重。\n\n用带周期原子对几何的扩散Transformer替代消息传递骨干，采样强化坐标的高概率排列并重新抽样元素身份来修正早期错误；230万训练结构和迭代微调共同帮助保持大晶胞对称性。 扩大到包含复杂磁体、激光宿主等所需的大原胞搜索空间。以宽带隙和高介电常数为联合目标，260候选经第一性原理计算满足作者条件，训练集直接筛选为28项；无需只在既有小结构中替换元素。\n\n260是计算验证候选不是已合成材料或已可制造器件。稳定性、对称性与新颖性规则仍为代理指标；仅有序结构、100原子是本次测试边界，未证明更大晶胞。近70倍只指论文配置的GPU采样时间，不含完整第一性原理筛选，未核新模型权重开放。\n重要度8.5/10。已读原始研究方法、实验和限制，未独立复现；本期为新报告，无超窗补看。\n原始研究 https://arxiv.org/abs/2612.17224\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-12/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "url": "https://arxiv.org/abs/2612.17346",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346",
+      "doi": null,
+      "published_date": "2026-12-10",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Du",
+          "firstName": "Hongyang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Xie",
+          "firstName": "Yunfei"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wan",
+          "firstName": "Cheng"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Cong",
+          "firstName": "Xiaoyan"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Gui",
+          "firstName": "Shihang"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zhao",
+          "firstName": "Shitian"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Guizilini",
+          "firstName": "Vitor"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wei",
+          "firstName": "Chen"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Ye",
+          "firstName": "Junjie"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Wang",
+          "firstName": "Yue"
+        }
+      ],
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao",
+        "Vitor Guizilini",
+        "Chen Wei",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "图像生成"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-12\n\n11日cs.CV新提交公开Code as Pixels；固定代码树有Agent、像素编辑沙箱、局部渲染器和运行入口。冻结图像骨干，通过推理时程序修正与反馈改善生成和多轮编辑。\n\n在扩散中途解码预览，让视觉编程Agent直接改像素，像素差确定编辑区域，再只在区域内去噪补光影纹理；末尾用原图合成未编辑区域，避免反复重建引入漂移。 字形、数量和位置等离散要求可由程序精确落实，生成模型负责自然外观；同一冻结文本生图模型可以承担编辑。论文多轮多轨迹扩展实验将MiniMax-H3-Image推至接近NanoBanana3的评分。\n\n最强结果叠加三轮、多轨迹及双VLM核验等预算，扩展表最终1139.3对1138.9仅0.4 Elo差，不能写稳压所有商业模型。Agent调用增加延迟，拥挤场景定位仍易错，目前仅静态2D；本机只读代码未跑GPU基准。\n重要度8/10。已读原始研究方法、实验和限制，未独立复现；本期为新报告，无超窗补看。\n原始研究 https://arxiv.org/abs/2612.17346\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-12/\nAI辅助整理。"
+    },
+    {
+      "id": "2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://arxiv.org/abs/2612.17284",
+      "pdf_url": "https://arxiv.org/pdf/2612.17284",
+      "doi": null,
+      "published_date": "2026-12-10",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "creators": [
+        {
+          "creatorType": "author",
+          "lastName": "Bader",
+          "firstName": "Jessica"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Pach",
+          "firstName": "Mateusz"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Belongie",
+          "firstName": "Serge"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Zieliński",
+          "firstName": "Bartosz"
+        },
+        {
+          "creatorType": "author",
+          "lastName": "Rymarczyk",
+          "firstName": "Dawid"
+        }
+      ],
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "tags": [
+        "Juju Radar",
+        "待阅读",
+        "评测"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-12\n\n11日cs.CV新提交公开时间方向评测审计，控制压缩编码方向与内容时间方向；开源脚本和两个数据集文件已回读，不把11月仓库建立时间冒充本日首发。\n\n帧间编码产生随时间不对称的残差/画质变化，帧像素与视觉嵌入会保留该线索。COCOCHAOS保留编码但让内容无明显方向，AoT-CF保留不可逆内容而用独立连拍图像移除帧间编码线索。 在100段AoT-CF视频上10名人类全对，压缩视频训练的线性探针在V-JEPA2与Qwen3-VL嵌入上仅58%与57%。同内容重新反向编码即可改变判断，研究者应将编码控制加入物理理解评测。\n\n结果涉及所测表征、线性探针和预期违背协议，低分不能直接等同整个基础模型完全不懂因果；AoT-CF仅100视频、10名受试者，训练分布变化亦需考虑。未独立复现所有实验。\n重要度8.5/10。已读原始研究方法、实验和限制，未独立复现；本期为新报告，无超窗补看。\n原始研究 https://arxiv.org/abs/2612.17284\n本期资料页 https://www.asteronline.cn/juju-radar/2026-12-12/\nAI辅助整理。"
+    }
+  ]
+}

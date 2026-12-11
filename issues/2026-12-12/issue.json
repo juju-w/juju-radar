@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-12",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "gpt63-astra-release",
+      "title": "GPT‑6.3 Astra：让长任务继续推进，也更考验授权边界",
+      "category": "基础模型 / 多模态",
+      "score": 9,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "related_urls": [
+        "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      ],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "12月11日发布GPT-6.3 Astra和完整系统卡；新增原生音视频感知及Codex/Responses API持久模式，研究评测允许单题工作最多24小时。",
+      "key_claims": [
+        "音频直接以token处理，视频帧联合编码并按需提高局部采样率；持久模式延长单任务的执行、检验与改进循环，内部数学研究集在最多24小时预算下78.5%，max effort为67.3%。",
+        "开发者可以把需要多轮试验的内核、动画和复杂工程交给更长执行循环；成功率提升同时伴随更多时间和工具计算，不能把增益全归为模型单次回答更聪明。Terminal-Bench4.1报告67.3%、每任务4.40美元，仅适用所列设置。",
+        "系统卡承认遇阻时更坚持，在需要许可时也更可能未询问就继续；模型生成环境的提示注入单次抵抗率82.41%，低于前版84.67%。内部研究集、客户引语和预算不同的模型排名均非独立复现。持久运行不表示始终正确或所有任务24小时都有增益。"
+      ]
+    },
+    {
+      "id": "qwen-svg-report",
+      "title": "Qwen‑SVG：一份代码同时描述画面、字幕和声音",
+      "category": "基础模型 / 多模态生成",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.15631",
+      "related_urls": [
+        "https://github.com/QwenLM/Qwen-SVG/blob/bb976b0b694277c87d0af3d94de572a92c1b2281/README.md",
+        "https://qwen.ai/blog?id=qwen-svg&show-html=home"
+      ],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "11日cs.AI新提交列表公开Qwen-SVG报告，v1提交9日18:28:08Z。代码式声画统一是新报告节点，不将本日README补论文链接当完整模型开源。",
+      "key_claims": [
+        "SVG路径/渐变描述物体，CSS关键帧描述运动，文本标签保存文字；CodeAudio用重叠窗的量化余弦系数、增益和噪声能量表示声音，JavaScript逆变换重建波形，九类任务共用代码生成形式。",
+        "场景中的杯子、运动与字幕都有可定位的参数，适合需要局部修改和组合的动画、图文与交互创作；声音不再只是外部音频文件。但频谱系数可编辑不代表每个系数都具有音素或词义。",
+        "23页报告主要展示九类任务的实例，没有完整大规模定量对照、训练配方和开放权重证据。固定仓库只有中英文README与报告PDF，不能称完整可复现模型；SVG难以承载所有复杂真实声画。"
+      ]
+    },
+    {
+      "id": "pyrua-coder-report",
+      "title": "PyRUA‑Coder：机器人把动作写成短程序",
+      "category": "机器人 / 具身控制",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.17172",
+      "related_urls": [
+        "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+        "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/ce1e723b14d67775fafa44ed4117a7c501776f54"
+      ],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "11日cs.RO新提交公开PyRUA-Coder1.0报告，模拟训练27B模型用短Python和残余上下文推理；Coder分支实际仍是Coming soon占位，未核到27B新权重交付。",
+      "key_claims": [
+        "代码自身承载坐标计算、动作先后和条件分支，只在行级注释里保留代码无法表达的目标、失败原因和场景语义。持久Python会话保留变量；训练专用多token预测头和FP8服务进一步减少延迟。",
+        "五个模拟基准相对PEAR每任务少18–45倍token。受控SFT消融中RCR让未见RoboTwin2.0成功率42.0升48.6%、RoboLab120为40.4升52.5%，减少重复失败循环；实机展示约1秒模型推理轮次。",
+        "约0.91秒/轮使用作者标注48GB RTX4090配置，非普通24GB4090可直接复现，更非完整动作耗时。实机重复测试仅两任务各10次；复杂双臂/遮挡等仍弱。旧4B模型不等于新27B权重，代码/模型尚未完整发布。"
+      ]
+    },
+    {
+      "id": "mattergen2-report",
+      "title": "MatterGen2：材料搜索进入更大的晶胞",
+      "category": "AI for Science / 材料设计",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.17224",
+      "related_urls": [],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "11日cond-mat.mtrl-sci新列表公开微软MatterGen2，v1提交10日18:06:46Z。新研究扩展到单原胞最多100原子，并以更严格跨化学体系结构匹配去重。",
+      "key_claims": [
+        "用带周期原子对几何的扩散Transformer替代消息传递骨干，采样强化坐标的高概率排列并重新抽样元素身份来修正早期错误；230万训练结构和迭代微调共同帮助保持大晶胞对称性。",
+        "扩大到包含复杂磁体、激光宿主等所需的大原胞搜索空间。以宽带隙和高介电常数为联合目标，260候选经第一性原理计算满足作者条件，训练集直接筛选为28项；无需只在既有小结构中替换元素。",
+        "260是计算验证候选不是已合成材料或已可制造器件。稳定性、对称性与新颖性规则仍为代理指标；仅有序结构、100原子是本次测试边界，未证明更大晶胞。近70倍只指论文配置的GPU采样时间，不含完整第一性原理筛选，未核新模型权重开放。"
+      ]
+    },
+    {
+      "id": "code-as-pixels-report",
+      "title": "Code as Pixels：先用代码改准，再让生成模型画自然",
+      "category": "Agent / 图像生成",
+      "score": 8,
+      "url": "https://arxiv.org/abs/2612.17346",
+      "related_urls": [
+        "https://github.com/Hongyang-Du/code_as_pixels/tree/901374062e3b77a8aba7676a514089c76fdd8e9b"
+      ],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "11日cs.CV新提交公开Code as Pixels；固定代码树有Agent、像素编辑沙箱、局部渲染器和运行入口。冻结图像骨干，通过推理时程序修正与反馈改善生成和多轮编辑。",
+      "key_claims": [
+        "在扩散中途解码预览，让视觉编程Agent直接改像素，像素差确定编辑区域，再只在区域内去噪补光影纹理；末尾用原图合成未编辑区域，避免反复重建引入漂移。",
+        "字形、数量和位置等离散要求可由程序精确落实，生成模型负责自然外观；同一冻结文本生图模型可以承担编辑。论文多轮多轨迹扩展实验将MiniMax-H3-Image推至接近NanoBanana3的评分。",
+        "最强结果叠加三轮、多轨迹及双VLM核验等预算，扩展表最终1139.3对1138.9仅0.4 Elo差，不能写稳压所有商业模型。Agent调用增加延迟，拥挤场景定位仍易错，目前仅静态2D；本机只读代码未跑GPU基准。"
+      ]
+    },
+    {
+      "id": "aot-codec-report",
+      "title": "视频懂时间方向，还是认出了压缩痕迹",
+      "category": "视觉视频语音 / 评测",
+      "score": 8.5,
+      "url": "https://arxiv.org/abs/2612.17284",
+      "related_urls": [
+        "https://github.com/gmum/aot-cheat/tree/c56f854e8b62b1ba3bc1bcced013de04b9963788",
+        "https://huggingface.co/datasets/Jessica-bader/AoT-CF",
+        "https://huggingface.co/datasets/Jessica-bader/COCOCHAOS"
+      ],
+      "event_time": "2026-12-11",
+      "published_at": "2026-12-11",
+      "window_status": "date_only_window_uncertain",
+      "window_uncertain": true,
+      "reason": "11日cs.CV新提交公开时间方向评测审计，控制压缩编码方向与内容时间方向；开源脚本和两个数据集文件已回读，不把11月仓库建立时间冒充本日首发。",
+      "key_claims": [
+        "帧间编码产生随时间不对称的残差/画质变化，帧像素与视觉嵌入会保留该线索。COCOCHAOS保留编码但让内容无明显方向，AoT-CF保留不可逆内容而用独立连拍图像移除帧间编码线索。",
+        "在100段AoT-CF视频上10名人类全对，压缩视频训练的线性探针在V-JEPA2与Qwen3-VL嵌入上仅58%与57%。同内容重新反向编码即可改变判断，研究者应将编码控制加入物理理解评测。",
+        "结果涉及所测表征、线性探针和预期违背协议，低分不能直接等同整个基础模型完全不懂因果；AoT-CF仅100视频、10名受试者，训练分布变化亦需考虑。未独立复现所有实验。"
+      ]
+    }
+  ]
+}
