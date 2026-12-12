@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "label": "Qwen Code 0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "section": "Qwen Code 能查出哪一轮改了文件"
+    },
+    {
+      "label": "这个版本的归属规则",
+      "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.29.10/docs/design/daemon-session-artifacts/artifact-turn-attribution.md",
+      "section": "Qwen Code 能查出哪一轮改了文件"
+    },
+    {
+      "label": "服务端接口",
+      "url": "https://github.com/QwenLM/qwen-code/pull/19872",
+      "section": "Qwen Code 能查出哪一轮改了文件"
+    },
+    {
+      "label": "托管会话的指令加载方式",
+      "url": "https://github.com/QwenLM/qwen-code/pull/19917",
+      "section": "Qwen Code 能查出哪一轮改了文件"
+    },
+    {
+      "label": "Codex 0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "section": "Codex 在两家云平台过滤持久模式"
+    },
+    {
+      "label": "客户端的过滤函数",
+      "url": "https://raw.githubusercontent.com/openai/codex/rust-v0.177.3/codex-rs/model-provider/src/capabilities.rs",
+      "section": "Codex 在两家云平台过滤持久模式"
+    },
+    {
+      "label": "这次合并的改动",
+      "url": "https://github.com/openai/codex/pull/67276",
+      "section": "Codex 在两家云平台过滤持久模式"
+    }
+  ]
+}

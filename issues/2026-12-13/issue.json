@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-13",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "qwen-release",
+      "title": "Qwen Code 能查出哪一轮改了文件",
+      "category": "Agent / 编程工具",
+      "score": 8,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/19872",
+        "https://github.com/QwenLM/qwen-code/pull/19917",
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.29.10/docs/design/daemon-session-artifacts/artifact-turn-attribution.md"
+      ],
+      "event_time": "2026-12-12T05:17:57Z",
+      "published_at": "2026-12-12T05:17:57Z",
+      "artifact_released_at": "2026-12-12T05:17:57Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "Qwen Code 0.29.10 让服务端调用者逐轮区分修改与再次登记，同时为托管会话固定两层指令。",
+      "key_claims": [
+        "内容或描述变化才推进修订号，跨轮原样登记记为引用。托管会话创建时固定用户和工作区指令。",
+        "排查错误报告时可以先查最后的修改轮次，再核对当时使用的指令，避免把后续引用误算成修改。",
+        "最多保留一百条归属记录，文件旧内容还要另存。两项能力分属不同接口，不能假设已打通。"
+      ]
+    },
+    {
+      "id": "codex-release",
+      "title": "Codex 在两家云平台过滤持久模式",
+      "category": "Agent / 云端推理",
+      "score": 7.5,
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "related_urls": [
+        "https://github.com/openai/codex/pull/67276",
+        "https://raw.githubusercontent.com/openai/codex/rust-v0.177.3/codex-rs/model-provider/src/capabilities.rs"
+      ],
+      "event_time": "2026-12-11T23:26:08Z",
+      "published_at": "2026-12-11T23:26:08Z",
+      "artifact_released_at": "2026-12-11T23:26:08Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "Codex 0.177.3 调整内置默认模型，并在两家云平台按支持范围过滤 Astra 的选项。",
+      "key_claims": [
+        "Bedrock 和 Vertex AI 对应的模型配置移除持久档，Vertex AI 还隐藏快速档，输入类型也随提供方调整。",
+        "团队迁移长任务前需要按接入平台检查实际可选档位和输入类型，否则同名模型的任务条件会变化。",
+        "核对的是客户端目录与代码，云端接口和后续客户端可能改变支持范围，未实测线上延迟或成功率。"
+      ]
+    }
+  ]
+}
