@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "label": "调度设计文档",
+      "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/docs/design/acp-child-session-sharding.zh-CN.md",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "Qwen Code 0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "提高了工作区的默认上限",
+      "url": "https://github.com/QwenLM/qwen-code/pull/20100",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "调度器",
+      "url": "https://github.com/QwenLM/qwen-code/pull/19983",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "这个版本的并发测试",
+      "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/packages/acp-bridge/src/bridge-sharding.test.ts",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "新加入的工作树选项",
+      "url": "https://github.com/QwenLM/qwen-code/pull/20130",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    },
+    {
+      "label": "工作树设计说明",
+      "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/docs/design/sub-session-worktree.zh-CN.md",
+      "section": "一个会话卡住，其他任务还能继续吗？"
+    }
+  ]
+}

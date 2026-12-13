@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "qwen-030-sharding",
+      "title": "一个会话卡住，其他任务还能继续吗？",
+      "category": "Agent / 编程工具",
+      "score": 8,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/19983",
+        "https://github.com/QwenLM/qwen-code/pull/20100",
+        "https://github.com/QwenLM/qwen-code/pull/20130",
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/docs/design/acp-child-session-sharding.zh-CN.md",
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/docs/design/sub-session-worktree.zh-CN.md",
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/v0.30.0/packages/acp-bridge/src/bridge-sharding.test.ts"
+      ],
+      "event_time": "2026-12-13T18:52:48Z",
+      "published_at": "2026-12-13T18:52:48Z",
+      "artifact_released_at": "2026-12-13T18:52:48Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "0.30.0 正式交付工作区内多进程调度与本地子会话工作树隔离，区别于上期 0.29.10 的产物追踪。",
+      "key_claims": [
+        "服务端把新会话和冷恢复请求分给负载较低的健康进程，每个子进程默认承载八个活跃会话。独立工作树从父会话已提交的版本开始。",
+        "一个进程卡住后，新建任务可以走其他进程。并行改代码时可分别验收两份修改，但必须先提交共同依赖。",
+        "旧版加载延迟来自项目组单次观察。模拟测试只核对任务分配，不能推算新版吞吐。工作树不自动合并，也不限制文件系统访问。"
+      ]
+    }
+  ]
+}
