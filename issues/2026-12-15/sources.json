@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "label": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "section": "Skydive 在点击时也能看见屏幕变化"
+    },
+    {
+      "label": "使用说明",
+      "url": "https://help.openai.com/articles/20001745",
+      "section": "Skydive 在点击时也能看见屏幕变化"
+    },
+    {
+      "label": "系统卡附录",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+      "section": "Skydive 在点击时也能看见屏幕变化"
+    },
+    {
+      "label": "Claude Code 2.1.347 的发布说明",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "section": "Claude Code 用旧缺陷检验审查规则"
+    },
+    {
+      "label": "官方文档",
+      "url": "https://code.claude.com/docs/en/eval-builder",
+      "section": "Claude Code 用旧缺陷检验审查规则"
+    },
+    {
+      "label": "新发布的训练分析",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "section": "NVIDIA 拆解强化学习中生成样本的等待时间"
+    },
+    {
+      "label": "MLPerf Training 6.1 的成绩",
+      "url": "https://results.mlcommons.org/training#benchmark=qwen35_397b_grpo&round=v6.1",
+      "section": "NVIDIA 拆解强化学习中生成样本的等待时间"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "sky",
+      "title": "Skydive 在点击时也能看见屏幕变化",
+      "category": "多模态 / 桌面操作",
+      "score": 9,
+      "url": "https://openai.com/index/meet-skydive/",
+      "related_urls": [
+        "https://help.openai.com/articles/20001745",
+        "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+      ],
+      "event_time": "2026-12-14T18:00:00Z",
+      "published_at": "2026-12-14T18:00:00Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "OpenAI 在 Mac 上分批推出 Skydive，同模型桌面测试的单项用时从约11分钟降到约2分钟。",
+      "key_claims": [
+        "持续传入桌面视频，语音直接以音频标记进入模型，执行动作时仍在观察屏幕。",
+        "用户可以在操作过程中纠正方向，少等几轮截图往返。应用加载会成为剩余等待的一部分。",
+        "响应提速17倍或26倍并非整项任务提速。厂商测试准确率相近，尚无本地独立复测。"
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Claude Code 用旧缺陷检验审查规则",
+      "category": "Agent / 编程工具",
+      "score": 8,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "related_urls": [
+        "https://code.claude.com/docs/en/eval-builder"
+      ],
+      "event_time": "2026-12-14T19:55:28Z",
+      "published_at": "2026-12-14T19:55:28Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "2.1.347 发布说明正式列出 /eval-builder，支持用历史合并请求评估审查规则。",
+      "key_claims": [
+        "回到引入缺陷的版本重跑审查，同时在没有已知缺陷的样本上计算评论数量。",
+        "团队修改审查要求后能查哪些漏报得到纠正，哪些正常改动多了干扰。",
+        "文档最低版本为2.1.346，不能断言首次可用时间。反复调整同一小组测试存在过拟合风险。"
+      ]
+    },
+    {
+      "id": "nv",
+      "title": "NVIDIA 拆解强化学习中生成样本的等待时间",
+      "category": "算力 / 强化学习",
+      "score": 8,
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "related_urls": [
+        "https://results.mlcommons.org/training#benchmark=qwen35_397b_grpo&round=v6.1"
+      ],
+      "event_time": "2026-12-14T17:00:00Z",
+      "published_at": "2026-12-14T17:00:00Z",
+      "window_status": "in_window",
+      "window_uncertain": false,
+      "reason": "NVIDIA 公开 Vera Rubin 上的训练调度分析，解释如何在相同卡数下减少处理上下文的耗时。",
+      "key_claims": [
+        "先由训练步长和每步512条轨迹反推时间预算，再按预填充和生成的排队时间分配设备。",
+        "在其配置中，八卡拆为两组四卡后，上下文处理耗时下降35%，给训练集群提供了可验证的分组假设。",
+        "11月已有成绩，本次仅报技术说明。35%仅指上下文环节，取决于单请求并行方式和队列。"
+      ]
+    }
+  ]
+}
