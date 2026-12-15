@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[2]
 STATIC={'.gitleaks.toml','.gitignore','.public-export-marker','README.md','SECURITY.md','.github/workflows/publish.yml','site/paper-summaries.json','site/publications.json','site/registration.json','site/scripts/markdown_blocks.py','site/scripts/test_markdown.py','site/formatting-example.md','site/assets/article.js','site/assets/vendor/mermaid-12.2.0.min.js','site/assets/vendor/highlight-11.12.0.min.js','site/assets/vendor/licenses.json','site/assets/site.css','site/assets/site.js','site/assets/archive.js','site/assets/share.js','site/assets/wechat-share.js','site/assets/wechat-cover.png','ops/wechat-sign.py','ops/test-wechat-sign.py','site/assets/share-cover.png','site/scripts/build.py','site/scripts/build-source-page.py','site/scripts/check.py','site/scripts/package.py','ops/pull-release.py','site/assets/music/bootstrap.js','site/assets/music/player.js','site/assets/music/liquid-glass.js','site/assets/music/music.css','site/assets/music/shell.html'}
+STATIC.update({'site/scripts/trends.py', 'site/trends.json', 'site/assets/trends.js', 'site/trend-updates.json', 'site/assets/trends.css'})
 PATTERNS=[('private key',r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----'),('GitHub credential',r'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})'),('cloud access key',r'(?:AKIA|ASIA)[A-Z0-9]{16}|AKID[A-Za-z0-9]{28,}'),('credential URL',r'https?://[^\s/@:]+:[^\s/@]+@'),('credential assignment',r'(?i)(?:api[_-]?key|app[_-]?secret|access[_-]?token|password|secret[_-]?key)\s*[=:]\s*[\"\x27][A-Za-z0-9/+_=-]{12,}'),('local metadata',r'/Users/[A-Za-z0-9_-]+/|/home/[A-Za-z0-9_-]+/')]
 # This exact public newsroom URL contains /home/company/, not a host filesystem path.
 # It is exempt only from the local-path detector; all credential rules still inspect it.
@@ -64,6 +65,20 @@ def main():
    items=ET.parse(dist/name).findall('./channel/item');assert len(items)==count;assert len({i.findtext('guid') for i in items})==count
   assert (dist/'papers.ris').read_text().count('ER  -')==paper_count
   sitemap={n.text for n in ET.parse(dist/'sitemap.xml').iter() if n.tag.endswith('loc')}
+  import trends
+  model=trends.build_model(data)
+  overview=(dist/'trends/index.html').read_text()
+  assert 'href="/juju-radar/trends/"' in (dist/'index.html').read_text()
+  assert 'https://www.asteronline.cn/juju-radar/trends/' in sitemap
+  assert overview.count('class="tr-cell"')==16*len(model['spans'])
+  assert overview.count('<th scope="row">')==16
+  for t in model['topics']:
+   path=trends.ROOT+t['slug']+'/'
+   assert 'https://www.asteronline.cn'+path in sitemap and 'href="'+path+'"' in overview
+   page=(dist/'trends'/t['slug']/'index.html').read_text()
+   assert page.count('class="tr-pick"')==len(model['spans'])
+   assert page.count('class="tr-stage"')>=len(t['stages'])
+   assert all('href="'+model['docs'][i]['path']+'"' in page for i in t['members'])
   for section in ['read','notes','papers','projects']:
    for page in (dist/section).glob('*/index.html'):
     source=page.read_text();markup=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',source,re.S)[1])
