@@ -1,1 +1,22 @@
-{}
+{
+  "2026-12-16": {
+    "assign": {
+      "2026-12-16-2": "multimodal",
+      "2026-12-16-3": "inference",
+      "2026-12-16-4": "software-testing",
+      "2026-12-16-5": "multimodal"
+    },
+    "changes": {
+      "software-testing": null,
+      "inference": null,
+      "multimodal": {
+        "mode": "continue",
+        "heading": "时间戳既能定位声音，也能指定修改范围",
+        "analysis": "[2026-12-16-2|Gemini Decision 2] 让一段音视频同时接受多项检查。[2026-12-16-5|Lyria 4] 把段落和乐器写进带时间标记的计划，让创作者只重做副歌。局部编辑还要试听前后衔接，每一轮修改也会产生费用。",
+        "title": "从听懂一段声音，到只改其中几秒",
+        "summary": "12 月上半月，声音进入转写、实时对话和音画检索。现在同一段录音能按多项标准打分，音乐创作者也能把修改范围缩到一个段落或一条音轨。"
+      }
+    },
+    "fingerprint": "aa2b1cf331cd17aa40669ab9e3014cf92b833ae828310838a0c8ec2f7b89802a"
+  }
+}

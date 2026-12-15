@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-16",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "decision",
+      "title": "Gemini Decision 2 能同时回答关于同一段视频的多个问题",
+      "category": "多模态 / 决策模型",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "related_urls": [
+        "https://aistudio.google.com/docs/decisions-api"
+      ],
+      "event_time": "2026-12-15T21:00:00+00:00",
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "reason": "Google 发布第二代决策模型，增强视频、音频和长文档判断。",
+      "key_claims": [
+        "Google 发布第二代决策模型，增强视频、音频和长文档判断。",
+        "一次请求共享材料，按预设问题给出概率或评分，共享输入只计费一次。",
+        "客服团队能直接对同一录音同时检查转接方向和服务质量。",
+        "二代概率分布变化，旧阈值可能改变误放比例，端到端延迟为厂商报告。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "nvdec",
+      "title": "NVIDIA 让开发者选择要不要逐题重读材料",
+      "category": "开源模型 / 推理",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "related_urls": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+      ],
+      "event_time": "2026-12-15T16:00:00+00:00",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "reason": "NVIDIA 开放 Nemotron 3.5 Decision 8B 的两个精度版本。",
+      "key_claims": [
+        "NVIDIA 开放 Nemotron 3.5 Decision 8B 的两个精度版本。",
+        "快速模式共享一次阅读，精确模式把每个问题和原文一起编码。",
+        "多标签短工单可先测共享模式，长合同中的例外条款适合逐题复测。",
+        "单卡单次判断的中位耗时和远端 API 延迟不能直接相除，精确模式也会增加重复计算。"
+      ],
+      "window_status": "in_window",
+      "score": 8.5,
+      "window_uncertain": false
+    },
+    {
+      "id": "computer-use",
+      "title": "Copilot 可以在云端桌面跑应用并交回录像",
+      "category": "编程智能体 / 测试",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "related_urls": [
+        "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use"
+      ],
+      "event_time": "2026-12-15T15:42:40.000Z",
+      "published_at": "2026-12-15T15:42:40.000Z",
+      "reason": "GitHub 将桌面操作带进 Copilot 云会话。",
+      "key_claims": [
+        "GitHub 将桌面操作带进 Copilot 云会话。",
+        "隔离的 Linux 桌面预装浏览器，能运行应用并分享截图和视频。",
+        "审查者可以对照操作录像查出界面跳动等中间状态问题。",
+        "沙箱的系统、窗口与用户本机可能不同，回放无法覆盖其他平台。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "lyria",
+      "title": "Lyria 4 可以只换一条乐器音轨",
+      "category": "音频 / 音乐生成",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "related_urls": [
+        "https://ai.google.dev/gemini-api/docs/models/lyria-4"
+      ],
+      "event_time": "2026-12-15T18:00:00+00:00",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "reason": "Lyria 4 将曲式规划和单轨修改放在同一创作流程里。",
+      "key_claims": [
+        "Lyria 4 将曲式规划和单轨修改放在同一创作流程里。",
+        "按时间记录段落、速度、乐器和歌词，支持限定区间改写和独立分轨修改。",
+        "创作者可保留已经唱好的人声，分别试听更换鼓轨和改写整个副歌之后的版本。",
+        "单次分轨操作只处理一轨，修改也计费，段落衔接仍需试听。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    }
+  ]
+}

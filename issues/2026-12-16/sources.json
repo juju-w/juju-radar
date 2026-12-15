@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "Google 发布说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "section": "Gemini Decision 2 能同时回答关于同一段视频的多个问题"
+    },
+    {
+      "label": "迁移指南",
+      "url": "https://aistudio.google.com/docs/decisions-api",
+      "section": "Gemini Decision 2 能同时回答关于同一段视频的多个问题"
+    },
+    {
+      "label": "NVIDIA 技术博客",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "section": "NVIDIA 让开发者选择要不要逐题重读材料"
+    },
+    {
+      "label": "BF16 权重",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "section": "NVIDIA 让开发者选择要不要逐题重读材料"
+    },
+    {
+      "label": "NVFP4 权重",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "section": "NVIDIA 让开发者选择要不要逐题重读材料"
+    },
+    {
+      "label": "GitHub 更新公告",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "section": "Copilot 可以在云端桌面跑应用并交回录像"
+    },
+    {
+      "label": "云端操作说明",
+      "url": "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use",
+      "section": "Copilot 可以在云端桌面跑应用并交回录像"
+    },
+    {
+      "label": "Lyria 4 发布说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "section": "Lyria 4 可以只换一条乐器音轨"
+    },
+    {
+      "label": "模型文档",
+      "url": "https://ai.google.dev/gemini-api/docs/models/lyria-4",
+      "section": "Lyria 4 可以只换一条乐器音轨"
+    }
+  ]
+}
