@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "label": "Google 发布说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "section": "Gemini 边说边看，什么时候能插上话"
+    },
+    {
+      "label": "LiveAV-Bench 论文",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf",
+      "section": "Gemini 边说边看，什么时候能插上话"
+    },
+    {
+      "label": "开发文档",
+      "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+      "section": "Gemini 边说边看，什么时候能插上话"
+    },
+    {
+      "label": "Arm 公告",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "section": "Arm 把设备接入能力带进 MHS"
+    },
+    {
+      "label": "Anthropic 的说明",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "section": "Arm 把设备接入能力带进 MHS"
+    },
+    {
+      "label": "NVIDIA 的演示",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "section": "NVIDIA 给智能体技能包加了两层签名验证"
+    },
+    {
+      "label": "打包规范草案",
+      "url": "https://github.com/NVIDIA/agent-package-spec",
+      "section": "NVIDIA 给智能体技能包加了两层签名验证"
+    }
+  ]
+}

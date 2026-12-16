@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-17",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "live",
+      "title": "Gemini 边说边看，什么时候能插上话",
+      "category": "语音与多模态",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "related_urls": [
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf",
+        "https://aistudio.google.com/docs/live-api/live-interactions"
+      ],
+      "event_time": "2026-12-16T20:00:00+00:00",
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "reason": "Google 发布 Gemini Live Duplex 1 和 LiveAV-Bench，同时考察画面变化和说话时机。",
+      "key_claims": [
+        "Google 发布 Gemini Live Duplex 1 和 LiveAV-Bench，同时考察画面变化和说话时机。",
+        "用户语音、视频与助手输出持续并行，模型说话时仍可接收新画面。",
+        "给实时助手做验收，需要分开测静默、用户说话和助手解说时的提醒表现。",
+        "作者测试采用固定脚本和干净合成音频，三组片段不同，不能把得分差异全归因于重叠说话。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "armnews",
+      "title": "Arm 把设备接入能力带进 MHS",
+      "category": "机器人 / 设备接入",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "related_urls": [
+        "https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      "event_time": "2026-12-16T15:50:43+00:00",
+      "published_at": "2026-12-16T15:50:43+00:00",
+      "reason": "Arm 与 Anthropic 公布从单台设备向多设备协作扩展的进展。",
+      "key_claims": [
+        "Arm 与 Anthropic 公布从单台设备向多设备协作扩展的进展。",
+        "Device Connect 让获准的智能体通过网络发现设备，设备所有者限定可请求的动作，设备自身执行限制。",
+        "工厂可以分别列出相机和机器人允许调用的动作，逐项核查跨厂商协作条件。",
+        "MHS 仍处研究预览阶段，厂商参与不代表设备已互通，未见大规模混合机群实测。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "nv",
+      "title": "NVIDIA 给智能体技能包加了两层签名验证",
+      "category": "智能体 / 软件分发",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "related_urls": [
+        "https://github.com/NVIDIA/agent-package-spec"
+      ],
+      "event_time": "2026-12-16T17:00:00+00:00",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "reason": "NVIDIA 公开技能包分发规范草案和双层验签示例。",
+      "key_claims": [
+        "NVIDIA 公开技能包分发规范草案和双层验签示例。",
+        "用 OCI 仓库分发指定版本，分别验证外层制品和内嵌技能的签名。",
+        "团队可以在内部仓库保留审核过的版本，并在装入智能体之前核对实际内容。",
+        "签名验证的是发布者和完整性，任务结果仍需独立验收，规范仍是草案。"
+      ],
+      "window_status": "in_window",
+      "score": 7.5,
+      "window_uncertain": false
+    }
+  ]
+}

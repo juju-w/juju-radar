@@ -1,0 +1,115 @@
+{
+  "issue_date": "2026-12-17",
+  "papers": [
+    {
+      "id": "liveav-bench-2026",
+      "title": "LiveAV-Bench: Evaluating Real-Time Audio-Visual Full-Duplex Assistants",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf",
+      "pdf_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf",
+      "doi": null,
+      "published_date": "2026-12-16",
+      "item_type": "report",
+      "authors": [
+        "Camila Escobar",
+        "Anna Galusza",
+        "Anna Susmelj",
+        "Georgi Stephanov",
+        "Federico Carnevale",
+        "Manuel Tragut",
+        "Janakitti Ratana-Rueangsri",
+        "Tony Lu",
+        "Yifan Ding",
+        "Tom Ouyang",
+        "Mario Lučić",
+        "Gregory Wayne",
+        "Tara Sainath",
+        "Jean-Baptiste Alayrac",
+        "Slav Petrov"
+      ],
+      "creators": [
+        {
+          "creatorType": "author",
+          "firstName": "Camila",
+          "lastName": "Escobar"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anna",
+          "lastName": "Galusza"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Anna",
+          "lastName": "Susmelj"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Georgi",
+          "lastName": "Stephanov"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Federico",
+          "lastName": "Carnevale"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Manuel",
+          "lastName": "Tragut"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Janakitti",
+          "lastName": "Ratana-Rueangsri"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tony",
+          "lastName": "Lu"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Yifan",
+          "lastName": "Ding"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tom",
+          "lastName": "Ouyang"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Mario",
+          "lastName": "Lučić"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Gregory",
+          "lastName": "Wayne"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Tara",
+          "lastName": "Sainath"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Jean-Baptiste",
+          "lastName": "Alayrac"
+        },
+        {
+          "creatorType": "author",
+          "firstName": "Slav",
+          "lastName": "Petrov"
+        }
+      ],
+      "tags": [
+        "全双工",
+        "视听评测",
+        "待阅读"
+      ],
+      "note": "Google DeepMind 用 861 段录像、1944 个评分时刻，评估实时助手能否在画面变化时选对开口时机。视频与合成语音按固定脚本播放。\n\n表 E1 中 Gemini Live Duplex 1 在安静、助手说话、用户说话时的提醒得分分别为 66.7、22.9、8.8。评测将内容与时机放在一起，能暴露普通视频问答遗漏的问题。各组素材不同，不能直接作因果解释。\n\n重要度 9/10。当期发布，非补看。AI 辅助整理。原文 https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf 本期资料 https://www.asteronline.cn/juju-radar/2026-12-17/",
+      "evidence_status": "primary_verified"
+    }
+  ]
+}

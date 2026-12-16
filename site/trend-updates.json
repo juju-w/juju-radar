@@ -18,5 +18,24 @@
       }
     },
     "fingerprint": "aa2b1cf331cd17aa40669ab9e3014cf92b833ae828310838a0c8ec2f7b89802a"
+  },
+  "2026-12-17": {
+    "assign": {
+      "2026-12-17-2": "multimodal",
+      "2026-12-17-3": "robotics",
+      "2026-12-17-4": "safety"
+    },
+    "changes": {
+      "robotics": null,
+      "safety": null,
+      "multimodal": {
+        "mode": "continue",
+        "heading": "看见变化之后，助手还得选对开口的时机",
+        "analysis": "[2026-12-16-2|Gemini Decision 2] 能对一段视频同时做多项判断，[2026-12-16-5|Lyria 4] 用时间标记限定修改范围。实时场景还要考虑谁在说话。[2026-12-17-2|LiveAV-Bench] 中，Gemini Live Duplex 1 在双方安静时的提醒得分为 66.7，用户说话时为 8.8，两组采用不同片段。",
+        "title": "看得懂视频，能不能及时提醒？",
+        "summary": "多模态模型可以按时间定位内容、局部修改音乐。实时对话又增加了新的要求，助手得在谈话进行时留意画面变化，判断何时应该插话。"
+      }
+    },
+    "fingerprint": "8e7819b1e4f018340a9c47880f118d82a05bf9de235641026e98bbd646d1dd70"
   }
 }
