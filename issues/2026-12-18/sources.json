@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "label": "Mistral 的公告",
+      "url": "https://mistral.ai/news/mistral-5",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "Nano 模型卡",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "Flash 模型卡",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "配置文件",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/params.json",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "权重索引",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/consolidated.safetensors.index.json",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "仓库文件清单",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/main",
+      "section": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB"
+    },
+    {
+      "label": "llama.cpp 发布说明",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "section": "llama.cpp 可以按剩余内存配置专家缓存"
+    },
+    {
+      "label": "对应提交",
+      "url": "https://github.com/ggml-org/llama.cpp/commit/0c93da0d76cbbb62489684e048407cfeff73bd31",
+      "section": "llama.cpp 可以按剩余内存配置专家缓存"
+    },
+    {
+      "label": "NVIDIA 技术博客",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "section": "同一张显卡，生成一张图从 5.72 秒缩到 1.73 秒"
+    },
+    {
+      "label": "演示代码",
+      "url": "https://github.com/NVIDIA/TensorRT-RTX/tree/main/demo",
+      "section": "同一张显卡，生成一张图从 5.72 秒缩到 1.73 秒"
+    },
+    {
+      "label": "Anthropic 公告",
+      "url": "https://www.anthropic.com/conjectures",
+      "section": "Claude Conjectures 公开数百条猜想，资助研究者验证"
+    },
+    {
+      "label": "公开目录",
+      "url": "https://conjectures.claude.com/",
+      "section": "Claude Conjectures 公开数百条猜想，资助研究者验证"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-18",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "m5",
+      "title": "Mistral 5 Nano 每次激活 67 亿参数，权重为什么有 63 GB",
+      "category": "前沿模型 / 开放权重",
+      "url": "https://mistral.ai/news/mistral-5",
+      "related_urls": [
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/params.json",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/consolidated.safetensors.index.json",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/main"
+      ],
+      "event_time": "2026-12-17T12:00:06.000Z",
+      "published_at": "2026-12-17T12:00:06.000Z",
+      "reason": "Mistral 5 Nano 与 Flash 发布预览权重。Nano 总参数 952 亿，每个词元激活 67 亿。",
+      "key_claims": [
+        "Mistral 5 Nano 与 Flash 发布预览权重。Nano 总参数 952 亿，每个词元激活 67 亿。",
+        "Nano 配置列出 512 个路由专家，每个词元选 10 个，另设一个共享专家。连续词元可能走不同路径。",
+        "单卡部署先核对完整权重与运行余量，再单独测长对话和并发吞吐，不能按激活量采购。",
+        "索引文件记录张量字节数，无法证明单卡在百万词元和高并发下的峰值需求。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "fit",
+      "title": "llama.cpp 可以按剩余内存配置专家缓存",
+      "category": "开源工具 / 本地推理",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/commit/0c93da0d76cbbb62489684e048407cfeff73bd31"
+      ],
+      "event_time": "2026-12-17T19:03:14Z",
+      "published_at": "2026-12-17T19:03:14Z",
+      "reason": "llama.cpp 在 b13435 增加按本机资源选择专家缓存参数的开关。",
+      "key_claims": [
+        "llama.cpp 在 b13435 增加按本机资源选择专家缓存参数的开关。",
+        "读取可用显存、主存和 CPU 情况，估算分配需求并补齐用户没有指定的参数。",
+        "开发者可以保存日志里生成的等效命令，对照不同机器的缓存大小和计算配置。",
+        "容量估算没有覆盖实际请求中的专家命中率，未验证对 Nano 预览权重的兼容性。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "rtx",
+      "title": "同一张显卡，生成一张图从 5.72 秒缩到 1.73 秒",
+      "category": "视觉生成 / 推理",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "related_urls": [
+        "https://github.com/NVIDIA/TensorRT-RTX/tree/main/demo"
+      ],
+      "event_time": "2026-12-17T16:00:00+00:00",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "reason": "NVIDIA 在 FLUX 3 Image Klein FP8 上报告了预热后的整条生成流程用时。",
+      "key_claims": [
+        "NVIDIA 在 FLUX 3 Image Klein FP8 上报告了预热后的整条生成流程用时。",
+        "把每张图重复调用 16 次的去噪模块提前编译，接回原有生成流程，重复调用可累计节省时间。",
+        "同模型连续生成大量图片时可摊薄准备成本，频繁换模型的团队要另测首次出图时间。",
+        "同一进程复用提示词编码，测试用 RTX PRO 6000 Blackwell 工作站卡，结果不能外推到所有 RTX。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "con",
+      "title": "Claude Conjectures 公开数百条猜想，资助研究者验证",
+      "category": "AI for Science / 科研资助",
+      "url": "https://www.anthropic.com/conjectures",
+      "related_urls": [
+        "https://conjectures.claude.com/"
+      ],
+      "event_time": null,
+      "published_at": "2026-12-17",
+      "reason": "Anthropic 开放候选目录，宣布最高一亿美元研究资助计划。",
+      "key_claims": [
+        "Anthropic 开放候选目录，宣布最高一亿美元研究资助计划。",
+        "团队从数万项候选中挑出数百项，向外部研究者开放材料并邀请申请经费。",
+        "若研究者公开未获支持的结果，其他团队也能据此调整验证优先级，减少重复投入。",
+        "官方只标日期，截止前已读到原文。候选可能有误或早已有报道，资助上限并非已支付金额。"
+      ],
+      "window_status": "window_uncertain",
+      "score": 8,
+      "window_uncertain": true
+    }
+  ]
+}
