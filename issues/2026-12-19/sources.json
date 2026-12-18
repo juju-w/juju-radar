@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "label": "OpenAI 的研究设计与测验结果",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "section": "Codex 改了实验，研究员知道改了哪里吗？"
+    },
+    {
+      "label": "Google 公布的 Helium 测试条件",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "section": "Gemini Helium 少读了多少次同一个文件？"
+    },
+    {
+      "label": "OpenAI 与 Etched 的分项测试",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "section": "Etched 芯片上的 97%，量的是哪一步？"
+    },
+    {
+      "label": "OpenAI 故障时间线",
+      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "section": "代码审查和 API 回调同时延迟，怎样查漏？"
+    }
+  ]
+}

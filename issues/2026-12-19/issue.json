@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-19",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "over",
+      "title": "Codex 改了实验，研究员知道改了哪里吗？",
+      "category": "智能体 / 科研监督",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "related_urls": [],
+      "event_time": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "reason": "OpenAI 首次在这份报告中披露 94 位内部研究员对近期 Codex 会话的理解测验，最高重要性已作答题正确率为 51%。",
+      "key_claims": [
+        "OpenAI 首次在这份报告中披露 94 位内部研究员对近期 Codex 会话的理解测验，最高重要性已作答题正确率为 51%。",
+        "把会话里的具体设计选择改成三选一问题，再由本人给决定的重要性打分，不确定等回答另计。",
+        "复核实验时应把数据删减、奖励函数改动与原始要求逐项对照，避免只看任务是否顺利跑完。",
+        "单一机构的回顾测验同时考验记忆，不能据此估算智能体犯错率或所有团队的监督水平。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "gem",
+      "title": "Gemini Helium 少读了多少次同一个文件？",
+      "category": "前沿模型 / 编程",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "related_urls": [],
+      "event_time": "2026-12-18T16:00:00+00:00",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "reason": "Google 发布 Gemini Helium，在内部实际编程测试中，重复读取文件的次数比 Hydrogen 少了 54%。",
+      "key_claims": [
+        "Google 发布 Gemini Helium，在内部实际编程测试中，重复读取文件的次数比 Hydrogen 少了 54%。",
+        "按工具调用记录统计重复读文件，再看开发者取消或撤回修改的频率，分别度量重复操作和返工。",
+        "在自己的仓库对比模型时，可以按文件版本统计重读次数，同时记录合并前的返工和测试结果。",
+        "内部工作负载未必代表其他项目，文件变化后重读是必要操作，撤回也不能直接代表缺陷。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "etch",
+      "title": "Etched 芯片上的 97%，量的是哪一步？",
+      "category": "芯片 / 推理",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "related_urls": [],
+      "event_time": "2026-12-18T00:00:00+00:00",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "reason": "OpenAI 与 Etched 报告，模型用 28 小时将 Kimi K3 的一个注意力内核优化到估算性能上限的 97%。",
+      "key_claims": [
+        "OpenAI 与 Etched 报告，模型用 28 小时将 Kimi K3 的一个注意力内核优化到估算性能上限的 97%。",
+        "根据计算能力和内存带宽估算给定工作负载的性能上限，另在已优化的实现上测量预填充吞吐量。",
+        "为长输入服务估算容量时，先看处理输入阶段的单芯片吞吐量，再单独测量用户等待首字的时间。",
+        "局部内核的上限利用率无法换算成整机加速比，厂商合作实验也缺少跨环境的独立复测。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "out",
+      "title": "代码审查和 API 回调同时延迟，怎样查漏？",
+      "category": "服务事故 / 自动化",
+      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "related_urls": [],
+      "event_time": "2026-12-18T19:57:15.735Z",
+      "published_at": "2026-12-18T19:57:15.735Z",
+      "reason": "OpenAI 记录了涉及 Codex 拉取请求审查、事件触发的自动化和 API 回调等多项服务的异常。",
+      "key_claims": [
+        "OpenAI 记录了涉及 Codex 拉取请求审查、事件触发的自动化和 API 回调等多项服务的异常。",
+        "状态页把缓解故障与处理积压事件分开记录，服务恢复过程中，外部系统仍可能等不到回调。",
+        "检查受影响时段内未收到回执的任务，按任务编号核对远端状态，再决定是否需要补做。",
+        "公告没有给出此次异常的根因或丢失事件数量，不能把回调延迟直接判为原任务执行失败。"
+      ],
+      "window_status": "in_window",
+      "score": 7,
+      "window_uncertain": false
+    }
+  ]
+}

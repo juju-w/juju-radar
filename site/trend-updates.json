@@ -57,5 +57,26 @@
       }
     },
     "fingerprint": "7e780939443dbcdb2d98f15dbb5bbcf56e2061a885f0c76f1758a33cc7edbc24"
+  },
+  "2026-12-19": {
+    "assign": {
+      "2026-12-19-2": "verification",
+      "2026-12-19-3": "model-cost",
+      "2026-12-19-4": "inference",
+      "2026-12-19-5": "agent-workflows"
+    },
+    "changes": {
+      "verification": {
+        "mode": "continue",
+        "heading": "复跑实验前，先确认研究问题有没有变",
+        "analysis": "[2026-12-19-2|OpenAI 内部测验] 发现，研究员对自己评为最关键的设计决定，在尝试作答时也只有 51% 选对了智能体的实际做法。即使能复跑出同一条曲线，如果智能体删掉了一类数据，研究员仍需核对结论适用于哪些样本。",
+        "title": "实验能复现，测的还是最初的问题吗？",
+        "summary": "从核对数学题意到独立复跑，科研验证需要查清结论和证据如何对应。智能体参与实验设计后，数据筛选与指标改动也需要留给研究员逐项核对。"
+      },
+      "model-cost": null,
+      "inference": null,
+      "agent-workflows": null
+    },
+    "fingerprint": "72b0f945545c9c51383d09ce4bbf2db00b41e9ac2e5e41b150c9100647a42d4b"
   }
 }
