@@ -78,5 +78,23 @@
       "agent-workflows": null
     },
     "fingerprint": "72b0f945545c9c51383d09ce4bbf2db00b41e9ac2e5e41b150c9100647a42d4b"
+  },
+  "2026-12-20": {
+    "assign": {
+      "2026-12-20-2": "open-models",
+      "2026-12-20-3": "agent-workflows",
+      "2026-12-20-4": "agent-workflows"
+    },
+    "changes": {
+      "open-models": null,
+      "agent-workflows": {
+        "mode": "continue",
+        "heading": "先核对工作区权限，再接收任务",
+        "analysis": "[2026-12-20-3|Qwen Code 夜间版] 在服务监听前逐个检查工作区能否使用沙箱，探测失败就退出。管理员能更早发现隔离配置失效，但也需要提前核对团队是否依赖宿主机终端和远程工作区。",
+        "title": "智能体换了工作区，谁来检查执行权限？",
+        "summary": "长期运行的编程助手需要在恢复会话时重读策略，也需要在启动时确认工具实际在哪个环境执行。隔离策略还会改变开发者能使用的配套功能。"
+      }
+    },
+    "fingerprint": "7a4df24ea68dc6f1482df3802bb3ea5699d26d061d6fa946e98c9ff13b0f96aa"
   }
 }

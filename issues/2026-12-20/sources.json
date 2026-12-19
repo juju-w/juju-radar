@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "初始提交",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/commits/main",
+      "section": "Cascade-3 沿用上一代底座，换了哪些练习？"
+    },
+    {
+      "label": "NVIDIA 研究博客",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "section": "Cascade-3 沿用上一代底座，换了哪些练习？"
+    },
+    {
+      "label": "模型卡与评测设置",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "section": "Cascade-3 沿用上一代底座，换了哪些练习？"
+    },
+    {
+      "label": "模型配置",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/config.json",
+      "section": "Cascade-3 沿用上一代底座，换了哪些练习？"
+    },
+    {
+      "label": "权重索引",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/model.safetensors.index.json",
+      "section": "Cascade-3 沿用上一代底座，换了哪些练习？"
+    },
+    {
+      "label": "Qwen Code 夜间版",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6-nightly.20261219.ae885622",
+      "section": "Qwen Code 在接收请求前先检查沙箱"
+    },
+    {
+      "label": "沙箱改动与测试说明",
+      "url": "https://github.com/QwenLM/qwen-code/pull/21368",
+      "section": "Qwen Code 在接收请求前先检查沙箱"
+    },
+    {
+      "label": "Ollama 版本说明",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "section": "Ollama 怎样区分对话标记和正文里的例子"
+    },
+    {
+      "label": "分段处理的实现与测试",
+      "url": "https://github.com/ollama/ollama/pull/20661",
+      "section": "Ollama 怎样区分对话标记和正文里的例子"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-20",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "cas",
+      "title": "Cascade-3 沿用上一代底座，换了哪些练习？",
+      "category": "开放模型 / 编程",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/commits/main",
+      "related_urls": [
+        "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/config.json",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/model.safetensors.index.json"
+      ],
+      "event_time": "2026-12-18T23:14:08.000Z",
+      "published_at": "2026-12-18T23:14:08.000Z",
+      "reason": "NVIDIA 上传 Cascade-3 初始版本，沿用 Cascade-2 的基础模型，扩大了编程环境和任务的规模。",
+      "key_claims": [
+        "NVIDIA 上传 Cascade-3 初始版本，沿用 Cascade-2 的基础模型，扩大了编程环境和任务的规模。",
+        "把软件工程、终端等环境和任务合计扩至近百万，结合分阶段强化学习与多领域在线策略蒸馏继续训练。",
+        "团队可以下载权重，在相同工具、时间和重试限制下分别检查改仓库和操作终端的表现。",
+        "官方模型卡混用不同工具版本，技术报告待发，跨测试分数不能直接相减，也不能归因于训练规模。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "night",
+      "title": "Qwen Code 在接收请求前先检查沙箱",
+      "category": "编程智能体 / 工具执行",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6-nightly.20261219.ae885622",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/21368"
+      ],
+      "event_time": "2026-12-19T22:01:16Z",
+      "published_at": "2026-12-19T22:01:16Z",
+      "reason": "Qwen Code 夜间版加入 qwen serve 对执行沙箱的支持，覆盖 VS Code 扩展启动的后台服务。",
+      "key_claims": [
+        "Qwen Code 夜间版加入 qwen serve 对执行沙箱的支持，覆盖 VS Code 扩展启动的后台服务。",
+        "逐个探测工作区的沙箱后端，启动时固定策略，探测失败时在监听请求前退出，限制直接操作宿主机的功能。",
+        "团队可以在测试环境确认隔离失败时服务是否拒绝启动，再核对现有开发流程依赖哪些本机能力。",
+        "这项改动只核到夜间版，远程工作区及部分工具组合不兼容，尚未独立验证完整的隔离效果。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "oll",
+      "title": "Ollama 怎样区分对话标记和正文里的例子",
+      "category": "推理 / 文本处理",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "related_urls": [
+        "https://github.com/ollama/ollama/pull/20661"
+      ],
+      "event_time": "2026-12-19T09:09:59Z",
+      "published_at": "2026-12-19T09:09:59Z",
+      "reason": "Ollama v0.40.25 调整了 Mistral 格式的文本处理，用户引用的控制标记按普通文字切分。",
+      "key_claims": [
+        "Ollama v0.40.25 调整了 Mistral 格式的文本处理，用户引用的控制标记按普通文字切分。",
+        "模板生成的结构符号和消息正文分段传递，MLX 对正文关闭特殊标记匹配，避免把引用当成结构。",
+        "处理聊天模板、日志与示例代码的开发者可将包含标记原文的用例加入分词测试，核对输入编号。",
+        "目前只有 Mistral 格式渲染器启用该路径，普通文本的编号预期不变，不能外推到所有模型。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    }
+  ]
+}
