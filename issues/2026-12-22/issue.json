@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-22",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "voy",
+      "title": "两天做出 JavaScript 引擎，到了哪一步？",
+      "category": "智能体 / 软件工程",
+      "url": "https://openai.com/index/voyager/",
+      "related_urls": [
+        "https://github.com/openai/jillclimb",
+        "https://github.com/openai/jillclimb/blob/main/tests/suites/snapshot_examples/round_trip.rs"
+      ],
+      "event_time": "2026-12-21T14:00:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "reason": "OpenAI 推出 Voyager 合作计划，公开 GPT-Ada 智能体协作开发 jillclimb 的时间线和代码仓库。",
+      "key_claims": [
+        "OpenAI 推出 Voyager 合作计划，公开 GPT-Ada 智能体协作开发 jillclimb 的时间线和代码仓库。",
+        "工程师先定架构约束和验收测试，约七十个智能体并行推进，累计超过三千个智能体小时。",
+        "公开快照测试能让开发者逐步检查从同一存档恢复多次时，各次执行是否互相影响。",
+        "两天约 98% 对应工程师选定的测试，早期数据为估计，最终结果包含多个模型，仓库仍标实验性。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "cc",
+      "title": "Claude Code 换到 5.6，哪些设置要重查？",
+      "category": "前沿模型 / 编程",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "related_urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "event_time": "2026-12-21T19:35:06Z",
+      "published_at": "2026-12-21T19:35:06Z",
+      "reason": "Claude Code 2.1.354 加入 Opus 5.6 和 Sonnet 5.6，账户偏好与显式模型标识的迁移方式不同。",
+      "key_claims": [
+        "Claude Code 2.1.354 加入 Opus 5.6 和 Sonnet 5.6，账户偏好与显式模型标识的迁移方式不同。",
+        "多数方案会迁移账户已选的 5.5，配置中的模型标识保留，旧版推理力度和自动压缩窗口不继承。",
+        "做对照测试时记录实际模型标识、推理力度和压缩窗口，避免升级同时改变多个条件。",
+        "企业管理员需先开放新模型，部分端点有例外。时间取客户端发布，公告只有日期。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "game",
+      "title": "一只木鸭碎开之后，木纹还要对得上",
+      "category": "三维生成 / 游戏制作",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "related_urls": [],
+      "event_time": "2026-12-21T05:44:00+00:00",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "reason": "OpenAI 公开木鸭资产的制作过程，展示从参考图到可拆解、能参与碰撞的三维物体。",
+      "key_claims": [
+        "OpenAI 公开木鸭资产的制作过程，展示从参考图到可拆解、能参与碰撞的三维物体。",
+        "将小碎片分组装成大块，处理断面木纹和碰撞形状，由虚幻引擎的物理系统模拟破碎。",
+        "美术团队可以检查每个碎片的几何和材质，并在引擎里调整破裂方式，复用同一份资产。",
+        "四小时是团队与模型合作完成一个示例的自报时间，包含人工调整，没有同条件人工对照。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    }
+  ]
+}

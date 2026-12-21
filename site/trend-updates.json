@@ -114,5 +114,24 @@
       }
     },
     "fingerprint": "2248d3a053a00de8e87f39ef404c4a02c30357e1d4f578b21df3faa33e9c9331"
+  },
+  "2026-12-22": {
+    "assign": {
+      "2026-12-22-2": "agent-workflows",
+      "2026-12-22-3": "model-cost",
+      "2026-12-22-4": "simulation"
+    },
+    "changes": {
+      "model-cost": null,
+      "simulation": null,
+      "agent-workflows": {
+        "mode": "turn",
+        "heading": "并行开发要把日历时间和总投入分开",
+        "analysis": "[2026-12-22-2|jillclimb] 的工程师先选定测试和实现约束，约 70 个智能体并行投入超过 3000 个智能体小时，两天内通过约 98% 的选定测试。最终满分还包含多个模型的后续工作，评估类似工程时需要同时保留阶段验收结果和计算投入。",
+        "title": "多名智能体一起工作，两天里投入了多少工时？",
+        "summary": "单个智能体开工前要确认工作区和执行权限。几十个智能体协作时，还需预先规定如何验收，分别记录并行投入、实际耗时和各阶段通过的测试。"
+      }
+    },
+    "fingerprint": "ed6bd28f9cd56d73eb136e6ea67c7a0b26c42124c5ae63d3d98417a1099a78dd"
   }
 }

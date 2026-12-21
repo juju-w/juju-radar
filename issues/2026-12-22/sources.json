@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "label": "Voyager 项目说明与测试进度",
+      "url": "https://openai.com/index/voyager/",
+      "section": "两天做出 JavaScript 引擎，到了哪一步？"
+    },
+    {
+      "label": "jillclimb 仓库",
+      "url": "https://github.com/openai/jillclimb",
+      "section": "两天做出 JavaScript 引擎，到了哪一步？"
+    },
+    {
+      "label": "快照往返测试",
+      "url": "https://github.com/openai/jillclimb/blob/main/tests/suites/snapshot_examples/round_trip.rs",
+      "section": "两天做出 JavaScript 引擎，到了哪一步？"
+    },
+    {
+      "label": "Claude Code 版本说明",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "section": "Claude Code 换到 5.6，哪些设置要重查？"
+    },
+    {
+      "label": "Anthropic 模型公告",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "section": "Claude Code 换到 5.6，哪些设置要重查？"
+    },
+    {
+      "label": "开发团队的制作记录与拆解演示",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "section": "一只木鸭碎开之后，木纹还要对得上"
+    }
+  ]
+}
