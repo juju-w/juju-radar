@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "label": "Qwen Code 0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "section": "Qwen Code 把启动工作提前，13.2 毫秒从哪里算起？"
+    },
+    {
+      "label": "进程池实现与基准",
+      "url": "https://github.com/QwenLM/qwen-code/pull/21537",
+      "section": "Qwen Code 把启动工作提前，13.2 毫秒从哪里算起？"
+    },
+    {
+      "label": "llama.cpp b13558",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "section": "同一块手机芯片，为什么读长文时省得更多？"
+    },
+    {
+      "label": "作者的完整对照表",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35324",
+      "section": "同一块手机芯片，为什么读长文时省得更多？"
+    },
+    {
+      "label": "OpenAI 事件时间线",
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "section": "OpenAI 多个接口出现错误和延迟"
+    }
+  ]
+}

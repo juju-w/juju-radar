@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-21",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "q",
+      "title": "Qwen Code 把启动工作提前，13.2 毫秒从哪里算起？",
+      "category": "编程智能体 / 工程",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/21537"
+      ],
+      "event_time": "2026-12-20T18:54:24Z",
+      "published_at": "2026-12-20T18:54:24Z",
+      "reason": "Qwen Code 0.30.9 增加可选的本地进程预热池，作者测得命中后交接到就绪的中位用时为 13.2 毫秒。",
+      "key_claims": [
+        "Qwen Code 0.30.9 增加可选的本地进程预热池，作者测得命中后交接到就绪的中位用时为 13.2 毫秒。",
+        "匿名进程预先加载模块，领到任务后才接收具体配置。池空直接冷启动，后台异步补齐。",
+        "短任务密集的服务可以对照记录命中率、就绪延迟和空闲内存，判断提前启动是否值得。",
+        "原始冷启动基准 780.1 毫秒，精简后 206.3 毫秒。交接测试不含模型生成，也无法代表突发请求的尾延迟。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "ll",
+      "title": "同一块手机芯片，为什么读长文时省得更多？",
+      "category": "端侧推理 / 算力",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/pull/35324"
+      ],
+      "event_time": "2026-12-20T21:47:30Z",
+      "published_at": "2026-12-20T21:47:30Z",
+      "reason": "llama.cpp 预发布版 b13558 优化 Adreno 850 的输入处理，同批 512 个词元在不同上下文深度的收益差异明显。",
+      "key_claims": [
+        "llama.cpp 预发布版 b13558 优化 Adreno 850 的输入处理，同批 512 个词元在不同上下文深度的收益差异明显。",
+        "维度 256 的注意力头改为两组分摊打分，维度 512 增加八位整数打分路径，减少重复计算。",
+        "端侧应用应在不同历史长度下分开测量读入速度，并把生成与首次显示耗时另列。",
+        "作者三轮交替对照的中位数限于指定设备与模型。提交描述与合并请求表格口径略异，正文取后者。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "out",
+      "title": "OpenAI 多个接口出现错误和延迟",
+      "category": "服务事故 / 可用性",
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "related_urls": [],
+      "event_time": "2026-12-20T01:03:17.082Z",
+      "published_at": "2026-12-20T01:03:17.082Z",
+      "reason": "OpenAI 在北京时间 20 日上午报告多项 API 的错误与延迟，11:45 标记恢复。",
+      "key_claims": [
+        "OpenAI 在北京时间 20 日上午报告多项 API 的错误与延迟，11:45 标记恢复。",
+        "首份通报区分创建会话出错和请求变慢，之后先报告缓解并观察，最后确认恢复。",
+        "排查这一时段的记录时分别统计建连失败率和成功请求耗时，避免只看一个总体成功率。",
+        "状态页没有披露根因和各账户受影响比例，公开通报间隔不能当作每位客户的中断时长。"
+      ],
+      "window_status": "in_window",
+      "score": 7,
+      "window_uncertain": false
+    }
+  ]
+}
