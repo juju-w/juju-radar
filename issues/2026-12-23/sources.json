@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "label": "Figure 的实验设施与分组设计",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "section": "400 台机器人洗碗，怎么判断哪种教法更好？"
+    },
+    {
+      "label": "金融检索对照实验",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "section": "同一个模型，换套索引能多找出什么？"
+    },
+    {
+      "label": "OpenAI 对实验暂停的复盘",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "section": "上万个智能体一起讨论，为什么曾经停了近六周？"
+    },
+    {
+      "label": "IM2 训练安全论证删节版",
+      "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "section": "上万个智能体一起讨论，为什么曾经停了近六周？"
+    },
+    {
+      "label": "GitHub 事件时间线",
+      "url": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "section": "GitHub 部分代码检查缺席，合并前该看什么？"
+    }
+  ]
+}

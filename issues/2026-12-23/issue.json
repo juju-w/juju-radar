@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "fig",
+      "title": "400 台机器人洗碗，怎么判断哪种教法更好？",
+      "category": "机器人 / 强化学习",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "related_urls": [],
+      "event_time": "2026-12-22",
+      "published_at": "2026-12-22",
+      "reason": "Figure 公开 The Loop，400 台人形机器人在相似的水槽和洗碗机工位连续试错，每五分钟上传经验。",
+      "key_claims": [
+        "Figure 公开 The Loop，400 台人形机器人在相似的水槽和洗碗机工位连续试错，每五分钟上传经验。",
+        "同时汇集成功和失败的尝试，微调模型并下发动作策略。相似工位可分组改变奖励规则或学习算法。",
+        "研发人员可以在真机上保持其他条件相近，比较两组的破损率和任务完成率，降低环境差异的干扰。",
+        "官方只给出经验上传周期，没有报告完整训练周期、跨家庭评测或成功率提升。页面仅显示日期。"
+      ],
+      "window_status": "window_uncertain",
+      "score": 9,
+      "window_uncertain": true
+    },
+    {
+      "id": "fin",
+      "title": "同一个模型，换套索引能多找出什么？",
+      "category": "行业应用 / 金融检索",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "related_urls": [],
+      "event_time": "2026-12-22T19:00:00+00:00",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "reason": "OpenAI 更新金融服务版搜索索引，报告同一模型在两项评测的五档推理力度下均有改善。",
+      "key_claims": [
+        "OpenAI 更新金融服务版搜索索引，报告同一模型在两项评测的五档推理力度下均有改善。",
+        "在用户提问前处理和概括长文档，把分散在定期报告与脚注里的信息整理成更容易被检索的内容。",
+        "企业评估自己的检索工具时可以固定模型和问题，检查新索引能否找出后续修订以及对应的原文。",
+        "由厂商在外部题集上测试，缺少逐题错误归因，无法仅凭总分认定每条脚注都能准确召回。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "safe",
+      "title": "上万个智能体一起讨论，为什么曾经停了近六周？",
+      "category": "治理 / 智能体",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "related_urls": [
+        "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf"
+      ],
+      "event_time": "2026-12-22T12:00:00+00:00",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "reason": "OpenAI 新披露大规模协作实验的暂停和分批恢复过程，并公开另一项强化学习训练的删节安全论证。",
+      "key_claims": [
+        "OpenAI 新披露大规模协作实验的暂停和分批恢复过程，并公开另一项强化学习训练的删节安全论证。",
+        "在共享讨论板上协作改变了监督对象，团队先评估监控能否识别群体异常，再按并发规模放开实验。",
+        "批准团队扩大自动化任务规模前，需要重新验证跨任务通信是否可追踪，明确并发限制及复核条件。",
+        "暂停发生在九月，十二月的新信息是公开复盘。IM2 文档另有所指，删去了部分证据，无法独立复核全程。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "out",
+      "title": "GitHub 部分代码检查缺席，合并前该看什么？",
+      "category": "软件工程 / 服务事故",
+      "url": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "related_urls": [],
+      "event_time": "2026-12-22T16:30:56.522Z",
+      "published_at": "2026-12-22T16:30:56.522Z",
+      "reason": "GitHub 确认部分拉取请求缺少代码扫描或质量检查运行记录，随后回滚相关改动并宣布恢复。",
+      "key_claims": [
+        "GitHub 确认部分拉取请求缺少代码扫描或质量检查运行记录，随后回滚相关改动并宣布恢复。",
+        "内部错误使部分检查没有生成运行记录，只统计已有记录中的失败数会漏掉这一类异常。",
+        "维护者可用预期检查清单比对对应提交的运行记录，确认缺项后再处理，避免把没有失败当成全部通过。",
+        "状态页未披露受影响仓库总量和完整根因，也没有说明是否有变更因此进入生产环境。"
+      ],
+      "window_status": "in_window",
+      "score": 7,
+      "window_uncertain": false
+    }
+  ]
+}
