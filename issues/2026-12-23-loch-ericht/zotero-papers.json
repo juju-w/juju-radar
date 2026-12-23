@@ -1,0 +1,32 @@
+{
+  "issue_date": "2026-12-23",
+  "papers": [
+    {
+      "id": "vals-hand-built-language-model",
+      "title": "A Language Model Built by Hand",
+      "url": "https://vals-ai.com/research/hand-built-language-model",
+      "pdf_url": null,
+      "doi": null,
+      "published_date": "2026-12-21",
+      "item_type": "report",
+      "authors": [
+        "Geby Jaff"
+      ],
+      "creators": [
+        {
+          "firstName": "Geby",
+          "lastName": "Jaff",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        "语言模型",
+        "可解释性",
+        "补看",
+        "Juju Radar"
+      ],
+      "note": "Geby Jaff 在 Vals AI 记录了两个百人规模智能体小组构造 Loch Ericht 的实验。规则允许把可解释程序编译为权重，禁止梯度、按语料频率赋值及自动搜参。第二组另受逐项写数限制。\n\n作者报告 enwik8 末 5 MB 的预测成本为每字节 1.54 比特，未计入模型传输。虚构地名第二次出现时成本大幅下降，可检验上下文复用。固定题集反复反馈、提示格式敏感和自由续写失败限制了泛化结论。\n\n补看，重要度 9/10。仅独立验证了教学算例。AI 辅助整理。原文 https://vals-ai.com/research/hand-built-language-model 本期资料 https://www.asteronline.cn/juju-radar/2026-12-23-loch-ericht/",
+      "evidence_status": "primary_verified"
+    }
+  ]
+}

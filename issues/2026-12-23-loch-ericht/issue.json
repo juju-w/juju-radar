@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-23",
+  "kind": "special",
+  "sources": [
+    {
+      "id": "loch",
+      "title": "Loch Ericht 的权重构造与预测实验",
+      "category": "语言模型 / 可解释性",
+      "score": 9,
+      "url": "https://vals-ai.com/research/hand-built-language-model",
+      "related_urls": [
+        "https://github.com/google-deepmind/tracr",
+        "https://docs.python.org/3/library/struct.html",
+        "https://mattmahoney.net/dc/textdata.html"
+      ],
+      "reason": "把手工构造、上下文记忆和固定测试反馈分开，能看清不用梯度也能写入哪些能力。",
+      "published_at": "2026-12-21",
+      "window_status": "explicit_catchup",
+      "key_claims": [
+        "首批 100 个智能体约 20 小时后增至 200 个",
+        "enwik8 末 5 MB 为 1.54 bits/byte",
+        "作者新编应用题 32/40"
+      ]
+    }
+  ],
+  "issue_id": "2026-12-23-loch-ericht",
+  "section": "深度解读",
+  "published_at": "2026-12-23T09:50:19.831627+08:00"
+}
