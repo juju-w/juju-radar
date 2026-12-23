@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "label": "OpenAI 动画制作拆解",
+      "url": "https://openai.com/index/animating-worlds/",
+      "section": "红围巾怎么挂上山羊角？"
+    },
+    {
+      "label": "Codex 0.180.0 发行说明",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "section": "查进度失败了，还要再派一次活吗？"
+    },
+    {
+      "label": "任务轮询与重试",
+      "url": "https://github.com/openai/codex/pull/68372",
+      "section": "查进度失败了，还要再派一次活吗？"
+    },
+    {
+      "label": "进度显示",
+      "url": "https://github.com/openai/codex/pull/68972",
+      "section": "查进度失败了，还要再派一次活吗？"
+    }
+  ]
+}

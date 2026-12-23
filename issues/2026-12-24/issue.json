@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-24",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "anim",
+      "title": "红围巾怎么挂上山羊角？",
+      "category": "视觉生成 / 三维动画",
+      "url": "https://openai.com/index/animating-worlds/",
+      "related_urls": [],
+      "event_time": "2026-12-23T00:00:00+00:00",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "reason": "OpenAI 首次在本次展示中拆开围巾的受力、花纹和相机控制。",
+      "key_claims": [
+        "OpenAI 首次在本次展示中拆开围巾的受力、花纹和相机控制。",
+        "模型安排外力，模拟器连续计算布料形变与碰撞，镜头和材质有独立的代码入口。",
+        "改花纹时可保留运动，改风力则要重新检查碰撞时机。",
+        "官方挑选的镜头没有给出返工次数或完整工程，无法衡量改动成功率。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false
+    },
+    {
+      "id": "codex",
+      "title": "查进度失败了，还要再派一次活吗？",
+      "category": "编程智能体 / 工具调用",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "related_urls": [
+        "https://github.com/openai/codex/pull/68372",
+        "https://github.com/openai/codex/pull/68972"
+      ],
+      "event_time": "2026-12-23T01:47:07Z",
+      "published_at": "2026-12-23T01:47:07Z",
+      "reason": "Codex 0.180.0 正式版列出长任务跟踪和实时进度。",
+      "key_claims": [
+        "Codex 0.180.0 正式版列出长任务跟踪和实时进度。",
+        "服务端接受任务后交回编号，客户端释放调用位置，另行查询状态并处理追加输入。",
+        "重试进度查询能避免因一时断线重复提交已受理的工作。",
+        "能力需要双方协商，首次响应丢失或服务端不支持任务时无法套用。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    }
+  ]
+}

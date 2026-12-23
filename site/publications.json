@@ -347,6 +347,9 @@
     },
     "2026-12-23-loch-ericht": {
       "sha256": "519dd72098ec69c56a6ba9ff68f2ebbee6a3d98d6aba49ab7f61824a213250d6"
+    },
+    "2026-12-24": {
+      "sha256": "20a9efe6ba6044bfe22b9c5fcb5b7398423709caac0afe2c2078d338dc6658e3"
     }
   }
 }
