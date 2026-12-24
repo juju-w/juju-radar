@@ -176,5 +176,25 @@
       "agent-workflows": null
     },
     "fingerprint": "e207cb2221b99908c219efa0095e9c11ee0f351681f8a0a6e41eb1af8ac7b905"
+  },
+  "2026-12-25": {
+    "assign": {
+      "2026-12-25-2": "training",
+      "2026-12-25-3": "image",
+      "2026-12-25-4": "agent-workflows",
+      "2026-12-25-5": "agent-workflows"
+    },
+    "changes": {
+      "training": {
+        "mode": "turn",
+        "heading": "同一套工具下，把任务得分与生成用量配对",
+        "analysis": "[2026-12-25-2|Agent-Venus 的网页测试] 给各模型配上相同的浏览器工具。35B 版在一组任务上比底座高 15.3 个百分点，在另一组打平却多生成 36% 的 token。团队需要按工作类型重测，整张榜单的平均表现无法代替单项预算。",
+        "title": "分数相同时，完成任务多用了多少资源？",
+        "summary": "在相同工具下对照底座和新模型，再把每类任务的得分与生成量配对，能识别哪些提升伴随额外开销。估算实际成本仍需计入输入、重试和工具费用。"
+      },
+      "image": null,
+      "agent-workflows": null
+    },
+    "fingerprint": "ae95fe5336dfb5d687e6a19bb0418689e102a65c73b085a59da88772728496bd"
   }
 }

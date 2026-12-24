@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "label": "Agent-Venus 仓库",
+      "url": "https://github.com/inclusionAI/Agent-Venus",
+      "section": "同一个智能体，两张网页考卷相差多大？"
+    },
+    {
+      "label": "首次提交",
+      "url": "https://github.com/inclusionAI/Agent-Venus/commit/b9930eb59b5bb25d9e7f11be7ac76e8778233f35",
+      "section": "同一个智能体，两张网页考卷相差多大？"
+    },
+    {
+      "label": "技术报告",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "section": "同一个智能体，两张网页考卷相差多大？"
+    },
+    {
+      "label": "35B 权重",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "section": "同一个智能体，两张网页考卷相差多大？"
+    },
+    {
+      "label": "125B 权重",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+      "section": "同一个智能体，两张网页考卷相差多大？"
+    },
+    {
+      "label": "ComfyUI 0.50.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "section": "放大照片只走一步，时间都花在哪儿？"
+    },
+    {
+      "label": "放大工作流",
+      "url": "https://github.com/Comfy-Org/ComfyUI/pull/18511",
+      "section": "放大照片只走一步，时间都花在哪儿？"
+    },
+    {
+      "label": "模型卡",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "section": "放大照片只走一步，时间都花在哪儿？"
+    },
+    {
+      "label": "Qwen Code 0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "section": "消息离开队列后，怎么知道它去了哪一轮？"
+    },
+    {
+      "label": "消息回执实现",
+      "url": "https://github.com/QwenLM/qwen-code/pull/21873",
+      "section": "消息离开队列后，怎么知道它去了哪一轮？"
+    },
+    {
+      "label": "GitHub 公告",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "section": "远程开新会话，哪台电脑说了算？"
+    }
+  ]
+}

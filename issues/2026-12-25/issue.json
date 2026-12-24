@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "repo4",
+      "title": "同一个智能体，两张网页考卷相差多大？",
+      "category": "智能体 / 网页操作",
+      "url": "https://github.com/inclusionAI/Agent-Venus",
+      "related_urls": [
+        "https://github.com/inclusionAI/Agent-Venus/commit/b9930eb59b5bb25d9e7f11be7ac76e8778233f35",
+        "https://arxiv.org/abs/2612.39625",
+        "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+        "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+      ],
+      "event_time": "2026-12-24T05:01:03Z",
+      "published_at": "2026-12-24T05:01:03Z",
+      "reason": "蚂蚁团队提交 Venus Browser 和评测配置，可以检查两项网页测试如何调用工具。",
+      "key_claims": [
+        "蚂蚁团队提交 Venus Browser 和评测配置，可以检查两项网页测试如何调用工具。",
+        "参评模型共用浏览器工具，35B 相对底座在 SaaS-Bench 提高 15.3 个百分点，在 WebArena-Verified 同得 65.5%，表 5 显示后者生成 token 增加 36%。",
+        "团队可按实际操作类型分开验收，核对失败发生在读取页面还是执行操作。",
+        "两套任务和评分规则不同，不能把分差归因于某一项训练技术。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false,
+      "arxiv_submitted_at": "2026-12-23T17:59:36Z"
+    },
+    {
+      "id": "comfyrel",
+      "title": "放大照片只走一步，时间都花在哪儿？",
+      "category": "图片生成 / 超分辨率",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "related_urls": [
+        "https://github.com/Comfy-Org/ComfyUI/pull/18511",
+        "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+      ],
+      "event_time": "2026-12-23T23:44:35Z",
+      "published_at": "2026-12-23T23:44:35Z",
+      "reason": "ComfyUI 正式版接入 Kandinsky ImageSR 2.0 的单步放大工作流。",
+      "key_claims": [
+        "ComfyUI 正式版接入 Kandinsky ImageSR 2.0 的单步放大工作流。",
+        "图像经放大、切块、编码，每块采样一步再解码拼合，空条件节点省去文本编码器。",
+        "比较整图耗时要把切块和拼接算进去，还要检查接缝。",
+        "实现说明没有同设备整图测速，也不能保证细节忠实。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "github-qwenrel",
+      "title": "消息离开队列后，怎么知道它去了哪一轮？",
+      "category": "编程智能体 / 消息队列",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/21873"
+      ],
+      "event_time": "2026-12-24T08:30:07Z",
+      "published_at": "2026-12-24T08:30:07Z",
+      "reason": "Qwen Code 将排队消息回执查询纳入正式版。",
+      "key_claims": [
+        "Qwen Code 将排队消息回执查询纳入正式版。",
+        "通过消息编号读持久状态，已消费的记录关联实际处理轮次，撤回消息也可查。",
+        "重连时可以先确认补充要求交给了哪一轮，再决定要不要重新发送。",
+        "已消费只能证明消息归属，执行结果仍要核对。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "jet",
+      "title": "远程开新会话，哪台电脑说了算？",
+      "category": "编程智能体 / 远程协作",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "related_urls": [],
+      "event_time": "2026-12-24T19:35:18.000Z",
+      "published_at": "2026-12-24T19:35:18.000Z",
+      "reason": "GitHub 公布 JetBrains 版 Copilot 双向发起远程会话的设置。",
+      "key_claims": [
+        "GitHub 公布 JetBrains 版 Copilot 双向发起远程会话的设置。",
+        "远程连接建立后，新会话仍取决于主机许可，首条消息送达后才显示为共享。",
+        "在共享开发机上，维护者应核对新建会话权限及首条消息后的显示。",
+        "允许建立会话不能推断已授权执行每一条工具命令。"
+      ],
+      "window_status": "in_window",
+      "score": 7,
+      "window_uncertain": false
+    }
+  ]
+}

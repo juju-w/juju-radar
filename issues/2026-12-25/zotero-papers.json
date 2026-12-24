@@ -1,0 +1,22 @@
+{
+  "issue_date": "2026-12-25",
+  "papers": [
+    {
+      "id": "2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "pdf_url": "https://arxiv.org/pdf/2612.39625",
+      "doi": null,
+      "published_date": "2026-12-23",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Agent-Venus",
+        "浏览器智能体",
+        "网页评测"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-25\n\n12 月 23 日提交论文，24 日的独立进展是 Venus Browser 与评测配置提交。\n\n蚂蚁团队提交 Venus Browser 和评测配置，可以检查两项网页测试如何调用工具。参评模型共用浏览器工具，35B 相对底座在 SaaS-Bench 提高 15.3 个百分点，在 WebArena-Verified 同得 65.5%。表 5 显示，后者生成的 token 比底座多 36%，不能据此直接换算总费用。\n\n团队可按实际操作类型分开验收，核对失败发生在读取页面还是执行操作。只看一张榜，会把特定任务上的收益误当成所有网页操作都能受益。\n\n两套任务和评分规则不同，不能把分差归因于某一项训练技术。\n\nhttps://github.com/inclusionAI/Agent-Venus\nhttps://github.com/inclusionAI/Agent-Venus/commit/b9930eb59b5bb25d9e7f11be7ac76e8778233f35\nhttps://arxiv.org/abs/2612.39625\nhttps://huggingface.co/inclusionAI/Agent-Venus-35BA3B\nhttps://huggingface.co/inclusionAI/Agent-Venus-125BA6B\n\n作者自报，未独立复跑。资料页 https://www.asteronline.cn/juju-radar/2026-12-25/"
+    }
+  ]
+}
