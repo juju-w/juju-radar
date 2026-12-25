@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-26",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "repo12",
+      "title": "训练时学着预测画面，动手时能省掉这一步吗？",
+      "category": "机器人 / 动作模型",
+      "url": "https://github.com/iPPLab/WAM-vs-VLA",
+      "related_urls": [
+        "https://github.com/iPPLab/WAM-vs-VLA/commit/119d5cbebf911f9fe488a1d17c1d52aeca0673cf",
+        "https://arxiv.org/abs/2612.41454",
+        "https://huggingface.co/ipplab/WAM-vs-VLA"
+      ],
+      "event_time": "2026-12-25T04:52:24Z",
+      "published_at": "2026-12-25T04:52:24Z",
+      "reason": "研究团队提交 W-WAM 与 Q-VLA 的训练和评测代码，并提供模拟任务权重。",
+      "key_claims": [
+        "研究团队提交 W-WAM 与 Q-VLA 的训练和评测代码，并提供模拟任务权重。",
+        "固定动作模块设计，在训练时加入视频预测目标，执行时仍直接输出动作。LIBERO-Plus 上保留视频监督比去掉它高 14.13 个百分点。",
+        "需要快速响应时，可以先测试只在训练阶段预测视频，避免每次动作都等画面生成。",
+        "两种底座预训练不同，真机示范未开放，表 11 的时间也只覆盖预热后的单次模型调用。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false,
+      "arxiv_submitted_at": "2026-12-24T18:59:52+00:00",
+      "artifact_released_at": "2026-12-25T04:52:24Z"
+    },
+    {
+      "id": "repo0",
+      "title": "智能体给自己改工具，换一批题还管用吗？",
+      "category": "智能体 / 评测",
+      "url": "https://github.com/AgentExams/RSIBench",
+      "related_urls": [
+        "https://github.com/AgentExams/RSIBench/commit/836e4c1b1aa812a8564074db188e85b9c9a8ec7c",
+        "https://arxiv.org/abs/2612.41450"
+      ],
+      "event_time": "2026-12-25T11:08:22Z",
+      "published_at": "2026-12-25T11:08:22Z",
+      "reason": "RSIBench 首次开源提交包含智能体改写运行框架的测试材料。",
+      "key_claims": [
+        "RSIBench 首次开源提交包含智能体改写运行框架的测试材料。",
+        "模型权重不动，智能体读取执行记录并修改 Pi，训练题上提高才沿用修改，另用留出题比较首尾版本。",
+        "保留一套不参与挑版本的任务，再评估持续修改能否改善新工作。",
+        "论文中模型和领域间差异大，不能由一轮框架优化推出长期持续自我提升。"
+      ],
+      "window_status": "in_window",
+      "score": 9,
+      "window_uncertain": false,
+      "arxiv_submitted_at": "2026-12-24T18:59:37+00:00",
+      "artifact_released_at": "2026-12-25T11:08:22Z"
+    },
+    {
+      "id": "repo9",
+      "title": "每秒 25.65 帧的那套引擎，下载得到吗？",
+      "category": "视频生成 / 流式渲染",
+      "url": "https://github.com/Enderfga/PixRenderer",
+      "related_urls": [
+        "https://github.com/Enderfga/PixRenderer/commit/573aeb6800fb990bac25380843b2f290cd4667fd",
+        "https://arxiv.org/abs/2612.41443",
+        "https://huggingface.co/Enderfga/PixRenderer"
+      ],
+      "event_time": "2026-12-25T04:04:31Z",
+      "published_at": "2026-12-25T04:04:31Z",
+      "reason": "PixRenderer 发布代码和模型文件，说明里列出了暂未提供的双卡引擎。",
+      "key_claims": [
+        "PixRenderer 发布代码和模型文件，说明里列出了暂未提供的双卡引擎。",
+        "直接从骨干内部特征解码像素，跨帧融合，公开接口分块接收场景结构。",
+        "验收时应分别记录首批画面的等待时间和持续输出速度。",
+        "论文每秒 25.65 帧用的是双卡八位权重引擎，仓库明确表示这套引擎尚未发布。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false,
+      "arxiv_submitted_at": "2026-12-24T18:59:08+00:00",
+      "artifact_released_at": "2026-12-25T04:04:31Z"
+    },
+    {
+      "id": "ds",
+      "title": "看中照片里的一盏灯，可以只搜灯吗？",
+      "category": "多模态 / 图片搜索",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "related_urls": [
+        "https://api-docs.deepseek.com/zh-cn/guides/search/",
+        "https://www.ithome.com/1/047/740.htm"
+      ],
+      "event_time": "2026-12-25",
+      "published_at": "2026-12-25",
+      "reason": "DeepSeek 搜索接口新增文字搜图和以图搜图，官方日志标注 12 月 25 日。",
+      "key_claims": [
+        "DeepSeek 搜索接口新增文字搜图和以图搜图，官方日志标注 12 月 25 日。",
+        "图片检索接受相对坐标指定矩形区域，还可以附加文字限定搜索方向。",
+        "在同一张图上更换选区就能分别查不同物件，无须预先制备多张裁图。",
+        "选区只限制参与检索的内容，整图作为请求输入时，其余像素仍会随请求发送。"
+      ],
+      "window_status": "in_window",
+      "score": 8,
+      "window_uncertain": false
+    },
+    {
+      "id": "vllm",
+      "title": "vLLM 升级前，先查旧接口还在不在",
+      "category": "推理部署 / 版本迁移",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "related_urls": [],
+      "event_time": "2026-12-25T10:21:27Z",
+      "published_at": "2026-12-25T10:21:27Z",
+      "reason": "vLLM 0.36.0 汇总多硬件模型支持并列出旧接口的不同处理状态。",
+      "key_claims": [
+        "vLLM 0.36.0 汇总多硬件模型支持并列出旧接口的不同处理状态。",
+        "Python 的旧模板参数标为弃用，Rust 前端则已移除 gRPC Render 服务。",
+        "迁移时应先核实服务依赖，再针对旧参数补一组提示模板回归测试。",
+        "变更只适用于对应入口，不能将 Rust 前端改动扩大到全部推理调用。"
+      ],
+      "window_status": "in_window",
+      "score": 7,
+      "window_uncertain": false
+    }
+  ]
+}

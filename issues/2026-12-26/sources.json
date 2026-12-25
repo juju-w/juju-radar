@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "label": "训练和评测代码",
+      "url": "https://github.com/iPPLab/WAM-vs-VLA",
+      "section": "训练时学着预测画面，动手时能省掉这一步吗？"
+    },
+    {
+      "label": "发布提交",
+      "url": "https://github.com/iPPLab/WAM-vs-VLA/commit/119d5cbebf911f9fe488a1d17c1d52aeca0673cf",
+      "section": "训练时学着预测画面，动手时能省掉这一步吗？"
+    },
+    {
+      "label": "论文与表 11",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "section": "训练时学着预测画面，动手时能省掉这一步吗？"
+    },
+    {
+      "label": "模拟任务权重",
+      "url": "https://huggingface.co/ipplab/WAM-vs-VLA",
+      "section": "训练时学着预测画面，动手时能省掉这一步吗？"
+    },
+    {
+      "label": "RSIBench 仓库",
+      "url": "https://github.com/AgentExams/RSIBench",
+      "section": "智能体给自己改工具，换一批题还管用吗？"
+    },
+    {
+      "label": "首次开源提交",
+      "url": "https://github.com/AgentExams/RSIBench/commit/836e4c1b1aa812a8564074db188e85b9c9a8ec7c",
+      "section": "智能体给自己改工具，换一批题还管用吗？"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "section": "智能体给自己改工具，换一批题还管用吗？"
+    },
+    {
+      "label": "PixRenderer 仓库",
+      "url": "https://github.com/Enderfga/PixRenderer",
+      "section": "每秒 25.65 帧的那套引擎，下载得到吗？"
+    },
+    {
+      "label": "代码提交",
+      "url": "https://github.com/Enderfga/PixRenderer/commit/573aeb6800fb990bac25380843b2f290cd4667fd",
+      "section": "每秒 25.65 帧的那套引擎，下载得到吗？"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.41443",
+      "section": "每秒 25.65 帧的那套引擎，下载得到吗？"
+    },
+    {
+      "label": "模型卡",
+      "url": "https://huggingface.co/Enderfga/PixRenderer",
+      "section": "每秒 25.65 帧的那套引擎，下载得到吗？"
+    },
+    {
+      "label": "更新日志",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "section": "看中照片里的一盏灯，可以只搜灯吗？"
+    },
+    {
+      "label": "接口指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+      "section": "看中照片里的一盏灯，可以只搜灯吗？"
+    },
+    {
+      "label": "同期报道",
+      "url": "https://www.ithome.com/1/047/740.htm",
+      "section": "看中照片里的一盏灯，可以只搜灯吗？"
+    },
+    {
+      "label": "vLLM 发行说明",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "section": "vLLM 升级前，先查旧接口还在不在"
+    }
+  ]
+}

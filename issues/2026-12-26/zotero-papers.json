@@ -1,0 +1,53 @@
+{
+  "issue_date": "2026-12-26",
+  "papers": [
+    {
+      "id": "2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "pdf_url": "https://arxiv.org/pdf/2612.41454",
+      "doi": null,
+      "published_date": "2026-12-24",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "机器人",
+        "动作模型"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-26\n\n论文 12 月 24 日提交，25 日代码发布。固定动作模块设计，在训练时加入视频预测目标，执行时仍直接输出动作。LIBERO-Plus 上保留视频监督比去掉它高 14.13 个百分点。两种底座预训练不同，真机示范未开放，表 11 的时间也只覆盖预热后的单次模型调用。\n\n需要快速响应时，可以先测试只在训练阶段预测视频，避免每次动作都等画面生成。在这组试验里，训练时学习后续画面和运行时真的生成画面，收益与代价差得很远。 作者自报，未独立复跑。重要度 9/10。AI 辅助整理。\n\nhttps://arxiv.org/abs/2612.41454\nhttps://github.com/iPPLab/WAM-vs-VLA\nhttps://www.asteronline.cn/juju-radar/2026-12-26/"
+    },
+    {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450",
+      "doi": null,
+      "published_date": "2026-12-24",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "智能体",
+        "评测"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-26\n\n论文 12 月 24 日提交，25 日代码发布。模型权重不动，智能体读取执行记录并修改 Pi，训练题上提高才沿用修改，另用留出题比较首尾版本。论文中模型和领域间差异大，不能由一轮框架优化推出长期持续自我提升。\n\n保留一套不参与挑版本的任务，再评估持续修改能否改善新工作。让同一套题既选版本又验收，会看不到对熟题的依赖。 作者自报，未独立复跑。重要度 9/10。AI 辅助整理。\n\nhttps://arxiv.org/abs/2612.41450\nhttps://github.com/AgentExams/RSIBench\nhttps://www.asteronline.cn/juju-radar/2026-12-26/"
+    },
+    {
+      "id": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://arxiv.org/abs/2612.41443",
+      "pdf_url": "https://arxiv.org/pdf/2612.41443",
+      "doi": null,
+      "published_date": "2026-12-24",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "视频生成",
+        "流式渲染"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-26\n\n论文 12 月 24 日提交，25 日代码发布。直接从骨干内部特征解码像素，跨帧融合，公开接口分块接收场景结构。论文每秒 25.65 帧用的是双卡八位权重引擎，仓库明确表示这套引擎尚未发布。\n\n验收时应分别记录首批画面的等待时间和持续输出速度。持续帧率不能代替首帧延迟，公开代码也不能直接复现未交付的双卡配置。 作者自报，未独立复跑。重要度 8/10。AI 辅助整理。\n\nhttps://arxiv.org/abs/2612.41443\nhttps://github.com/Enderfga/PixRenderer\nhttps://www.asteronline.cn/juju-radar/2026-12-26/"
+    }
+  ]
+}
