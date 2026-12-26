@@ -225,5 +225,26 @@
       "inference": null
     },
     "fingerprint": "032205183e984243edc787bab0daf616d18794b22b55dca26e1becd6ea2c17b9"
+  },
+  "2026-12-27": {
+    "assign": {
+      "2026-12-27-2": "model-cost",
+      "2026-12-27-3": "inference",
+      "2026-12-27-4": "agent-workflows",
+      "2026-12-27-5": "safety"
+    },
+    "changes": {
+      "model-cost": {
+        "mode": "turn",
+        "heading": "按整份任务核对每一项要求",
+        "analysis": "[2026-12-27-2|百灵 Ling-3.3-flash] 在 GDP.pdf 上满足全部要求的比例从上代的 24.8% 提高到 38.0%。整份任务通过率能提示还有多少工作需要检查，却没有区分小修和重做。估算实际成本还要记录每份返工时间。",
+        "title": "模型交出的文档，有多少可以直接用？",
+        "summary": "同一参数规模下，比较全项通过率能看出整份任务的交付变化。要算清使用成本，还需要把剩余错误的修订时间计入。"
+      },
+      "inference": null,
+      "agent-workflows": null,
+      "safety": null
+    },
+    "fingerprint": "b94cf5b6ad63b023336efef615a9b6bc3684e6095530db460beaf37845ce4b8b"
   }
 }

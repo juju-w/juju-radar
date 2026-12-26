@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "log",
+      "title": "百灵交出的文档，有多少满足了全部要求？",
+      "category": "多模态 / 模型发布",
+      "event_time": "2026-12-26",
+      "published_at": "2026-12-26",
+      "window_uncertain": true,
+      "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/",
+      "related_urls": [
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+        "https://aitntnews.com/newDetail.html?newId=32553"
+      ],
+      "score": 9,
+      "reason": "蚂蚁百灵在 26 日宣布开源并上线 Ling-3.3-flash，权重仓库 25 日已有记录。",
+      "key_claims": [
+        "蚂蚁百灵在 26 日宣布开源并上线 Ling-3.3-flash，权重仓库 25 日已有记录。",
+        "同规模下，团队报告 GDP.pdf 全部达标的任务比例从 24.8% 升到 38.0%。",
+        "评估文档助手时，应把每条要求是否做到和整份能否直接交付分别记录。",
+        "开通时分未知，成绩来自发布方。SkillsBench 单独改过 32 题，不能与其他口径直接比较。"
+      ]
+    },
+    {
+      "id": "b13721",
+      "title": "同一台电脑，读长提示快了 46.1%，续写只快了 2%",
+      "category": "推理 / 本地部署",
+      "event_time": "2026-12-26T09:58:49Z",
+      "published_at": "2026-12-26T09:58:49Z",
+      "window_uncertain": false,
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/pull/35073"
+      ],
+      "score": 8,
+      "reason": "llama.cpp 将 Panther Lake 等架构加入 SYCL 的 XMX 支持名单。",
+      "key_claims": [
+        "llama.cpp 将 Panther Lake 等架构加入 SYCL 的 XMX 支持名单。",
+        "同一量化模型在 Panther Lake-H 上开关优化，512 个输入 token 与生成 64 个 token 的吞吐变化明显不同。",
+        "本地部署应按常用输入长度分别测读入和续写，再决定切换实现的价值。",
+        "贡献者测试的机器、驱动和量化格式固定，不能推及其他显卡或端到端耗时。"
+      ]
+    },
+    {
+      "id": "v0.32.0",
+      "title": "Qwen Code 不再每轮复制技能目录",
+      "category": "编程智能体 / 工具执行",
+      "event_time": "2026-12-26T07:10:05Z",
+      "published_at": "2026-12-26T07:10:05Z",
+      "window_uncertain": false,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/22323"
+      ],
+      "score": 8,
+      "reason": "Qwen Code 0.32.0 将服务模式下技能的执行位置改回安装目录。",
+      "key_claims": [
+        "Qwen Code 0.32.0 将服务模式下技能的执行位置改回安装目录。",
+        "保留原有目录关系后，脚本可以找到技能目录外共享的模块。",
+        "单独安装的脚本在等待审批时也可能改变，需要把脚本版本纳入复核。",
+        "托管扩展仍保留版本约束，独立脚本的情形不能外推给全部扩展。"
+      ]
+    },
+    {
+      "id": "scan",
+      "title": "GitHub 会拦下哪些误提交的凭据？",
+      "category": "安全 / 凭据保护",
+      "event_time": "2026-12-26T20:43:11.000Z",
+      "published_at": "2026-12-26T20:43:11.000Z",
+      "window_uncertain": false,
+      "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "related_urls": [],
+      "score": 7,
+      "reason": "GitHub 扩大了敏感凭据扫描范围，并调整部分推送保护默认项。",
+      "key_claims": [
+        "GitHub 扩大了敏感凭据扫描范围，并调整部分推送保护默认项。",
+        "启用推送保护后默认阻断 Anthropic OAuth 令牌和客户端密钥，公开库的 Baseten 密钥可通知发行方。",
+        "维护者可分别确认推送保护开关、告警接收人和密钥轮换责任人。",
+        "被列入检测范围不代表每个仓库默认开启阻断，也不能证明凭据已经失效。"
+      ]
+    }
+  ]
+}

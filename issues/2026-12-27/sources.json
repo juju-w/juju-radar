@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "百灵上线日志",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/",
+      "section": "百灵交出的文档，有多少满足了全部要求？"
+    },
+    {
+      "label": "模型卡与测评说明",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "section": "百灵交出的文档，有多少满足了全部要求？"
+    },
+    {
+      "label": "文件提交记录",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+      "section": "百灵交出的文档，有多少满足了全部要求？"
+    },
+    {
+      "label": "智东西报道",
+      "url": "https://aitntnews.com/newDetail.html?newId=32553",
+      "section": "百灵交出的文档，有多少满足了全部要求？"
+    },
+    {
+      "label": "llama.cpp 构建记录",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "section": "同一台电脑，读长提示快了 46.1%，续写只快了 2%"
+    },
+    {
+      "label": "改动和测试表",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35073",
+      "section": "同一台电脑，读长提示快了 46.1%，续写只快了 2%"
+    },
+    {
+      "label": "Qwen Code 发行说明",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "section": "Qwen Code 不再每轮复制技能目录"
+    },
+    {
+      "label": "实现与测试计划",
+      "url": "https://github.com/QwenLM/qwen-code/pull/22323",
+      "section": "Qwen Code 不再每轮复制技能目录"
+    },
+    {
+      "label": "GitHub 更新说明",
+      "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "section": "GitHub 会拦下哪些误提交的凭据？"
+    }
+  ]
+}
