@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "kv",
+      "title": "缓存缩到 1/256，哪些题丢了分？",
+      "category": "推理 / 长上下文",
+      "event_time": "2026-12-27T14:27:43Z",
+      "published_at": "2026-12-27T14:27:43Z",
+      "window_uncertain": false,
+      "url": "https://github.com/hashgrid-labs/kvbits/commit/fc751bd765354a0b58c81af2ec67a7637b8071bd",
+      "related_urls": [
+        "https://raw.githubusercontent.com/hashgrid-labs/kvbits/fc751bd765354a0b58c81af2ec67a7637b8071bd/README.md",
+        "https://arxiv.org/abs/2612.40502"
+      ],
+      "score": 9,
+      "reason": "KVBits 新增与 SnapKV 组合的逐项测试，Qwen3-32B 的每个原始 token 平均缓存约 1.02 KB。",
+      "key_claims": [
+        "KVBits 新增与 SnapKV 组合的逐项测试，Qwen3-32B 的每个原始 token 平均缓存约 1.02 KB。",
+        "把多层键值合成共享编码，再筛掉一半位置，减少历史信息存储。",
+        "按真实工作选单项分数和并发压力测试，避免把缓存压缩倍数当整机容量。",
+        "每项只有 50 个样本，平均分小幅上升时 2WikiMultihopQA 仍下降，组合版缺少同表的 RULER 成绩。"
+      ],
+      "arxiv_submitted_at": "2026-12-24T07:40:39Z"
+    },
+    {
+      "id": "incident",
+      "title": "Claude 云端会话恢复后，还要检查哪些文件？",
+      "category": "智能体 / 服务事故",
+      "event_time": "2026-12-27T11:21:30.516Z",
+      "published_at": "2026-12-27T11:21:30.516Z",
+      "window_uncertain": false,
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "related_urls": [],
+      "score": 9,
+      "reason": "Claude Code 网页版与 Cowork 部分会话无响应，恢复公告仍提示文件可能缺失或损坏。",
+      "key_claims": [
+        "Claude Code 网页版与 Cowork 部分会话无响应，恢复公告仍提示文件可能缺失或损坏。",
+        "会话恢复响应与文件内容完整是两项独立检查，状态页给出需回看的时间段。",
+        "检查对应会话、聊天和项目线程，异常时新开会话并保留原会话。",
+        "官方没有公布实际丢失文件数量，不能推断所有会话受影响或文件永久丢失。"
+      ]
+    },
+    {
+      "id": "rel",
+      "title": "只挑 40 个候选词，为什么还要整理整张词表？",
+      "category": "推理 / 本地部署",
+      "event_time": "2026-12-27T17:59:20Z",
+      "published_at": "2026-12-27T17:59:20Z",
+      "window_uncertain": false,
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/pull/32458"
+      ],
+      "score": 8,
+      "reason": "llama.cpp b13735 在满足条件时直接从原始分数挑出候选。",
+      "key_claims": [
+        "llama.cpp b13735 在满足条件时直接从原始分数挑出候选。",
+        "当 top-k 是首个生效的采样器时，提前筛选能减少转换和排序开销。",
+        "排查小模型的 CPU 耗时时，可以单独测采样阶段和完整生成速度。",
+        "贡献者报告的是特定处理器的采样时间，不能用来直接计算整段对话提速倍数。"
+      ]
+    }
+  ]
+}

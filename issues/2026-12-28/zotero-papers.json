@@ -1,0 +1,21 @@
+{
+  "issue_date": "2026-12-28",
+  "papers": [
+    {
+      "id": "2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "pdf_url": "https://arxiv.org/pdf/2612.40502",
+      "doi": null,
+      "published_date": "2026-12-24",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "KVBits",
+        "长上下文"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-28\n\nKVBits 让多层共享压缩后的键值编码。12 月 27 日新增的 SnapKV 组合实验中，Qwen3-32B 八项平均分从 49.33 到 49.81，但 2Wiki 从 52.04 降到 50.75。缓存缩减倍数不能套到整机显存。\n\n每项只有 50 个样本，平均分小幅上升时 2WikiMultihopQA 仍下降，组合版缺少同表的 RULER 成绩。 论文于 24 日提交，组合数据见仓库。作者自测，未独立复跑。\nhttps://github.com/hashgrid-labs/kvbits/commit/fc751bd765354a0b58c81af2ec67a7637b8071bd\nhttps://www.asteronline.cn/juju-radar/2026-12-28/"
+    }
+  ]
+}

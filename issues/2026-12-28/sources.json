@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "label": "新增实验与原始数据",
+      "url": "https://github.com/hashgrid-labs/kvbits/commit/fc751bd765354a0b58c81af2ec67a7637b8071bd",
+      "section": "缓存缩到 1/256，哪些题丢了分？"
+    },
+    {
+      "label": "固定版本对照表",
+      "url": "https://raw.githubusercontent.com/hashgrid-labs/kvbits/fc751bd765354a0b58c81af2ec67a7637b8071bd/README.md",
+      "section": "缓存缩到 1/256，哪些题丢了分？"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "section": "缓存缩到 1/256，哪些题丢了分？"
+    },
+    {
+      "label": "Claude 官方事件记录",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "section": "Claude 云端会话恢复后，还要检查哪些文件？"
+    },
+    {
+      "label": "llama.cpp 构建记录",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "section": "只挑 40 个候选词，为什么还要整理整张词表？"
+    },
+    {
+      "label": "实现与计时条件",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32458",
+      "section": "只挑 40 个候选词，为什么还要整理整张词表？"
+    }
+  ]
+}
