@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-29",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "commit14",
+      "title": "图像和视频模型怎样共用一份中间结果？",
+      "category": "视觉 / 视频生成",
+      "event_time": "2026-12-28T17:22:55Z",
+      "published_at": "2026-12-28T17:22:55Z",
+      "window_uncertain": false,
+      "url": "https://github.com/RedRoman/unilatent/commit/dc491d3c85059338ef8e5179702897bb0f37983c",
+      "related_urls": [
+        "https://raw.githubusercontent.com/RedRoman/unilatent/dc491d3c85059338ef8e5179702897bb0f37983c/README.md",
+        "https://huggingface.co/RedRoman/UniLatent",
+        "https://arxiv.org/abs/2612.40750"
+      ],
+      "score": 9,
+      "reason": "UniLatent 首次公开代码，团队报告 13 种编解码器可组合出 144 条转换路径，实测 116 条。",
+      "key_claims": [
+        "UniLatent 首次公开代码，团队报告 13 种编解码器可组合出 144 条转换路径，实测 116 条。",
+        "以 Wan 2.1 为参照，分别学习各家压缩表示与公共表示之间的转换。",
+        "已有视频生成流程可以单独替换后处理模块，减少还原像素再编码的计算。",
+        "31 组对照中只有 22 组在峰值信噪比上胜出，部分组合未测。"
+      ]
+    },
+    {
+      "id": "commit7",
+      "title": "Basil 为什么只保留最后一轮缓存？",
+      "category": "推理 / 扩散语言模型",
+      "event_time": "2026-12-28T14:42:51Z",
+      "published_at": "2026-12-28T14:42:51Z",
+      "window_uncertain": false,
+      "url": "https://github.com/Rhine-AI-Lab/basil/commit/4df164f4ad5c331e0c702e3b9184942864496357",
+      "related_urls": [
+        "https://github.com/Rhine-AI-Lab/basil/pull/7",
+        "https://arxiv.org/abs/2612.37545"
+      ],
+      "score": 8,
+      "reason": "Basil 新增可选的末轮缓存，槽位从 29 个降到 14 个。",
+      "key_claims": [
+        "Basil 新增可选的末轮缓存，槽位从 29 个降到 14 个。",
+        "循环使用同一层时，多轮访问共用该层的存储位置。",
+        "固定其他尺寸时，键值缓存的槽位需求减少约 52%。",
+        "没有等质量或端到端提速保证，少存中间状态可能改变输出。"
+      ]
+    },
+    {
+      "id": "qrel",
+      "title": "Qwen Code 怎样看出哪个任务在等你？",
+      "category": "智能体 / 编程",
+      "event_time": "2026-12-28T03:28:24Z",
+      "published_at": "2026-12-28T03:28:24Z",
+      "window_uncertain": false,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "related_urls": [
+        "https://github.com/QwenLM/qwen-code/pull/22550"
+      ],
+      "score": 8,
+      "reason": "托管会话列表向所有者区分待批准和待回答两种状态。",
+      "key_claims": [
+        "托管会话列表向所有者区分待批准和待回答两种状态。",
+        "经过可见性检查和分页后，批量查询符合条件的会话。",
+        "可减少逐个唤醒会话的需要。",
+        "字段缺失时状态未知，列表不包含操作正文，也不增加权限。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "首版代码",
+      "url": "https://github.com/RedRoman/unilatent/commit/dc491d3c85059338ef8e5179702897bb0f37983c",
+      "section": "图像和视频模型怎样共用一份中间结果？"
+    },
+    {
+      "label": "固定版本实验表",
+      "url": "https://raw.githubusercontent.com/RedRoman/unilatent/dc491d3c85059338ef8e5179702897bb0f37983c/README.md",
+      "section": "图像和视频模型怎样共用一份中间结果？"
+    },
+    {
+      "label": "适配器与权重",
+      "url": "https://huggingface.co/RedRoman/UniLatent",
+      "section": "图像和视频模型怎样共用一份中间结果？"
+    },
+    {
+      "label": "UniLatent 论文",
+      "url": "https://arxiv.org/abs/2612.40750",
+      "section": "图像和视频模型怎样共用一份中间结果？"
+    },
+    {
+      "label": "推理实现",
+      "url": "https://github.com/Rhine-AI-Lab/basil/commit/4df164f4ad5c331e0c702e3b9184942864496357",
+      "section": "Basil 为什么只保留最后一轮缓存？"
+    },
+    {
+      "label": "合并说明",
+      "url": "https://github.com/Rhine-AI-Lab/basil/pull/7",
+      "section": "Basil 为什么只保留最后一轮缓存？"
+    },
+    {
+      "label": "Basil 论文",
+      "url": "https://arxiv.org/abs/2612.37545",
+      "section": "Basil 为什么只保留最后一轮缓存？"
+    },
+    {
+      "label": "Qwen Code v0.33.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "section": "Qwen Code 怎样看出哪个任务在等你？"
+    },
+    {
+      "label": "会话列表改动",
+      "url": "https://github.com/QwenLM/qwen-code/pull/22550",
+      "section": "Qwen Code 怎样看出哪个任务在等你？"
+    }
+  ]
+}

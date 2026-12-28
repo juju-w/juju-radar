@@ -264,5 +264,24 @@
       "safety": null
     },
     "fingerprint": "51bd6866db90f8a467a8fad00fbe58bf504449630ec2ca5d6c2c2d8a54bb1290"
+  },
+  "2026-12-29": {
+    "assign": {
+      "2026-12-29-2": "video",
+      "2026-12-29-3": "inference",
+      "2026-12-29-4": "agent-workflows"
+    },
+    "changes": {
+      "video": {
+        "mode": "turn",
+        "heading": "换一个视频来源，放大效果还会提高吗？",
+        "analysis": "[2026-12-29-2|UniLatent] 把不同视频模型的压缩表示转到同一个空间。接入同一套 UltraFlash 放大工具，HunyuanVideo 的峰值信噪比提高 2.64 分贝，MiniMax-H3 却下降 0.27 分贝。复用后处理工具时，要分别检查每条转换路径保住了哪些细节。",
+        "title": "视频换模型时，哪些细节能留下？",
+        "summary": "修改动画需要保留原有动作，换模型放大画面也要保留运动细节。即便使用同一套放大工具，输入来自不同模型，画质变化也可能相反。"
+      },
+      "inference": null,
+      "agent-workflows": null
+    },
+    "fingerprint": "f29c3784954e27bbfdefada556a447bdda33121e32f7b0e8295834cb653f5292"
   }
 }

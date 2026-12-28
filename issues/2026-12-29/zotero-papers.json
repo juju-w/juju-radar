@@ -1,0 +1,37 @@
+{
+  "issue_date": "2026-12-29",
+  "papers": [
+    {
+      "id": "2612.40750",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "url": "https://arxiv.org/abs/2612.40750",
+      "pdf_url": "https://arxiv.org/pdf/2612.40750",
+      "doi": null,
+      "published_date": "2026-12-24",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "UniLatent",
+        "视频生成"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-29\n\nUniLatent 首次公开代码，团队报告 13 种编解码器可组合出 144 条转换路径，实测 116 条。以 Wan 2.1 为参照，分别学习各家压缩表示与公共表示之间的转换。31 组对照中只有 22 组在峰值信噪比上胜出，部分组合未测。\n\n先核实具体转换方向，再用同一段视频对照运动细节和全流程时间。 本期跟进代码，未独立复跑。\nhttps://github.com/RedRoman/unilatent/commit/dc491d3c85059338ef8e5179702897bb0f37983c\nhttps://www.asteronline.cn/juju-radar/2026-12-29/"
+    },
+    {
+      "id": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://arxiv.org/abs/2612.37545",
+      "pdf_url": "https://arxiv.org/pdf/2612.37545",
+      "doi": null,
+      "published_date": "2026-12-22",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "Basil",
+        "扩散语言模型"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-29\n\nBasil 新增可选的末轮缓存，槽位从 29 个降到 14 个。循环使用同一层时，多轮访问共用该层的存储位置。没有等质量或端到端提速保证，少存中间状态可能改变输出。\n\n用相同题目和种子复测正确率及显存，分别记录两项。 本期跟进代码，未独立复跑。\nhttps://github.com/Rhine-AI-Lab/basil/commit/4df164f4ad5c331e0c702e3b9184942864496357\nhttps://www.asteronline.cn/juju-radar/2026-12-29/"
+    }
+  ]
+}
