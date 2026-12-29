@@ -1,0 +1,37 @@
+{
+  "issue_date": "2026-12-30",
+  "papers": [
+    {
+      "id": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.45387",
+      "pdf_url": "https://arxiv.org/pdf/2612.45387",
+      "doi": null,
+      "published_date": "2026-12-28",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "多机器人",
+        "协作控制"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-30\n\n团队公开多机械臂协作训练代码，RoboFactory 六项任务的平均成功率为 86.8%。共享模块学习预测未来多视角三维特征，冻结后分别指导各机械臂的动作策略。只对齐当前场景时双机叠方块下降明显，但摆放食物略升。消融组评测次数不同，结果来自仿真。\n\n预测同伴动作的价值取决于下一步是否依赖同伴尚未完成的操作。 本期跟进代码，未独立复跑。\nhttps://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally/commit/90b970b9037e4c4fdb42e9f08fbf6ca740c05dec\nhttps://www.asteronline.cn/juju-radar/2026-12-30/"
+    },
+    {
+      "id": "2612.45296",
+      "title": "OMNIVIA Technical Report",
+      "url": "https://arxiv.org/abs/2612.45296",
+      "pdf_url": "https://arxiv.org/pdf/2612.45296",
+      "doi": null,
+      "published_date": "2026-12-28",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "OMNIVIA",
+        "全双工语音"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-30\n\nOMNIVIA 发布俄语全双工助手代码，强化学习后用户打断区间内助手平均发声时长从 222.5 降至 92.5 毫秒。Talker 按 80 毫秒音频帧处理轮次和语音合成，Thinker 负责工具及回答。停顿时抢答比例的下降未达统计显著，打断区间内发声时长也不等于响应延迟。\n\n把中途打断、附和与停顿分开测量，才能判断对话系统具体改善了什么。 本期跟进代码，未独立复跑。\nhttps://github.com/ai-forever/russian-omni-duplex/commit/7c1d3c543b7bf09b5f628b68700439202be392ca\nhttps://www.asteronline.cn/juju-radar/2026-12-30/"
+    }
+  ]
+}

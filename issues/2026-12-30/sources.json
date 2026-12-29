@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "label": "首版代码",
+      "url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally/commit/90b970b9037e4c4fdb42e9f08fbf6ca740c05dec",
+      "section": "叠方块时，机械臂需要预判同伴的下一步"
+    },
+    {
+      "label": "动作专家训练脚本",
+      "url": "https://raw.githubusercontent.com/y-y-sheng/Look-Ahead-Together-Act-Locally/90b970b9037e4c4fdb42e9f08fbf6ca740c05dec/scripts/train_expert.py",
+      "section": "叠方块时，机械臂需要预判同伴的下一步"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.45387",
+      "section": "叠方块时，机械臂需要预判同伴的下一步"
+    },
+    {
+      "label": "实验与消融",
+      "url": "https://arxiv.org/html/2612.45387",
+      "section": "叠方块时，机械臂需要预判同伴的下一步"
+    },
+    {
+      "label": "模型权重",
+      "url": "https://huggingface.co/YuYangSheng/Look-Ahead-Together-Act-Locally",
+      "section": "叠方块时，机械臂需要预判同伴的下一步"
+    },
+    {
+      "label": "发布提交",
+      "url": "https://github.com/ai-forever/russian-omni-duplex/commit/7c1d3c543b7bf09b5f628b68700439202be392ca",
+      "section": "OMNIVIA 把开口时机和回答内容分开处理"
+    },
+    {
+      "label": "对话状态源码",
+      "url": "https://raw.githubusercontent.com/ai-forever/russian-omni-duplex/7c1d3c543b7bf09b5f628b68700439202be392ca/fullduplex/core/talker/turn.py",
+      "section": "OMNIVIA 把开口时机和回答内容分开处理"
+    },
+    {
+      "label": "技术报告",
+      "url": "https://arxiv.org/abs/2612.45296",
+      "section": "OMNIVIA 把开口时机和回答内容分开处理"
+    },
+    {
+      "label": "评测表 4 和表 6",
+      "url": "https://arxiv.org/html/2612.45296",
+      "section": "OMNIVIA 把开口时机和回答内容分开处理"
+    },
+    {
+      "label": "模型权重",
+      "url": "https://huggingface.co/ai-forever/russian-omni-duplex",
+      "section": "OMNIVIA 把开口时机和回答内容分开处理"
+    }
+  ]
+}

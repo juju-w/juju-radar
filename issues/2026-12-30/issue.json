@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "commit1",
+      "title": "叠方块时，机械臂需要预判同伴的下一步",
+      "category": "机器人 / 协作控制",
+      "event_time": "2026-12-29T12:46:08Z",
+      "published_at": "2026-12-29T12:46:08Z",
+      "window_uncertain": false,
+      "url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally/commit/90b970b9037e4c4fdb42e9f08fbf6ca740c05dec",
+      "related_urls": [
+        "https://raw.githubusercontent.com/y-y-sheng/Look-Ahead-Together-Act-Locally/90b970b9037e4c4fdb42e9f08fbf6ca740c05dec/scripts/train_expert.py",
+        "https://arxiv.org/abs/2612.45387",
+        "https://arxiv.org/html/2612.45387",
+        "https://huggingface.co/YuYangSheng/Look-Ahead-Together-Act-Locally"
+      ],
+      "score": 9,
+      "reason": "团队公开多机械臂协作训练代码，RoboFactory 六项任务的平均成功率为 86.8%。",
+      "key_claims": [
+        "团队公开多机械臂协作训练代码，RoboFactory 六项任务的平均成功率为 86.8%。",
+        "共享模块学习预测未来多视角三维特征，冻结后分别指导各机械臂的动作策略。",
+        "协作模块可以保持不动，单独重训负责相机的两条机械臂，减少替换控制器时的训练范围。",
+        "只对齐当前场景时双机叠方块下降明显，但摆放食物略升。消融组评测次数不同，结果来自仿真。"
+      ],
+      "arxiv_submitted_at": "2026-12-28T18:59:09+00:00"
+    },
+    {
+      "id": "commit21",
+      "title": "OMNIVIA 把开口时机和回答内容分开处理",
+      "category": "多模态 / 全双工语音",
+      "event_time": "2026-12-29T10:18:53Z",
+      "published_at": "2026-12-29T10:18:53Z",
+      "window_uncertain": false,
+      "url": "https://github.com/ai-forever/russian-omni-duplex/commit/7c1d3c543b7bf09b5f628b68700439202be392ca",
+      "related_urls": [
+        "https://raw.githubusercontent.com/ai-forever/russian-omni-duplex/7c1d3c543b7bf09b5f628b68700439202be392ca/fullduplex/core/talker/turn.py",
+        "https://arxiv.org/abs/2612.45296",
+        "https://arxiv.org/html/2612.45296",
+        "https://huggingface.co/ai-forever/russian-omni-duplex"
+      ],
+      "score": 8,
+      "reason": "OMNIVIA 发布俄语全双工助手代码，强化学习后用户打断区间内助手平均发声时长从 222.5 降至 92.5 毫秒。",
+      "key_claims": [
+        "OMNIVIA 发布俄语全双工助手代码，强化学习后用户打断区间内助手平均发声时长从 222.5 降至 92.5 毫秒。",
+        "Talker 按 80 毫秒音频帧处理轮次和语音合成，Thinker 负责工具及回答。",
+        "外部模型处理工具请求时，语音模块仍能监听用户，区分打断与简短附和。",
+        "停顿时抢答比例的下降未达统计显著，打断区间内发声时长也不等于响应延迟。"
+      ],
+      "arxiv_submitted_at": "2026-12-28T18:17:57+00:00"
+    }
+  ]
+}
