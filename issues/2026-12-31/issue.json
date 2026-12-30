@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "hfmodel11",
+      "title": "ChangeJEPA 每隔几步就重新量一次距离",
+      "category": "世界模型 / 机器人",
+      "event_time": "2026-12-30T03:55:23.000Z",
+      "published_at": "2026-12-30T03:55:23.000Z",
+      "window_uncertain": false,
+      "url": "https://huggingface.co/1e12Leon/ChangeJEPA",
+      "related_urls": [
+        "https://raw.githubusercontent.com/1e12Leon/ChangeJEPA/dbc1b3bb1a3560c2ba02c4965228db75b84d8cac/README.md",
+        "https://arxiv.org/abs/2612.32781",
+        "https://arxiv.org/html/2612.32781"
+      ],
+      "score": 9,
+      "reason": "ChangeJEPA 放出四项任务的 24 个预测器、编码器和规划样例。",
+      "key_claims": [
+        "ChangeJEPA 放出四项任务的 24 个预测器、编码器和规划样例。",
+        "给定图像和动作，预测几何变化，再从新观测与目标重新计算剩余变化。",
+        "固定联合预测器时，重新测量令四项平均成功率从 90.72% 升至 97.97%。",
+        "新增 261 次成功中 246 次来自 Reacher，且需要任务相关的测量函数。"
+      ],
+      "arxiv_submitted_at": "2026-12-20T03:16:04+00:00"
+    },
+    {
+      "id": "commit7",
+      "title": "ManyWorlds 给生成视频核对动作标签",
+      "category": "机器人 / 训练数据",
+      "event_time": "2026-12-30T02:31:06Z",
+      "published_at": "2026-12-30T02:31:06Z",
+      "window_uncertain": false,
+      "url": "https://github.com/Suchenl/ManyWorlds/commit/3fdb94be0965e1c3d4786806dee11d910d405624",
+      "related_urls": [
+        "https://raw.githubusercontent.com/Suchenl/ManyWorlds/3fdb94be0965e1c3d4786806dee11d910d405624/src/manyworlds/release/gate.py",
+        "https://raw.githubusercontent.com/Suchenl/ManyWorlds/3fdb94be0965e1c3d4786806dee11d910d405624/README.md",
+        "https://arxiv.org/abs/2612.43752",
+        "https://arxiv.org/html/2612.43752"
+      ],
+      "score": 9,
+      "reason": "ManyWorlds 公开生成视频的筛选代码，复用原始机器人动作标签。",
+      "key_claims": [
+        "ManyWorlds 公开生成视频的筛选代码，复用原始机器人动作标签。",
+        "按对应时刻对照关键点、物体与光流，并检查指定编辑是否发生。",
+        "同一候选池和相同每条示范变体数量下，RoboTwin 平均成功率从 29.2% 提高至 38.3%。",
+        "四个任务中有两个仍由最强二维增强胜出，筛选也无法确认遮挡下的真实接触力。"
+      ],
+      "arxiv_submitted_at": "2026-12-27T16:21:49+00:00"
+    },
+    {
+      "id": "hfmodel0",
+      "title": "YiMu 把语音与画面对齐到同一条时间轴",
+      "category": "多模态 / 视频生成",
+      "event_time": "2026-12-30T01:06:13.000Z",
+      "published_at": "2026-12-30T01:06:13.000Z",
+      "window_uncertain": false,
+      "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1",
+      "related_urls": [
+        "https://github.com/YiMu-VidGen/YiMu/commit/5507ffdcf3fde0b60687bf99ee18f82943142a55",
+        "https://raw.githubusercontent.com/YiMu-VidGen/YiMu/5507ffdcf3fde0b60687bf99ee18f82943142a55/README.md",
+        "https://arxiv.org/abs/2612.45409",
+        "https://arxiv.org/html/2612.45409"
+      ],
+      "score": 8,
+      "reason": "YiMu v1 发布适配器和四步推理实现，按分段指令联合生成语音和画面。",
+      "key_claims": [
+        "YiMu v1 发布适配器和四步推理实现，按分段指令联合生成语音和画面。",
+        "将视频片段的累计时间映射到音频编码位置，再取相邻边界之差。",
+        "每段 17 帧时，累计取整可以避免逐段截断引起的音频长度偏差。",
+        "仓库还需要两套外部权重，不能从论文速度推断任意本地设备的性能。"
+      ],
+      "arxiv_submitted_at": "2026-12-28T18:57:04+00:00"
+    }
+  ]
+}

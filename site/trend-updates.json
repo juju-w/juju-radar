@@ -300,5 +300,24 @@
       "multimodal": null
     },
     "fingerprint": "e74ef9bc19fa64ec061e42043eb44587617f1b060fb88bf83037ab22d1ec2158"
+  },
+  "2026-12-31": {
+    "assign": {
+      "2026-12-31-2": "simulation",
+      "2026-12-31-3": "robotics",
+      "2026-12-31-4": "video"
+    },
+    "changes": {
+      "simulation": {
+        "mode": "turn",
+        "heading": "重新观察之后，规划器怎样更新目标",
+        "analysis": "[2026-12-31-2|ChangeJEPA 的对照实验] 固定联合预测器，两组都接收最新图像。用新画面重测剩余变化，四项平均成功率从 90.72% 升至 97.97%。新增 261 次成功里有 246 次来自 Reacher，目标能否持续测准对这项任务尤其重要。",
+        "title": "预测走偏后，世界模型怎样修正计划",
+        "summary": "规划时可以用动作引起的几何变化给候选路线打分。执行后要从新观测里重新估计剩余目标，才能纠正模型预期与实际运动之间的偏差。"
+      },
+      "robotics": null,
+      "video": null
+    },
+    "fingerprint": "cb69335855af9dfea10000f43d3a561e5e863e02b3a122421ce6caa70688a4fa"
   }
 }

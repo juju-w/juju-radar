@@ -1,0 +1,53 @@
+{
+  "issue_date": "2026-12-31",
+  "papers": [
+    {
+      "id": "2612.32781",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "url": "https://arxiv.org/abs/2612.32781",
+      "pdf_url": "https://arxiv.org/pdf/2612.32781",
+      "doi": null,
+      "published_date": "2026-12-20",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "ChangeJEPA",
+        "世界模型"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-31\n\nChangeJEPA 放出四项任务的 24 个预测器、编码器和规划样例。给定图像和动作，预测几何变化，再从新观测与目标重新计算剩余变化。新增 261 次成功中 246 次来自 Reacher，且需要任务相关的测量函数。\n\n重新观测能否修正目标误差，比规划器有没有收到新图像更值得检查。 本期跟进实现或权重，未独立复跑。\nhttps://huggingface.co/1e12Leon/ChangeJEPA\nhttps://www.asteronline.cn/juju-radar/2026-12-31/"
+    },
+    {
+      "id": "2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://arxiv.org/abs/2612.43752",
+      "pdf_url": "https://arxiv.org/pdf/2612.43752",
+      "doi": null,
+      "published_date": "2026-12-27",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "ManyWorlds",
+        "机器人"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-31\n\nManyWorlds 公开生成视频的筛选代码，复用原始机器人动作标签。按对应时刻对照关键点、物体与光流，并检查指定编辑是否发生。四个任务中有两个仍由最强二维增强胜出，筛选也无法确认遮挡下的真实接触力。\n\n筛选最重要的价值是排除视觉上流畅、时间上却与动作标签错位的样本。 本期跟进实现或权重，未独立复跑。\nhttps://github.com/Suchenl/ManyWorlds/commit/3fdb94be0965e1c3d4786806dee11d910d405624\nhttps://www.asteronline.cn/juju-radar/2026-12-31/"
+    },
+    {
+      "id": "2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "url": "https://arxiv.org/abs/2612.45409",
+      "pdf_url": "https://arxiv.org/pdf/2612.45409",
+      "doi": null,
+      "published_date": "2026-12-28",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "YiMu",
+        "数字人"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2026-12-31\n\nYiMu v1 发布适配器和四步推理实现，按分段指令联合生成语音和画面。将视频片段的累计时间映射到音频编码位置，再取相邻边界之差。仓库还需要两套外部权重，不能从论文速度推断任意本地设备的性能。\n\n时间边界的计算能控制长度漂移，人物口型与发音是否吻合仍需另行评价。 本期跟进实现或权重，未独立复跑。\nhttps://huggingface.co/YiMu-VidGen/YiMu-v1\nhttps://www.asteronline.cn/juju-radar/2026-12-31/"
+    }
+  ]
+}

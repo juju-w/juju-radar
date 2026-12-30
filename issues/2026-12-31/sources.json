@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "label": "权重与规划样例",
+      "url": "https://huggingface.co/1e12Leon/ChangeJEPA",
+      "section": "ChangeJEPA 每隔几步就重新量一次距离"
+    },
+    {
+      "label": "训练配置与结果",
+      "url": "https://raw.githubusercontent.com/1e12Leon/ChangeJEPA/dbc1b3bb1a3560c2ba02c4965228db75b84d8cac/README.md",
+      "section": "ChangeJEPA 每隔几步就重新量一次距离"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.32781",
+      "section": "ChangeJEPA 每隔几步就重新量一次距离"
+    },
+    {
+      "label": "规划消融实验",
+      "url": "https://arxiv.org/html/2612.32781",
+      "section": "ChangeJEPA 每隔几步就重新量一次距离"
+    },
+    {
+      "label": "首版实现",
+      "url": "https://github.com/Suchenl/ManyWorlds/commit/3fdb94be0965e1c3d4786806dee11d910d405624",
+      "section": "ManyWorlds 给生成视频核对动作标签"
+    },
+    {
+      "label": "筛选代码",
+      "url": "https://raw.githubusercontent.com/Suchenl/ManyWorlds/3fdb94be0965e1c3d4786806dee11d910d405624/src/manyworlds/release/gate.py",
+      "section": "ManyWorlds 给生成视频核对动作标签"
+    },
+    {
+      "label": "评测与复现说明",
+      "url": "https://raw.githubusercontent.com/Suchenl/ManyWorlds/3fdb94be0965e1c3d4786806dee11d910d405624/README.md",
+      "section": "ManyWorlds 给生成视频核对动作标签"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.43752",
+      "section": "ManyWorlds 给生成视频核对动作标签"
+    },
+    {
+      "label": "实验数据",
+      "url": "https://arxiv.org/html/2612.43752",
+      "section": "ManyWorlds 给生成视频核对动作标签"
+    },
+    {
+      "label": "适配器权重",
+      "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1",
+      "section": "YiMu 把语音与画面对齐到同一条时间轴"
+    },
+    {
+      "label": "推理代码",
+      "url": "https://github.com/YiMu-VidGen/YiMu/commit/5507ffdcf3fde0b60687bf99ee18f82943142a55",
+      "section": "YiMu 把语音与画面对齐到同一条时间轴"
+    },
+    {
+      "label": "运行依赖",
+      "url": "https://raw.githubusercontent.com/YiMu-VidGen/YiMu/5507ffdcf3fde0b60687bf99ee18f82943142a55/README.md",
+      "section": "YiMu 把语音与画面对齐到同一条时间轴"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.45409",
+      "section": "YiMu 把语音与画面对齐到同一条时间轴"
+    },
+    {
+      "label": "音视频分块细节",
+      "url": "https://arxiv.org/html/2612.45409",
+      "section": "YiMu 把语音与画面对齐到同一条时间轴"
+    }
+  ]
+}
