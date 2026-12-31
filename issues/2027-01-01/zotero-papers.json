@@ -1,0 +1,53 @@
+{
+  "issue_date": "2027-01-01",
+  "papers": [
+    {
+      "id": "2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.48821",
+      "pdf_url": "https://arxiv.org/pdf/2612.48821",
+      "doi": null,
+      "published_date": "2026-12-30",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "SkyCUA",
+        "电脑操作"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2027-01-01\n\nSkyCUA 上传 27B 权重，同日提供训练与验证数据。快路径通过动作槽直接预测操作，难步骤交给慢模型生成计划。计时排除环境延迟，WebGames 子集完成率下降 9.09 个百分点。\n\n分开看任务难度和完成率，才能知道哪些操作适合交给快路径。 本期跟进实现或权重，未独立复跑。\nhttps://huggingface.co/Accio-Lab/SkyCUA\nhttps://www.asteronline.cn/juju-radar/2027-01-01/"
+    },
+    {
+      "id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "pdf_url": "https://arxiv.org/pdf/2612.47164",
+      "doi": null,
+      "published_date": "2026-12-29",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "WoRV-0",
+        "机器人"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2027-01-01\n\nWoRV-0 发布推理、评估和数据示例，9B 模型用文本表达动作和回报时机。执行器将夹爪位姿转成关节命令，遇到事件或到达期限时交还控制权。RoboMME 的 93.1% 使用任务示范，GPT-6 Astra 的 92.1% 为零样本，不能直接比较通用能力。\n\n对比动作协议时要控制训练数据，并检查动作失败后模型何时重新取得控制。 本期跟进实现或权重，未独立复跑。\nhttps://github.com/worv-ai/WoRV-0/commit/ff5e0b23f2150822f116daa9c16b972898ad48f9\nhttps://www.asteronline.cn/juju-radar/2027-01-01/"
+    },
+    {
+      "id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://arxiv.org/abs/2612.48994",
+      "pdf_url": "https://arxiv.org/pdf/2612.48994",
+      "doi": null,
+      "published_date": "2026-12-30",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "OmniALE",
+        "多模态"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2027-01-01\n\nOmniALE 发布 88 项音视频任务的评测代码，三轮测试出现 292 次零分。宿主端先查文件、完整性与工程回放，再评估交付质量。70.5% 的分母是零分记录，九个高分配置只占 26 次零分。\n\n评估工作流应区分能否交付可重放工程和内容本身的质量。 本期跟进实现或权重，未独立复跑。\nhttps://github.com/NJU-LINK/OmniALE/commit/107cad9cc6197609f4446cede042caca477702ed\nhttps://www.asteronline.cn/juju-radar/2027-01-01/"
+    }
+  ]
+}

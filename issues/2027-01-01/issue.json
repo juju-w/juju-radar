@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-01",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "grok",
+      "title": "Grok 5 Beta 的循环架构和单次任务成本",
+      "category": "前沿模型 / 推理",
+      "event_time": "2026-12-31",
+      "published_at": "2026-12-31",
+      "window_uncertain": true,
+      "url": "https://x.ai/news/grok-5",
+      "related_urls": [
+        "https://docs.grok.com/developers/grok-5-beta",
+        "https://docs.x.ai/developers/models",
+        "https://artificialanalysis.ai/models/grok-5"
+      ],
+      "score": 9,
+      "reason": "SpaceX 公布 Grok 5 Beta，采用 1.8 万亿参数的循环 Transformer。",
+      "key_claims": [
+        "SpaceX 公布 Grok 5 Beta，采用 1.8 万亿参数的循环 Transformer。",
+        "同一组层重复计算，团队合并相邻算子并让草拟、校验和采样留在 GPU。",
+        "官方 CodeBench 4.1 表中 Grok 5 Beta 得分 67.5%，每任务成本 4.27 美元。",
+        "价格有测试期折扣，独立评测任务不同，无法据此复核厂商的每题成本。"
+      ]
+    },
+    {
+      "id": "hfmodel4",
+      "title": "SkyCUA 让常规点击跳过逐字推理",
+      "category": "智能体 / 电脑操作",
+      "event_time": "2026-12-31T06:26:07.000Z",
+      "published_at": "2026-12-31T06:26:07.000Z",
+      "window_uncertain": false,
+      "url": "https://huggingface.co/Accio-Lab/SkyCUA",
+      "related_urls": [
+        "https://raw.githubusercontent.com/Accio-org/SkyCUA/41490cd327296e3fdfae4b166487cea679f2cfa6/README.md",
+        "https://arxiv.org/abs/2612.48821",
+        "https://arxiv.org/html/2612.48821"
+      ],
+      "score": 9,
+      "reason": "SkyCUA 上传 27B 权重，同日提供训练与验证数据。",
+      "key_claims": [
+        "SkyCUA 上传 27B 权重，同日提供训练与验证数据。",
+        "快路径通过动作槽直接预测操作，难步骤交给慢模型生成计划。",
+        "WebArena 子集上模型每任务耗时从 134 秒降到 32.8 秒，完成率提高 8.51 个百分点。",
+        "计时排除环境延迟，WebGames 子集完成率下降 9.09 个百分点。"
+      ],
+      "arxiv_submitted_at": "2026-12-30T16:41:39+00:00"
+    },
+    {
+      "id": "commit0",
+      "title": "WoRV-0 让机械臂自己约定何时回报",
+      "category": "机器人 / 控制",
+      "event_time": "2026-12-31T12:56:17Z",
+      "published_at": "2026-12-31T12:56:17Z",
+      "window_uncertain": false,
+      "url": "https://github.com/worv-ai/WoRV-0/commit/ff5e0b23f2150822f116daa9c16b972898ad48f9",
+      "related_urls": [
+        "https://raw.githubusercontent.com/worv-ai/WoRV-0/ff5e0b23f2150822f116daa9c16b972898ad48f9/README.md",
+        "https://arxiv.org/abs/2612.47164",
+        "https://arxiv.org/html/2612.47164"
+      ],
+      "score": 8,
+      "reason": "WoRV-0 发布推理、评估和数据示例，9B 模型用文本表达动作和回报时机。",
+      "key_claims": [
+        "WoRV-0 发布推理、评估和数据示例，9B 模型用文本表达动作和回报时机。",
+        "执行器将夹爪位姿转成关节命令，遇到事件或到达期限时交还控制权。",
+        "控制器可连续执行一小段动作，语言模型在指定条件到来后重新观察。",
+        "RoboMME 的 93.1% 使用任务示范，GPT-6 Astra 的 92.1% 为零样本，不能直接比较通用能力。"
+      ],
+      "arxiv_submitted_at": "2026-12-29T18:51:40+00:00"
+    },
+    {
+      "id": "commit1",
+      "title": "OmniALE 把工程文件重新渲染一遍",
+      "category": "多模态 / 智能体评测",
+      "event_time": "2026-12-31T05:04:30Z",
+      "published_at": "2026-12-31T05:04:30Z",
+      "window_uncertain": false,
+      "url": "https://github.com/NJU-LINK/OmniALE/commit/107cad9cc6197609f4446cede042caca477702ed",
+      "related_urls": [
+        "https://raw.githubusercontent.com/NJU-LINK/OmniALE/107cad9cc6197609f4446cede042caca477702ed/README.md",
+        "https://arxiv.org/abs/2612.48994",
+        "https://arxiv.org/html/2612.48994"
+      ],
+      "score": 8,
+      "reason": "OmniALE 发布 88 项音视频任务的评测代码，三轮测试出现 292 次零分。",
+      "key_claims": [
+        "OmniALE 发布 88 项音视频任务的评测代码，三轮测试出现 292 次零分。",
+        "宿主端先查文件、完整性与工程回放，再评估交付质量。",
+        "111 次交付缺失或无效，95 次未过回放、完整性或硬性要求。",
+        "70.5% 的分母是零分记录，九个高分配置只占 26 次零分。"
+      ],
+      "arxiv_submitted_at": "2026-12-30T17:58:45+00:00"
+    }
+  ]
+}

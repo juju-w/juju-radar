@@ -319,5 +319,26 @@
       "video": null
     },
     "fingerprint": "cb69335855af9dfea10000f43d3a561e5e863e02b3a122421ce6caa70688a4fa"
+  },
+  "2027-01-01": {
+    "assign": {
+      "2027-01-01-2": "model-cost",
+      "2027-01-01-3": "agent-workflows",
+      "2027-01-01-4": "robotics",
+      "2027-01-01-5": "multimodal"
+    },
+    "changes": {
+      "model-cost": {
+        "mode": "turn",
+        "heading": "每次尝试的费用和每份合格成果的费用",
+        "analysis": "[2027-01-01-2|Grok 5 Beta] 发布方报告 CodeBench 4.1 平均每项任务花费 4.27 美元，得分 67.5%。表中没有逐题的重试和缓存记录，测试期折扣是否计入也不明确。估算交付成本时，要把失败和修复费用一并算入，再按通过验收的成果计数。",
+        "title": "一次任务的报价能说明多少交付成本？",
+        "summary": "模型的计费单价、每题花费与通过验收的成果数量分别回答不同问题。判断一次升级能省下多少钱，还要知道修复失败结果需要多少次尝试。"
+      },
+      "agent-workflows": null,
+      "robotics": null,
+      "multimodal": null
+    },
+    "fingerprint": "892006d2657a3a11da853ea0e95981d888e6fd395e7df2c59d7c31a5247d397e"
   }
 }

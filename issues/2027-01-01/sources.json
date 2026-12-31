@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "label": "官方发布与技术说明",
+      "url": "https://x.ai/news/grok-5",
+      "section": "Grok 5 Beta 的循环架构和单次任务成本"
+    },
+    {
+      "label": "访问范围",
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "section": "Grok 5 Beta 的循环架构和单次任务成本"
+    },
+    {
+      "label": "API 价格",
+      "url": "https://docs.x.ai/developers/models",
+      "section": "Grok 5 Beta 的循环架构和单次任务成本"
+    },
+    {
+      "label": "Artificial Analysis 独立评测",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "section": "Grok 5 Beta 的循环架构和单次任务成本"
+    },
+    {
+      "label": "27B 权重",
+      "url": "https://huggingface.co/Accio-Lab/SkyCUA",
+      "section": "SkyCUA 让常规点击跳过逐字推理"
+    },
+    {
+      "label": "推理说明",
+      "url": "https://raw.githubusercontent.com/Accio-org/SkyCUA/41490cd327296e3fdfae4b166487cea679f2cfa6/README.md",
+      "section": "SkyCUA 让常规点击跳过逐字推理"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.48821",
+      "section": "SkyCUA 让常规点击跳过逐字推理"
+    },
+    {
+      "label": "分项计时与成绩",
+      "url": "https://arxiv.org/html/2612.48821",
+      "section": "SkyCUA 让常规点击跳过逐字推理"
+    },
+    {
+      "label": "推理与评测代码",
+      "url": "https://github.com/worv-ai/WoRV-0/commit/ff5e0b23f2150822f116daa9c16b972898ad48f9",
+      "section": "WoRV-0 让机械臂自己约定何时回报"
+    },
+    {
+      "label": "动作协议",
+      "url": "https://raw.githubusercontent.com/worv-ai/WoRV-0/ff5e0b23f2150822f116daa9c16b972898ad48f9/README.md",
+      "section": "WoRV-0 让机械臂自己约定何时回报"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "section": "WoRV-0 让机械臂自己约定何时回报"
+    },
+    {
+      "label": "训练与测试对照",
+      "url": "https://arxiv.org/html/2612.47164",
+      "section": "WoRV-0 让机械臂自己约定何时回报"
+    },
+    {
+      "label": "评测发布提交",
+      "url": "https://github.com/NJU-LINK/OmniALE/commit/107cad9cc6197609f4446cede042caca477702ed",
+      "section": "OmniALE 把工程文件重新渲染一遍"
+    },
+    {
+      "label": "环境与流程",
+      "url": "https://raw.githubusercontent.com/NJU-LINK/OmniALE/107cad9cc6197609f4446cede042caca477702ed/README.md",
+      "section": "OmniALE 把工程文件重新渲染一遍"
+    },
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2612.48994",
+      "section": "OmniALE 把工程文件重新渲染一遍"
+    },
+    {
+      "label": "失败分类与统计",
+      "url": "https://arxiv.org/html/2612.48994",
+      "section": "OmniALE 把工程文件重新渲染一遍"
+    }
+  ]
+}
