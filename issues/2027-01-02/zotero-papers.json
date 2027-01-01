@@ -1,0 +1,21 @@
+{
+  "issue_date": "2027-01-02",
+  "papers": [
+    {
+      "id": "2612.38977",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "url": "https://arxiv.org/abs/2612.38977",
+      "pdf_url": "https://arxiv.org/pdf/2612.38977",
+      "doi": null,
+      "published_date": "2026-12-23",
+      "date_kind": "submitted",
+      "item_type": "preprint",
+      "tags": [
+        "模型合并",
+        "CalibFlow"
+      ],
+      "evidence_status": "primary_verified",
+      "note": "Juju Radar · 2027-01-02\n\nCalibFlow 结合权重变化和校准提示下的激活信息，估计不同输入对专用模型更新的依赖。元旦发布的 Uni-Merge 量化版沿用这一方法的变体。原模型的任务成绩不能直接移植到低精度版本。\n\n23 项提升属于 BF16 测试，量化部分只给出 14 段文本困惑度和多模态基本运行检查。 最有用的后续对照是让三个量化版本重跑同一批工具调用和文档任务。\nhttps://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1\nhttps://www.asteronline.cn/juju-radar/2027-01-02/"
+    }
+  ]
+}

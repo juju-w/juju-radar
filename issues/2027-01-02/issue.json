@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "kind": "daily",
+  "sources": [
+    {
+      "id": "uni",
+      "title": "十个专用模型合成一份权重，量化后还剩多少能力",
+      "category": "模型 / 本地推理",
+      "event_time": "2027-01-01T03:47:15.000Z",
+      "published_at": "2027-01-01T03:47:15.000Z",
+      "window_uncertain": false,
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+      "related_urls": [
+        "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1/commit/0503bfca9f43710273b894d70b075db6393f03f7",
+        "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1/tree/main/gguf",
+        "https://arxiv.org/abs/2612.38977"
+      ],
+      "score": 9,
+      "reason": "inclusionAI 在元旦补齐三档 GGUF 并公布留出集困惑度，Q4_K_M 主文件约 16.50 GiB。",
+      "key_claims": [
+        "inclusionAI 在元旦补齐三档 GGUF 并公布留出集困惑度，Q4_K_M 主文件约 16.50 GiB。",
+        "同一底座的专用模型按参数变化和校准输入的激活信息合并，再按层保留不同精度。",
+        "可以用同一份合并权重做文本和视觉任务，部署视觉版还要加载约 888 MiB 的视觉文件。",
+        "23 项提升属于 BF16 测试，量化部分只给出 14 段文本困惑度和多模态基本运行检查。"
+      ],
+      "arxiv_submitted_at": "2026-12-23T12:23:15Z"
+    },
+    {
+      "id": "llrel",
+      "title": "llama.cpp 留住交替使用的两张计算图",
+      "category": "推理 / 本地部署",
+      "event_time": "2027-01-01T03:09:24Z",
+      "published_at": "2027-01-01T03:09:24Z",
+      "window_uncertain": false,
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "related_urls": [
+        "https://github.com/ggml-org/llama.cpp/pull/31156",
+        "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13879/src/llama-context.cpp"
+      ],
+      "score": 8,
+      "reason": "llama.cpp 的 b13879 引入多张计算图复用，减少交替解码中的反复重建。",
+      "key_claims": [
+        "llama.cpp 的 b13879 引入多张计算图复用，减少交替解码中的反复重建。",
+        "不同计算图可以分别保留调度状态，共享预留计算缓冲区，最近最少使用的图会被替换。",
+        "贡献者的 DFlash2 测试里两类计算图分别复用了 159 和 158 次，减少约 30 毫秒重建开销。",
+        "整次运行约 1.3 秒，收益约 2%，保存更多调度状态还会增加主机内存。"
+      ]
+    },
+    {
+      "id": "fireevent",
+      "title": "Fireworks 已有推理正常，新部署仍可能失败",
+      "category": "基础设施 / 真实事故",
+      "event_time": "2027-01-01T00:49:33Z",
+      "published_at": "2027-01-01T00:49:33Z",
+      "window_uncertain": false,
+      "url": "https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD",
+      "related_urls": [
+        "https://status.fireworks.ai/api/v2/incidents.json"
+      ],
+      "score": 8,
+      "reason": "Fireworks 通报新建部署、热加载部署和训练器受阻，窗口结束时仍在监测。",
+      "key_claims": [
+        "Fireworks 通报新建部署、热加载部署和训练器受阻，窗口结束时仍在监测。",
+        "官方称正按运行时版本逐步部署修复，已有部署和推理流量未受影响，根因未公开。",
+        "已有端点可以继续响应，但依赖新建部署或训练器的上线和训练流程可能停住。",
+        "不能把创建失败外推为所有模型停服，也没有依据认定所有新建操作都失败。"
+      ]
+    }
+  ]
+}

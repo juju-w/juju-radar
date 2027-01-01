@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "label": "模型卡与分项成绩",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+      "section": "十个专用模型合成一份权重，量化后还剩多少能力"
+    },
+    {
+      "label": "三档量化评测提交",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1/commit/0503bfca9f43710273b894d70b075db6393f03f7",
+      "section": "十个专用模型合成一份权重，量化后还剩多少能力"
+    },
+    {
+      "label": "GGUF 文件目录",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1/tree/main/gguf",
+      "section": "十个专用模型合成一份权重，量化后还剩多少能力"
+    },
+    {
+      "label": "CalibFlow 方法论文",
+      "url": "https://arxiv.org/abs/2612.38977",
+      "section": "十个专用模型合成一份权重，量化后还剩多少能力"
+    },
+    {
+      "label": "b13879 构建",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "section": "llama.cpp 留住交替使用的两张计算图"
+    },
+    {
+      "label": "实现说明与计时",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/31156",
+      "section": "llama.cpp 留住交替使用的两张计算图"
+    },
+    {
+      "label": "固定版本源码",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13879/src/llama-context.cpp",
+      "section": "llama.cpp 留住交替使用的两张计算图"
+    },
+    {
+      "label": "官方事件时间线",
+      "url": "https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD",
+      "section": "Fireworks 已有推理正常，新部署仍可能失败"
+    },
+    {
+      "label": "状态记录",
+      "url": "https://status.fireworks.ai/api/v2/incidents.json",
+      "section": "Fireworks 已有推理正常，新部署仍可能失败"
+    }
+  ]
+}

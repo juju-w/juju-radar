@@ -340,5 +340,24 @@
       "multimodal": null
     },
     "fingerprint": "892006d2657a3a11da853ea0e95981d888e6fd395e7df2c59d7c31a5247d397e"
+  },
+  "2027-01-02": {
+    "assign": {
+      "2027-01-02-2": "open-models",
+      "2027-01-02-3": "inference",
+      "2027-01-02-4": "infrastructure"
+    },
+    "changes": {
+      "open-models": {
+        "mode": "turn",
+        "heading": "量化后还保留了哪些专长？",
+        "analysis": "[2027-01-02-2|Uni-Merge] 把十个专用模型合进一份权重，24 项评测有 23 项提高。团队用 BF16 跑了这些任务，给四比特版测的却是 14 段文本的困惑度。要判断本地能否沿用原版成绩，下一步得用相同提示和判分程序重测代码与看图任务。",
+        "title": "下载的量化版能沿用原版成绩吗？",
+        "summary": "开放权重给了用户多种精度选择。对照各版本的任务分数、视觉组件与运行内存，才能判断哪个版本适合本地部署。"
+      },
+      "inference": null,
+      "infrastructure": null
+    },
+    "fingerprint": "4dc78c49c4790337b5f876c9ece3939660804a0798ae743267116b2301f27e29"
   }
 }
